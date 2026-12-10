@@ -58,6 +58,9 @@ def normalize(raw, task):
     elif raw["domain"] == "商业":
         if track not in TRACKS:
             raise ValueError(f'{raw["id"]} {raw["domain"]}条目 track 必须是 {"/".join(TRACKS)}')
+    elif raw["domain"] == "AI产品":
+        if track not in ("", "AI产品", "拆解"):
+            raise ValueError(f'{raw["id"]} AI产品条目 track 必须是 AI产品/拆解 或留空')
     elif raw["domain"] == "制度":
         if track not in SUB_LINES:
             raise ValueError(f'{raw["id"]} 制度条目 track 必须是 事件/指标')
@@ -75,6 +78,8 @@ def normalize(raw, task):
         "source": raw.get("source", ""),
         "url": raw.get("url", ""),
         "repo": raw.get("repo", ""),
+        "notes": raw.get("notes", []),
+        "refs": raw.get("refs", []),
         "tags": raw.get("tags", []),
         "audio": raw.get("audio", ""),
         "created": raw.get("created") or datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
