@@ -228,17 +228,17 @@ body{background:var(--paper);color:var(--ink);
 const DATA = /*__DATA__*/ null;
 </script>
 <script>
-const COLOR = { "广告":"var(--ads)", "投资":"var(--biz)", "科技":"var(--tech)", "商业":"var(--fin)", "制度":"#6B5570" };
-const ORDER = ["全部","广告","投资","科技","商业","制度"];
+const COLOR = { "广告":"var(--ads)", "投资":"var(--biz)", "科技":"var(--tech)", "商业":"var(--fin)", "制度":"#6B5570", "大模型":"#3F5B6B", "AI产品":"#5B6B3F" };
+const ORDER = ["全部","广告","投资","商业","大模型","AI产品","制度","科技"];
 /* 二级只活在「投资」「商业」「制度」内部，广告和科技不参与 */
 const SUBS = {
-  "投资": ["软件","硬件","软硬结合"],
+  "投资": ["软件","硬件","软硬结合","上市"],
   "商业": ["软件","硬件","软硬结合"],
   "制度": ["事件","指标"]
 };
 const TRACKED = Object.keys(SUBS);
-const TCOLOR = { "软件":"var(--ads)", "硬件":"var(--tech)", "软硬结合":"var(--biz)", "事件":"#6B5570", "指标":"#8A6A2F" };
-const TORDER = { "软件":0, "硬件":1, "软硬结合":2, "事件":0, "指标":1 };
+const TCOLOR = { "软件":"var(--ads)", "硬件":"var(--tech)", "软硬结合":"var(--biz)", "事件":"#6B5570", "指标":"#8A6A2F", "上市":"#7A5C3E" };
+const TORDER = { "软件":0, "硬件":1, "软硬结合":2, "事件":0, "指标":1, "上市":3 };
 const WINDOW_DAYS = 7;
 
 let filter = "全部", trackFilter = "全部";
@@ -372,6 +372,7 @@ function cardHTML(c){
     <div class="body">${c.body.map(p=>`<p>${esc(p)}</p>`).join("")}</div>
     <div class="foot">
       ${(c.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}
+      ${c.repo ? `<a class="link" href="${esc(c.repo)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">开源地址 →</a>` : ""}
       ${c.url ? `<a class="link" href="${esc(c.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">原文 →</a>` : ""}
     </div>
   </article>`;

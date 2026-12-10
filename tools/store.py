@@ -18,7 +18,7 @@ import argparse, json, os, sys, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RECORDS = os.path.join(ROOT, "data", "records.jsonl")
 REQUIRED = ["id", "date", "domain", "title", "body"]
-DOMAINS = {"广告", "投资", "科技", "商业", "制度"}
+DOMAINS = {"广告", "投资", "科技", "商业", "制度", "大模型", "AI产品"}
 # 三层只在「投资」「商业」内部生效，其他分类 track 一律留空
 TRACKED = {"投资", "商业"}
 TRACKS = {"软件", "硬件", "软硬结合"}
@@ -52,7 +52,10 @@ def normalize(raw, task):
     if raw["domain"] not in DOMAINS:
         raise ValueError(f'{raw["id"]} domain 必须是 {"/".join(DOMAINS)}')
     track = (raw.get("track") or "").strip()
-    if raw["domain"] in ("投资", "商业"):
+    if raw["domain"] == "投资":
+        if track not in (TRACKS | {"上市"}):
+            raise ValueError(f'{raw["id"]} 投资条目 track 必须是 软件/硬件/软硬结合/上市')
+    elif raw["domain"] == "商业":
         if track not in TRACKS:
             raise ValueError(f'{raw["id"]} {raw["domain"]}条目 track 必须是 {"/".join(TRACKS)}')
     elif raw["domain"] == "制度":
@@ -71,6 +74,7 @@ def normalize(raw, task):
         "body": [p.strip() for p in raw["body"] if p.strip()],
         "source": raw.get("source", ""),
         "url": raw.get("url", ""),
+        "repo": raw.get("repo", ""),
         "tags": raw.get("tags", []),
         "audio": raw.get("audio", ""),
         "created": raw.get("created") or datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
