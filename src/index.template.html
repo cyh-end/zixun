@@ -178,9 +178,10 @@ body{background:var(--paper);color:var(--ink);
 const DATA = /*__DATA__*/ null;
 </script>
 <script>
-const COLOR = { "广告":"var(--ads)", "商业":"var(--biz)", "科技":"var(--tech)", "财经":"var(--fin)" };
-const ORDER = ["全部","广告","商业","科技","财经"];
-/* 三层只活在「商业」内部，其他一级分类不参与 */
+const COLOR = { "广告":"var(--ads)", "投资":"var(--biz)", "科技":"var(--tech)", "商业":"var(--fin)" };
+const ORDER = ["全部","广告","投资","科技","商业"];
+/* 三层只活在「投资」「商业」内部，广告和科技不参与 */
+const TRACKED = ["投资","商业"];
 const TRACKS = ["软件","硬件","软硬结合"];
 const TCOLOR = { "软件":"var(--ads)", "硬件":"var(--tech)", "软硬结合":"var(--biz)" };
 const TORDER = { "软件":0, "硬件":1, "软硬结合":2 };
@@ -212,7 +213,7 @@ function inWindow(){
 /* 当前列表：一级分类筛 + 商业内二级筛 + 商业内按软件→硬件→软硬结合排 */
 function currentPool(){
   let pool = inWindow().filter(c=> filter==="全部" || c.domain===filter);
-  if(filter==="商业"){
+  if(TRACKED.includes(filter)){
     if(trackFilter!=="全部") pool = pool.filter(c=>c.track===trackFilter);
     pool = pool.slice().sort((a,b)=>(TORDER[a.track]??9)-(TORDER[b.track]??9)
       || (a.date<b.date?1:a.date>b.date?-1:0));
@@ -230,13 +231,13 @@ function renderTabs(){
     b.className="tab"; b.setAttribute("role","tab");
     b.setAttribute("aria-selected", filter===name ? "true":"false");
     b.innerHTML = `<span>${name}</span><b>${n}</b>`;
-    b.onclick = ()=>{ filter=name; if(name!=="商业") trackFilter="全部"; render(); };
+    b.onclick = ()=>{ filter=name; if(!TRACKED.includes(name)) trackFilter="全部"; render(); };
     tabs.appendChild(b);
   });
 
   const subs = document.getElementById("subs");
-  if(filter!=="商业"){ subs.hidden = true; subs.innerHTML = ""; return; }
-  const biz = pool.filter(c=>c.domain==="商业");
+  if(!TRACKED.includes(filter)){ subs.hidden = true; subs.innerHTML = ""; return; }
+  const biz = pool.filter(c=>c.domain===filter);
   subs.hidden = false;
   subs.innerHTML = "";
   ["全部", ...TRACKS].forEach(name=>{
@@ -305,7 +306,7 @@ function cardHTML(c){
   const playing = curId === c.id && !player.paused;
   return `
   <article class="story${read?" is-read":""}${openSet.has(c.id)?" open":""}${playing?" playing":""}" data-id="${c.id}"
-           style="--c:${(c.domain==="商业" ? TCOLOR[c.track] : COLOR[c.domain])||"#7D7B76"}">
+           style="--c:${(TRACKED.includes(c.domain) ? TCOLOR[c.track] : COLOR[c.domain])||"#7D7B76"}">
     ${c.audio ? `<button class="play${playing?" on":""}" data-play="${c.id}" aria-label="播放这一条"><span class="tri"></span></button>` : ""}
     <div class="kicker">
       <span class="k-domain">${esc(c.domain)}${c.track?` · ${esc(c.track)}`:""}</span>

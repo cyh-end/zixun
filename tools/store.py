@@ -18,8 +18,9 @@ import argparse, json, os, sys, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RECORDS = os.path.join(ROOT, "data", "records.jsonl")
 REQUIRED = ["id", "date", "domain", "title", "body"]
-DOMAINS = {"广告", "商业", "科技", "财经"}
-# 三层只在「商业」内部生效，其他分类 track 一律留空
+DOMAINS = {"广告", "投资", "科技", "商业"}
+# 三层只在「投资」「商业」内部生效，其他分类 track 一律留空
+TRACKED = {"投资", "商业"}
 TRACKS = {"软件", "硬件", "软硬结合"}
 
 
@@ -50,11 +51,11 @@ def normalize(raw, task):
     if raw["domain"] not in DOMAINS:
         raise ValueError(f'{raw["id"]} domain 必须是 {"/".join(DOMAINS)}')
     track = (raw.get("track") or "").strip()
-    if raw["domain"] == "商业":
+    if raw["domain"] in TRACKED:
         if track not in TRACKS:
-            raise ValueError(f'{raw["id"]} 商业条目 track 必须是 {"/".join(TRACKS)}')
+            raise ValueError(f'{raw["id"]} {raw["domain"]}条目 track 必须是 {"/".join(TRACKS)}')
     elif track:
-        raise ValueError(f'{raw["id"]} 只有商业条目能带 track，当前 domain={raw["domain"]}')
+        raise ValueError(f'{raw["id"]} 只有投资/商业条目能带 track，当前 domain={raw["domain"]}')
     return {
         "id": raw["id"],
         "date": raw["date"],
