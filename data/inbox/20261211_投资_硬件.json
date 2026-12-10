@@ -1,0 +1,23 @@
+[
+  {
+    "id": "20261211-03",
+    "date": "2026-12-10",
+    "domain": "投资",
+    "task": "投资_硬件",
+    "title": "光信号在机柜里越走越弱，这成了新生意",
+    "stand": "A 轮 4400 万美元，不改电路只补信号。",
+    "body": [
+      "12 月 10 日，Lucidean 宣布完成 4400 万美元 A 轮，Socratic Partners 领投，Intel Capital、Hudson River Trading 和新老股东跟投，累计融资超过 6000 万美元。公司做的是 AI 数据中心内部的光信号放大。",
+      "它只解决一件事：在不改动电路和周边网络的前提下，把每通道 400 Gb/s 的光信号重新拉回可用强度。集群越大，光互连的插损和功耗越难绕开，这一层过去靠模块厂顺手处理。",
+      "这笔钱押的是补丁层能单独成为一家公司。反过来的风险也清楚，如果下一代光模块把均衡和放大做进芯片，独立器件的位置就会被挤掉。它必须在两代模块的窗口里把量做起来。"
+    ],
+    "source": "Business Wire",
+    "url": "https://www.businesswire.com/news/home/20261210017379/en/Lucidean-Raises-$44-Million-to-Break-the-Data-Bottleneck-Inside-AI-Data-Centers",
+    "tags": [
+      "光互连",
+      "数据中心",
+      "A 轮"
+    ],
+    "track": "硬件"
+  }
+]

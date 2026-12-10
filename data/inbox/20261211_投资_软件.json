@@ -1,0 +1,46 @@
+[
+  {
+    "id": "20261211-01",
+    "date": "2026-12-10",
+    "domain": "投资",
+    "task": "投资_软件",
+    "title": "管不住的企业 AI，先养出一家管 AI 的公司",
+    "stand": "B 轮 9000 万美元，估值 8.5 亿，一周谈成。",
+    "body": [
+      "12 月 10 日，Runlayer 宣布完成 9000 万美元 B 轮，估值 8.5 亿美元，ICONIQ 领投，Khosla、Headline、Felicis 跟投，纳德拉、苏莱曼和 LinkedIn 前 CEO 韦纳都以个人身份参与。这一轮一周内谈成，是它一年里的第三次融资，累计 1.32 亿美元。",
+      "它卖的不是模型，是控制层。公司里每个部门都在自己买 AI 助手，谁在用、能碰哪些数据、出错谁担责，很少有人说得清。Runlayer 把这堆助手统一接入、统一授权、留审计记录，客户里有 AppLovin、Gusto、Hertz 这类大公司。",
+      "一周谈完、估值抬到 8.5 亿，说明买方的紧迫感已经进了预算：agent 铺开的速度快过治理工具。钱也在往这一层流，不投更强的 agent，投 agent 的闸门。",
+      "风险是这层很容易被平台自己收走。模型厂商和云厂商都在做 agent 管理面板，第三方能不能守住，取决于它是否真的跨厂商、跨模型，而不是只绑一家。"
+    ],
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+    "tags": [
+      "agent 治理",
+      "企业软件",
+      "B 轮"
+    ],
+    "track": "软件"
+  },
+  {
+    "id": "20261211-02",
+    "date": "2026-12-10",
+    "domain": "投资",
+    "task": "投资_软件",
+    "title": "理财助手拿到 4500 万美元，赌的是敢替你动钱",
+    "stand": "B 轮由 Bessemer 领投，五家机构同框。",
+    "body": [
+      "12 月 10 日，Oolka 宣布完成 4500 万美元 B 轮，Bessemer Venture Partners 领投，Prosus、Accel、Lightspeed 和 Z47 跟投。它的产品叫 Dhruva，是一个替用户打理个人财务的 AI 助手。",
+      "和记账类产品不同，它想往前走一步：看账户、比价、给调仓建议，条件允许时代用户执行。每往前一步，牌照和赔付责任就多一层，这也是同类产品大多停在建议环节的原因。",
+      "资本愿意在 B 轮下重注，是因为个人理财是少数结果能算清的场景，省下多少钱可以直接量化，按效果收费天然站得住。这也是今年软件收费形态变化的一个缩影。",
+      "它的天花板不在模型，在监管边界和银行接口。接口一断，产品就只剩一张报表。"
+    ],
+    "source": "SHAttered",
+    "url": "https://shattered.io/oolka-45-million-series-b-curium-9-million-seed-startup-news-dec-10/",
+    "tags": [
+      "金融 agent",
+      "B 轮",
+      "个人理财"
+    ],
+    "track": "软件"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "20261211-11",
+    "date": "2026-12-10",
+    "domain": "AI产品",
+    "task": "AI产品",
+    "title": "一个人的 AI 助手，开始自己花钱买算力",
+    "stand": "500 万美元种子轮，估值上限 8888 万美元。",
+    "body": [
+      "12 月 10 日，Animoca Brands 旗下的 Minds 完成 500 万美元种子轮，用 SAFE 结构，估值上限 8888 万美元，Kingsway Capital、Liberty City Ventures 等参与。",
+      "产品形态是「一个人的 agent」：用户创建自己的 Mind，给它配钱包，它用这笔钱买算力、买技能、跑自动化任务。平台上的 Mind 已超过 14 万个，注册用户 7 万，三个月里数量涨了七倍，在 OpenRouter 的个人 agent 分类里长期排前三。",
+      "它的收费不靠订阅，靠抽水流。过去四周平台上的年化交易额超过 1000 万美元，每一笔都是 agent 自己花出去的钱。这种模式的好处是收入随使用量长，坏处是用户对成本的感知很弱，账单失控时会迅速流失。",
+      "竞争压力来自平台方。大厂更希望把 agent 租给你，而不是让你拥有一个带钱包的助手。Minds 的位置取决于它能不能把技能市场做起来，让第三方愿意在上面卖能力。"
+    ],
+    "source": "TNGlobal",
+    "url": "https://technode.global/2026/12/10/animoca-brands-ai-agent-platform-minds-raises-5m-seed-round/",
+    "tags": [
+      "个人 agent",
+      "钱包",
+      "种子轮"
+    ]
+  }
+]
