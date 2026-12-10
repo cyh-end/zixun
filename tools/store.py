@@ -18,7 +18,7 @@ import argparse, json, os, sys, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RECORDS = os.path.join(ROOT, "data", "records.jsonl")
 REQUIRED = ["id", "date", "domain", "title", "body"]
-DOMAINS = {"广告", "投资", "科技", "商业"}
+DOMAINS = {"广告", "投资", "科技", "商业", "制度"}
 # 三层只在「投资」「商业」内部生效，其他分类 track 一律留空
 TRACKED = {"投资", "商业"}
 TRACKS = {"软件", "硬件", "软硬结合"}
