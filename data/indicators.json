@@ -1,0 +1,81 @@
+{
+  "updated": "2026-12-10",
+  "note": "指标线的基线。每次采集后把 latest 写成新值、把旧 latest 挪到 prev，并记 as_of 与 url。有新数据发布就出一条资讯，不论涨跌。",
+  "indicators": [
+    {
+      "key": "us_hourly_earnings_yoy",
+      "name": "美国私营部门平均时薪同比",
+      "answers": "劳动收入还在不在涨",
+      "unit": "%",
+      "latest": 3.0,
+      "prev": 3.1,
+      "as_of": "2026-11",
+      "source": "BLS 就业报告",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "cadence": "每月第一个周五"
+    },
+    {
+      "key": "us_weekly_hours",
+      "name": "美国私营部门平均周工时",
+      "answers": "劳动时间在被压缩还是拉长",
+      "unit": "小时",
+      "latest": 34.4,
+      "prev": 34.4,
+      "as_of": "2026-11",
+      "source": "BLS 就业报告",
+      "url": "https://pro.thestreet.com/market-commentary/november-payrolls-fall-unexpectedly-but-unemployment-drops-to-4-0",
+      "cadence": "每月第一个周五"
+    },
+    {
+      "key": "us_lfpr",
+      "name": "美国劳动参与率",
+      "answers": "人是退出了劳动力，还是被吸收了",
+      "unit": "%",
+      "latest": 61.8,
+      "prev": 61.9,
+      "as_of": "2026-11",
+      "source": "BLS 就业报告",
+      "url": "https://www.jec.senate.gov/posts_rep/6k-jobs-lost-in-november-unexpectedly-unemployment-rate-ticks-down-to-4-0-percent-da270413/",
+      "cadence": "每月第一个周五"
+    },
+    {
+      "key": "labor_share_of_income",
+      "name": "劳动收入占国民收入比重",
+      "answers": "分配的天平是不是真的在偏",
+      "unit": "%",
+      "latest": null,
+      "prev": null,
+      "as_of": null,
+      "source": "OECD / BEA / 国家统计局",
+      "url": "",
+      "cadence": "季度",
+      "todo": "首轮采集：OECD Labour Share、美国 BEA 劳动报酬占增加值、中国劳动者报酬占 GDP"
+    },
+    {
+      "key": "ai_capital_concentration",
+      "name": "AI 资本收益集中度",
+      "answers": "增量财富落在多少只手里",
+      "unit": "CR5 %",
+      "latest": null,
+      "prev": null,
+      "as_of": null,
+      "source": "上市公司财报 / 指数集中度",
+      "url": "",
+      "cadence": "季度",
+      "todo": "用头部 AI 相关公司利润占标普 500 比重、或七巨头市值占比作代理"
+    },
+    {
+      "key": "nonwage_income_share",
+      "name": "不依赖工资的收入与公共服务占比",
+      "answers": "离开工资，人还能不能活",
+      "unit": "%",
+      "latest": null,
+      "prev": null,
+      "as_of": null,
+      "source": "各国社保与财政统计",
+      "url": "",
+      "cadence": "年度",
+      "todo": "转移支付 + 公共服务折价 占居民总收入比重"
+    }
+  ]
+}

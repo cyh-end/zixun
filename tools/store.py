@@ -22,6 +22,7 @@ DOMAINS = {"广告", "投资", "科技", "商业", "制度"}
 # 三层只在「投资」「商业」内部生效，其他分类 track 一律留空
 TRACKED = {"投资", "商业"}
 TRACKS = {"软件", "硬件", "软硬结合"}
+SUB_LINES = {"事件", "指标"}   # 制度下的两条线
 
 
 def load():
@@ -51,11 +52,14 @@ def normalize(raw, task):
     if raw["domain"] not in DOMAINS:
         raise ValueError(f'{raw["id"]} domain 必须是 {"/".join(DOMAINS)}')
     track = (raw.get("track") or "").strip()
-    if raw["domain"] in TRACKED:
+    if raw["domain"] in ("投资", "商业"):
         if track not in TRACKS:
             raise ValueError(f'{raw["id"]} {raw["domain"]}条目 track 必须是 {"/".join(TRACKS)}')
+    elif raw["domain"] == "制度":
+        if track not in SUB_LINES:
+            raise ValueError(f'{raw["id"]} 制度条目 track 必须是 事件/指标')
     elif track:
-        raise ValueError(f'{raw["id"]} 只有投资/商业条目能带 track，当前 domain={raw["domain"]}')
+        raise ValueError(f'{raw["id"]} 只有投资/商业/制度条目能带 track，当前 domain={raw["domain"]}')
     return {
         "id": raw["id"],
         "date": raw["date"],

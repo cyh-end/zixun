@@ -180,11 +180,15 @@ const DATA = /*__DATA__*/ null;
 <script>
 const COLOR = { "广告":"var(--ads)", "投资":"var(--biz)", "科技":"var(--tech)", "商业":"var(--fin)", "制度":"#6B5570" };
 const ORDER = ["全部","广告","投资","科技","商业","制度"];
-/* 三层只活在「投资」「商业」内部，广告和科技不参与 */
-const TRACKED = ["投资","商业"];
-const TRACKS = ["软件","硬件","软硬结合"];
-const TCOLOR = { "软件":"var(--ads)", "硬件":"var(--tech)", "软硬结合":"var(--biz)" };
-const TORDER = { "软件":0, "硬件":1, "软硬结合":2 };
+/* 二级只活在「投资」「商业」「制度」内部，广告和科技不参与 */
+const SUBS = {
+  "投资": ["软件","硬件","软硬结合"],
+  "商业": ["软件","硬件","软硬结合"],
+  "制度": ["事件","指标"]
+};
+const TRACKED = Object.keys(SUBS);
+const TCOLOR = { "软件":"var(--ads)", "硬件":"var(--tech)", "软硬结合":"var(--biz)", "事件":"#6B5570", "指标":"#8A6A2F" };
+const TORDER = { "软件":0, "硬件":1, "软硬结合":2, "事件":0, "指标":1 };
 const WINDOW_DAYS = 7;
 
 let filter = "全部", trackFilter = "全部";
@@ -240,7 +244,7 @@ function renderTabs(){
   const biz = pool.filter(c=>c.domain===filter);
   subs.hidden = false;
   subs.innerHTML = "";
-  ["全部", ...TRACKS].forEach(name=>{
+  ["全部", ...SUBS[filter]].forEach(name=>{
     const n = name==="全部" ? biz.length : biz.filter(c=>c.track===name).length;
     const b = document.createElement("button");
     b.className="sub"; b.setAttribute("role","tab");
