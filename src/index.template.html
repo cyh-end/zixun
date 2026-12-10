@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>情报台</title>
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@500;600;700&family=Noto+Sans+SC:wght@300;400;500&display=swap">
+<style>
+:root{
+  --paper:#FBFAF7;--ink:#191817;--ink-2:#3F3E3C;--ink-3:#7D7B76;--ink-4:#B4B2AC;
+  --rule:#E8E5DD;
+  --ads:#A8492F;--biz:#8A6A26;--tech:#2E5F73;--fin:#4A5B3E;
+  --unread:#C8442E;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);
+  font-family:"Noto Sans SC",-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",Arial,sans-serif;
+  line-height:1.6;padding-bottom:60px}
+
+/* 顶栏 */
+.bar{position:sticky;top:0;z-index:30;background:rgba(251,250,247,.94);
+  backdrop-filter:saturate(150%) blur(14px);-webkit-backdrop-filter:saturate(150%) blur(14px);
+  border-bottom:1px solid var(--rule)}
+.bar-in{max-width:720px;margin:0 auto;padding:15px 22px 0}
+.masthead{display:flex;align-items:baseline;justify-content:space-between;gap:14px}
+.brand{font-family:"Noto Serif SC",serif;font-weight:700;font-size:20px;letter-spacing:.16em}
+.brand span{color:var(--ink-4);font-size:10px;letter-spacing:.18em;margin-left:9px;
+  font-family:"Noto Sans SC",sans-serif;font-weight:400}
+.sync{font-size:11px;color:var(--ink-4);white-space:nowrap}
+.tabs{display:flex;margin-top:13px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;border:0;background:none;cursor:pointer;font-family:inherit;font-size:13px;
+  color:var(--ink-4);padding:9px 0;margin-right:26px;border-bottom:2px solid transparent;
+  transition:color .15s,border-color .15s;white-space:nowrap;letter-spacing:.02em}
+.tab b{font-weight:400;font-size:10px;margin-left:4px;vertical-align:super;opacity:.8}
+.tab:hover{color:var(--ink-2)}
+.tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--ink);font-weight:500}
+.tab[aria-selected="true"] b{color:var(--ink-3)}
+
+.wrap{max-width:720px;margin:0 auto;padding:0 22px}
+
+/* ===== 今日核心 ===== */
+.brief{margin:22px 0 0;background:#FFF;border:1px solid var(--rule);border-radius:3px;overflow:hidden}
+.brief-h{display:flex;align-items:center;gap:10px;padding:13px 18px;cursor:pointer;user-select:none}
+.brief-h:hover{background:#FCFBF8}
+.brief-k{font-size:11px;letter-spacing:.18em;font-weight:500;color:var(--ink)}
+.brief-k::before{content:"";display:inline-block;width:3px;height:11px;background:var(--unread);
+  margin-right:8px;vertical-align:-1px;border-radius:1px}
+.brief-n{font-size:10.5px;color:var(--ink-4);letter-spacing:.04em}
+.brief-tg{margin-left:auto;font-size:11px;color:var(--ink-4);display:flex;align-items:center;gap:6px}
+.brief-tg i{display:block;width:6px;height:6px;border-right:1.2px solid currentColor;
+  border-bottom:1.2px solid currentColor;transform:rotate(45deg);transition:transform .2s;margin-top:-3px}
+.brief.closed .brief-tg i{transform:rotate(-135deg);margin-top:0}
+.brief-b{max-height:600px;overflow:hidden;transition:max-height .28s ease,opacity .2s;
+  border-top:1px solid var(--rule);opacity:1}
+.brief.closed .brief-b{max-height:0;opacity:0;border-top-color:transparent}
+.brief-in{padding:16px 18px 18px}
+.brief-lede{font-family:"Noto Serif SC",serif;font-size:15px;line-height:1.9;color:var(--ink-2);
+  margin-bottom:12px;letter-spacing:.005em}
+.brief-pts{list-style:none}
+.brief-pts li{display:flex;gap:9px;padding:8px 0;font-size:13px;line-height:1.7;color:var(--ink-2);
+  cursor:pointer;border-top:1px dotted var(--rule);transition:color .15s}
+.brief-pts li:first-child{border-top:0}
+.brief-pts li:hover{color:var(--ink)}
+.brief-pts li:hover .bp-n{color:var(--unread)}
+.bp-n{flex:0 0 auto;font-family:"Noto Serif SC",serif;font-size:11px;color:var(--ink-4);
+  letter-spacing:.04em;padding-top:2px}
+.brief-audio{display:flex;align-items:center;gap:10px;margin-top:14px;padding-top:13px;
+  border-top:1px solid var(--rule);flex-wrap:wrap}
+.listen{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--ink);background:none;
+  cursor:pointer;font-family:inherit;font-size:11.5px;letter-spacing:.06em;color:var(--ink);
+  padding:6px 13px 6px 11px;border-radius:20px;transition:background .15s,color .15s}
+.listen:hover{background:var(--ink);color:#fff}
+.listen .tri{width:0;height:0;border-left:7px solid currentColor;border-top:4.5px solid transparent;
+  border-bottom:4.5px solid transparent}
+.listen.on{background:var(--ink);color:#fff}
+.audio-note{font-size:10.5px;color:var(--ink-4);letter-spacing:.04em}
+
+/* ===== 分组 ===== */
+.grp{display:flex;align-items:baseline;gap:9px;padding:26px 0 2px}
+.grp-t{font-size:11px;letter-spacing:.16em;color:var(--ink-3);font-weight:500}
+.grp-n{font-size:10.5px;color:var(--ink-4)}
+.grp-line{flex:1;height:1px;background:var(--rule);transform:translateY(-3px)}
+.grp.read-grp{padding-top:34px}
+.grp.read-grp .grp-t{color:var(--ink-4)}
+
+/* 资讯条 */
+.story{padding:22px 0 20px;border-bottom:1px solid var(--rule);cursor:pointer;
+  position:relative;padding-right:42px}
+.story:last-of-type{border-bottom:0}
+.story:hover .t-title{opacity:.72}
+.kicker{display:flex;align-items:center;gap:8px;margin-bottom:9px;font-size:11px;letter-spacing:.06em}
+.k-domain{color:var(--c);font-weight:500;letter-spacing:.1em}
+.k-sep{width:14px;height:1px;background:var(--rule)}
+.k-meta{color:var(--ink-4);letter-spacing:.02em}
+.t-title{font-family:"Noto Serif SC",serif;font-size:21px;font-weight:600;line-height:1.46;
+  letter-spacing:-.01em;color:var(--ink);
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;transition:opacity .15s}
+.story.open .t-title{-webkit-line-clamp:unset;display:block}
+.stand{font-size:14px;color:var(--ink-3);line-height:1.72;margin-top:10px;font-weight:300;letter-spacing:.01em}
+.body{margin-top:14px}
+.body p{font-family:"Noto Serif SC",serif;font-size:15px;line-height:1.92;color:var(--ink-2);
+  margin-bottom:13px;letter-spacing:.005em}
+.body p:last-child{margin-bottom:0}
+.story:not(.open) .body{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+  mask-image:linear-gradient(180deg,#000 50%,transparent 100%);
+  -webkit-mask-image:linear-gradient(180deg,#000 50%,transparent 100%)}
+.story.open .body{display:block;mask-image:none;-webkit-mask-image:none}
+.foot{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-top:16px;
+  opacity:0;max-height:0;overflow:hidden;transition:opacity .2s,max-height .2s}
+.story.open .foot{opacity:1;max-height:60px}
+.tag{font-size:10.5px;color:var(--ink-4);background:#F3F0E8;border-radius:2px;padding:2px 7px;
+  letter-spacing:.03em;white-space:nowrap}
+.link{margin-left:auto;font-size:11.5px;color:var(--ink-3);text-decoration:none;
+  border-bottom:1px solid var(--ink-4);padding-bottom:1px}
+.link:hover{color:var(--ink);border-color:var(--ink)}
+
+/* 播放按钮 */
+.play{position:absolute;right:0;top:20px;width:30px;height:30px;border-radius:50%;
+  border:1px solid var(--rule);background:#fff;cursor:pointer;display:flex;align-items:center;
+  justify-content:center;transition:border-color .15s,background .15s;padding:0}
+.play:hover{border-color:var(--ink)}
+.play .tri{width:0;height:0;border-left:7px solid var(--ink-3);border-top:4.5px solid transparent;
+  border-bottom:4.5px solid transparent;margin-left:2px}
+.play.on{border-color:var(--ink);background:var(--ink)}
+.play.on .tri{display:none}
+.play.on::before,.play.on::after{content:"";width:2px;height:9px;background:#fff;border-radius:1px}
+.play.on::before{margin-right:2.5px}
+.play.on::after{margin-left:2.5px}
+
+.story.playing::after{content:"";position:absolute;left:-22px;top:24px;bottom:22px;width:2px;
+  background:var(--unread);border-radius:1px}
+.story.is-read .t-title{color:#4A4945}
+.story.flash{animation:flash 1.6s ease}
+@keyframes flash{0%{background:#FBF3E4}100%{background:transparent}}
+.empty{padding:60px 0;text-align:center;color:var(--ink-4);font-size:13px}
+.tail{padding:26px 0 40px;text-align:center;font-size:10.5px;color:var(--ink-4);letter-spacing:.1em}
+
+@media (max-width:640px){
+  .bar-in,.wrap{padding-left:17px;padding-right:17px}
+  .t-title{font-size:18.5px}
+  .stand{font-size:13px}
+  .body p{font-size:14px;line-height:1.9}
+  .tab{margin-right:20px}
+  .brief-in{padding:14px 15px 16px}
+  .brief-h{padding:12px 15px}
+  .brief-lede{font-size:14px}
+  .story{padding-right:40px}
+  .story.playing::after{left:-17px}
+}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="bar-in">
+    <div class="masthead">
+      <div class="brand">情报台<span>INFORMATION DESK</span></div>
+      <div class="sync" id="syncTxt">同步 12-10</div>
+    </div>
+    <nav class="tabs" id="tabs" role="tablist"></nav>
+  </div>
+</header>
+
+<main class="wrap" id="list"></main>
+<audio id="player" preload="none"></audio>
+
+<script>
+const DATA = /*__DATA__*/ null;
+</script>
+<script>
+const COLOR = { "互联网":"var(--ads)", "硬件":"var(--tech)", "软硬结合":"var(--biz)" };
+const ORDER = ["全部","互联网","硬件","软硬结合"];
+const WINDOW_DAYS = 7;
+
+let filter = "全部";
+const readKey = "intel_read_v5", briefKey = "intel_brief_closed";
+let readSet = (()=>{ try{ return new Set(JSON.parse(localStorage.getItem(readKey)||"[]")); }catch(e){ return new Set(); } })();
+const saveRead = ()=>{ try{ localStorage.setItem(readKey, JSON.stringify([...readSet])); }catch(e){} };
+let briefClosed = (()=>{ try{ return localStorage.getItem(briefKey)==="1"; }catch(e){ return false; } })();
+let openSet = new Set();
+
+/* 播放：队列里夹「转场提示」，只在自动接续时出现 */
+const player = document.getElementById("player");
+let queue = [], qi = -1, curId = null;
+
+function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+const md = d => d.slice(5);
+
+function inWindow(){
+  const pool = DATA.cards.slice().sort((a,b)=> a.date < b.date ? 1 : -1);
+  const base = new Date(pool[0].date + "T00:00:00");
+  return pool.filter(c=>{
+    const t = new Date(c.date + "T00:00:00");
+    return Math.round((base - t)/86400000) < WINDOW_DAYS;
+  });
+}
+
+function renderTabs(){
+  const pool = inWindow();
+  const tabs = document.getElementById("tabs");
+  tabs.innerHTML = "";
+  ORDER.forEach(name=>{
+    const n = name==="全部" ? pool.length : pool.filter(c=>c.track===name).length;
+    const b = document.createElement("button");
+    b.className="tab"; b.setAttribute("role","tab");
+    b.setAttribute("aria-selected", filter===name ? "true":"false");
+    b.innerHTML = `<span>${name}</span><b>${n}</b>`;
+    b.onclick = ()=>{ filter=name; render(); };
+    tabs.appendChild(b);
+  });
+}
+
+function renderBrief(){
+  const b = DATA.brief;
+  const n = inWindow().filter(c=>c.audio).length;
+  const on = !!curId && !player.paused;
+  document.getElementById("briefHost").innerHTML = `
+  <section class="brief${briefClosed?" closed":""}" id="brief">
+    <div class="brief-h" id="briefH">
+      <span class="brief-k">今日核心</span>
+      <span class="brief-n">${b.points.length} 条</span>
+      <span class="brief-tg">${briefClosed?"展开":"收起"}<i></i></span>
+    </div>
+    <div class="brief-b"><div class="brief-in">
+      <p class="brief-lede">${esc(b.lede)}</p>
+      <ul class="brief-pts">
+        ${b.points.map((p,i)=>`<li data-idx="${i}"><span class="bp-n">${String(i+1).padStart(2,"0")}</span><span>${esc(p)}</span></li>`).join("")}
+      </ul>
+      <div class="brief-audio">
+        <button class="listen${on?" on":""}" id="listenAll"><span class="tri"></span><span>${on?"暂停":"连播全部"}</span></button>
+        <span class="audio-note">${n} 条语音 · 播完自动接下一段</span>
+      </div>
+    </div></div>
+  </section>`;
+
+  document.getElementById("briefH").onclick = ()=>{
+    const box = document.getElementById("brief");
+    briefClosed = box.classList.toggle("closed");
+    document.querySelector(".brief-tg").innerHTML = (briefClosed?"展开":"收起") + "<i></i>";
+    try{ localStorage.setItem(briefKey, briefClosed?"1":"0"); }catch(e){}
+  };
+
+  document.querySelectorAll(".brief-pts li").forEach(li=>{
+    li.onclick = ()=>{
+      const card = document.querySelectorAll(".story")[li.dataset.idx];
+      if(!card) return;
+      card.scrollIntoView({behavior:"smooth", block:"center"});
+      card.classList.add("open","flash");
+      openSet.add(card.dataset.id);
+      setTimeout(()=>card.classList.remove("flash"), 1700);
+    };
+  });
+
+  document.getElementById("listenAll").onclick = e=>{
+    e.stopPropagation();
+    if(curId && !player.paused){ player.pause(); return; }
+    if(curId && player.paused){ player.play(); return; }
+    const first = document.querySelector(".story");
+    if(first) startFrom(first.dataset.id);
+  };
+}
+
+function cardHTML(c){
+  const read = readSet.has(c.id);
+  const playing = curId === c.id && !player.paused;
+  return `
+  <article class="story${read?" is-read":""}${openSet.has(c.id)?" open":""}${playing?" playing":""}" data-id="${c.id}"
+           style="--c:${COLOR[c.track]||"#7D7B76"}">
+    ${c.audio ? `<button class="play${playing?" on":""}" data-play="${c.id}" aria-label="播放这一条"><span class="tri"></span></button>` : ""}
+    <div class="kicker">
+      <span class="k-domain">${esc(c.track)}</span>
+      <span class="k-sep"></span>
+      <span class="k-meta">${esc(c.domain)}　${md(c.date)}　${esc(c.source)}</span>
+    </div>
+    <h2 class="t-title">${esc(c.title)}</h2>
+    <p class="stand">${esc(c.stand)}</p>
+    <div class="body">${c.body.map(p=>`<p>${esc(p)}</p>`).join("")}</div>
+    <div class="foot">
+      ${(c.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}
+      ${c.url ? `<a class="link" href="${esc(c.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">原文 →</a>` : ""}
+    </div>
+  </article>`;
+}
+
+function markRead(el){
+  if(readSet.has(el.dataset.id)) return;
+  readSet.add(el.dataset.id); saveRead();
+  el.classList.add("is-read");
+}
+
+/* ---------- 播放 ---------- */
+function startFrom(id){
+  const pool = inWindow().filter(c=> filter==="全部" || c.track===filter).filter(c=>c.audio);
+  const i = pool.findIndex(c=>c.id===id);
+  if(i < 0) return;
+  queue = [];
+  for(let k=i; k<pool.length; k++){
+    queue.push({t:"card", id:pool[k].id, src:pool[k].audio});
+    if(k < pool.length-1 && DATA.transition) queue.push({t:"gap", src:DATA.transition});
+  }
+  playAt(0);
+}
+
+function playAt(i){
+  if(i < 0 || i >= queue.length){ stopPlay(); return; }
+  qi = i;
+  const item = queue[i];
+  player.src = item.src;
+  player.play().catch(()=>{});
+  if(item.t === "card") curId = item.id;
+  syncPlayState();
+  player.onended = ()=> playAt(qi + 1);
+}
+
+function stopPlay(){
+  player.pause(); curId = null;
+  document.querySelectorAll(".story").forEach(el=> el.classList.remove("playing"));
+  document.querySelectorAll(".play").forEach(b=> b.classList.remove("on"));
+  const l = document.getElementById("listenAll");
+  if(l){ l.classList.remove("on"); l.querySelector("span:last-child").textContent = "连播全部"; }
+}
+
+function syncPlayState(){
+  document.querySelectorAll(".story").forEach(el=> el.classList.toggle("playing", el.dataset.id === curId));
+  document.querySelectorAll(".play").forEach(b=> b.classList.toggle("on", b.dataset.play === curId));
+  const l = document.getElementById("listenAll");
+  if(l){
+    const on = !!curId && !player.paused;
+    l.classList.toggle("on", on);
+    l.querySelector("span:last-child").textContent = on ? "暂停" : "连播全部";
+  }
+  const el = document.querySelector(`.story[data-id="${curId}"]`);
+  if(el && !player.paused) el.scrollIntoView({behavior:"smooth", block:"center"});
+}
+
+/* ---------- 渲染 ---------- */
+function render(){
+  renderTabs();
+
+  const pool = inWindow().filter(c=> filter==="全部" || c.track===filter);
+  const unread = pool.filter(c=>!readSet.has(c.id));
+  const read   = pool.filter(c=> readSet.has(c.id));
+
+  let h = `<div id="briefHost"></div>`;
+  if(!pool.length){
+    h += `<div class="empty">最近 7 天这个分类还没有内容</div>`;
+  } else {
+    h += `<div class="grp"><span class="grp-t">未读</span><span class="grp-n">${unread.length} 条</span><span class="grp-line"></span></div>`;
+    h += unread.length ? unread.map(cardHTML).join("") : `<div class="empty" style="padding:26px 0">都看完了</div>`;
+    if(read.length){
+      h += `<div class="grp read-grp"><span class="grp-t">已读</span><span class="grp-n">${read.length} 条</span><span class="grp-line"></span></div>`;
+      h += read.map(cardHTML).join("");
+    }
+  }
+  h += `<div class="tail">仅显示最近 ${WINDOW_DAYS} 天 · 更早的已归档</div>`;
+
+  document.getElementById("list").innerHTML = h;
+  document.getElementById("syncTxt").textContent = "同步 " + DATA.updated.slice(5);
+  renderBrief();
+
+  document.querySelectorAll(".story").forEach(el=>{
+    el.addEventListener("click", e=>{
+      if(e.target.closest(".play") || e.target.closest("a")) return;
+      const id = el.dataset.id;
+      markRead(el);
+      if(openSet.has(id)){
+        openSet.delete(id); el.classList.remove("open");
+        setTimeout(render, 140);
+      } else {
+        openSet.add(id); el.classList.add("open");
+      }
+    });
+  });
+
+  document.querySelectorAll(".play").forEach(btn=>{
+    btn.addEventListener("click", e=>{
+      e.stopPropagation();
+      const id = btn.dataset.play;
+      if(curId === id && !player.paused){ player.pause(); return; }
+      if(curId === id && player.paused){ player.play(); return; }
+      startFrom(id);
+    });
+  });
+}
+
+player.addEventListener("pause", ()=>{ if(curId) syncPlayState(); });
+player.addEventListener("play", ()=>{ syncPlayState(); });
+
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+#!/usr/bin/env python3
+"""所有资讯任务的统一入口：把产出归一化后追加到 data/records.jsonl（一张表）。
+
+用法：
+  # 某个任务产出了一个 JSON（数组或 {cards:[...]}），落表
+  python3 tools/store.py add --file /tmp/new.json --task 行业情报
+
+  # 看看表里有什么
+  python3 tools/store.py stats
+
+规则：
+  - 以 id 为唯一键，重复的整条替换，不产生第二条
+  - 必填字段缺失直接拒收，并打印缺哪条哪项，不写半条
+  - 只追加，不改历史；表按季度切分由 archive 处理
+"""
+import argparse, json, os, sys, datetime
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+RECORDS = os.path.join(ROOT, "data", "records.jsonl")
+REQUIRED = ["id", "date", "track", "domain", "title", "body"]
+TRACKS = {"互联网", "硬件", "软硬结合"}
+DOMAINS = {"广告", "商业", "科技", "财经"}
+
+
+def load():
+    rows = []
+    if not os.path.exists(RECORDS):
+        return rows
+    with open(RECORDS, encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            if line:
+                rows.append(json.loads(line))
+    return rows
+
+
+def save(rows):
+    tmp = RECORDS + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        for r in rows:
+            f.write(json.dumps(r, ensure_ascii=False) + "\n")
+    os.replace(tmp, RECORDS)   # 原子替换，写坏了也不会清空旧表
+
+
+def normalize(raw, task):
+    errs = [k for k in REQUIRED if not raw.get(k)]
+    if errs:
+        raise ValueError(f'{raw.get("id","?")} 缺字段：{",".join(errs)}')
+    if raw["track"] not in TRACKS:
+        raise ValueError(f'{raw["id"]} track 必须是 {"/".join(TRACKS)}')
+    if raw["domain"] not in DOMAINS:
+        raise ValueError(f'{raw["id"]} domain 必须是 {"/".join(DOMAINS)}')
+    return {
+        "id": raw["id"],
+        "date": raw["date"],
+        "track": raw["track"],
+        "domain": raw["domain"],
+        "task": task or raw.get("task", ""),
+        "title": raw["title"].strip(),
+        "stand": raw.get("stand", "").strip(),
+        "body": [p.strip() for p in raw["body"] if p.strip()],
+        "source": raw.get("source", ""),
+        "url": raw.get("url", ""),
+        "tags": raw.get("tags", []),
+        "audio": raw.get("audio", ""),
+        "created": raw.get("created") or datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
+    }
+
+
+def cmd_add(args):
+    data = json.load(open(args.file, encoding="utf-8"))
+    items = data if isinstance(data, list) else data.get("cards", [])
+    rows = load()
+    index = {r["id"]: i for i, r in enumerate(rows)}
+    added = replaced = 0
+    for raw in items:
+        rec = normalize(raw, args.task)
+        if rec["id"] in index:
+            rows[index[rec["id"]]] = rec
+            replaced += 1
+        else:
+            rows.append(rec)
+            index[rec["id"]] = len(rows) - 1
+            added += 1
+    save(rows)
+    print(f"新增 {added} 条，替换 {replaced} 条，表内共 {len(rows)} 条")
+
+
+def cmd_stats(args):
+    rows = load()
+    if not rows:
+        print("表是空的")
+        return
+    by_task, by_track, by_domain = {}, {}, {}
+    for r in rows:
+        by_task[r.get("task", "?")] = by_task.get(r.get("task", "?"), 0) + 1
+        t = r.get("track", "未标")
+        by_track[t] = by_track.get(t, 0) + 1
+        by_domain[r["domain"]] = by_domain.get(r["domain"], 0) + 1
+    dates = sorted(r["date"] for r in rows)
+    print(f"共 {len(rows)} 条 · {dates[0]} ~ {dates[-1]}")
+    print("按任务：" + "　".join(f"{k} {v}" for k, v in by_task.items()))
+    print("按轨道：" + "　".join(f"{k} {v}" for k, v in by_track.items()))
+    print("按领域：" + "　".join(f"{k} {v}" for k, v in by_domain.items()))
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    a = sub.add_parser("add"); a.add_argument("--file", required=True); a.add_argument("--task", default="")
+    sub.add_parser("stats")
+    args = ap.parse_args()
+    {"add": cmd_add, "stats": cmd_stats}[args.cmd](args)
