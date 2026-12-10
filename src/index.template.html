@@ -256,12 +256,17 @@ const ORDER = ["全部","广告","投资","商业","大模型","AI产品","制�
 const SUBS = {
   "投资": ["软件","硬件","软硬结合","上市"],
   "商业": ["软件","硬件","软硬结合"],
-  "AI产品": ["AI产品","拆解"],
+  "AI产品": ["产品速写","拆解"],
   "制度": ["事件","指标"]
 };
 const TRACKED = Object.keys(SUBS);
-const TCOLOR = { "软件":"var(--ads)", "硬件":"var(--tech)", "软硬结合":"var(--biz)", "事件":"#6B5570", "指标":"#8A6A2F", "上市":"#7A5C3E", "AI产品":"#5B6B3F", "拆解":"#5A5468" };
-const TORDER = { "软件":0, "硬件":1, "软硬结合":2, "事件":0, "指标":1, "上市":3, "AI产品":0, "拆解":1 };
+const TCOLOR = { "软件":"var(--ads)", "硬件":"var(--tech)", "软硬结合":"var(--biz)", "事件":"#6B5570", "指标":"#8A6A2F", "上市":"#7A5C3E", "产品速写":"#5B6B3F", "AI产品":"#5B6B3F", "拆解":"#5A5468" };
+const TORDER = { "软件":0, "硬件":1, "软硬结合":2, "事件":0, "指标":1, "上市":3, "产品速写":0, "AI产品":0, "拆解":1 };
+/* 「产品速写」= track 为空或 AI产品，历史条目不用回填也能归位 */
+function matchTrack(c, name){
+  if(name==="产品速写") return !c.track || c.track==="AI产品" || c.track==="产品速写";
+  return c.track===name;
+}
 const WINDOW_DAYS = 7;
 
 let filter = "全部", trackFilter = "全部";
@@ -291,7 +296,7 @@ function inWindow(){
 function currentPool(){
   let pool = inWindow().filter(c=> filter==="全部" || c.domain===filter);
   if(TRACKED.includes(filter)){
-    if(trackFilter!=="全部") pool = pool.filter(c=>c.track===trackFilter);
+    if(trackFilter!=="全部") pool = pool.filter(c=> matchTrack(c, trackFilter));
     pool = pool.slice().sort((a,b)=>(TORDER[a.track]??9)-(TORDER[b.track]??9)
       || (a.date<b.date?1:a.date>b.date?-1:0));
   }
@@ -318,7 +323,7 @@ function renderTabs(){
   subs.hidden = false;
   subs.innerHTML = "";
   ["全部", ...SUBS[filter]].forEach(name=>{
-    const n = name==="全部" ? biz.length : biz.filter(c=>c.track===name).length;
+    const n = name==="全部" ? biz.length : biz.filter(c=> matchTrack(c, name)).length;
     const b = document.createElement("button");
     b.className="sub"; b.setAttribute("role","tab");
     b.setAttribute("aria-selected", trackFilter===name ? "true":"false");
