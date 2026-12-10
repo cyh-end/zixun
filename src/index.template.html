@@ -36,6 +36,14 @@ body{background:var(--paper);color:var(--ink);
 .tab:hover{color:var(--ink-2)}
 .tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--ink);font-weight:500}
 .tab[aria-selected="true"] b{color:var(--ink-3)}
+.subs{display:flex;gap:8px;margin:0 0 4px;padding:0 0 10px;overflow-x:auto;scrollbar-width:none}
+.subs::-webkit-scrollbar{display:none}
+.subs[hidden]{display:none}
+.sub{border:1px solid var(--line,#E6E3DC);background:none;cursor:pointer;font-family:inherit;font-size:11.5px;
+  color:var(--ink-4);padding:4px 11px;border-radius:999px;white-space:nowrap;transition:color .15s,border-color .15s,background .15s}
+.sub b{font-weight:400;font-size:9.5px;margin-left:3px;opacity:.7}
+.sub:hover{color:var(--ink-2);border-color:var(--ink-4)}
+.sub[aria-selected="true"]{color:#fff;background:var(--ink);border-color:var(--ink)}
 
 .wrap{max-width:720px;margin:0 auto;padding:0 22px}
 
@@ -159,6 +167,7 @@ body{background:var(--paper);color:var(--ink);
       <div class="sync" id="syncTxt">同步 12-10</div>
     </div>
     <nav class="tabs" id="tabs" role="tablist"></nav>
+    <nav class="subs" id="subs" role="tablist" hidden></nav>
   </div>
 </header>
 
@@ -169,11 +178,15 @@ body{background:var(--paper);color:var(--ink);
 const DATA = /*__DATA__*/ null;
 </script>
 <script>
-const COLOR = { "互联网":"var(--ads)", "硬件":"var(--tech)", "软硬结合":"var(--biz)" };
-const ORDER = ["全部","互联网","硬件","软硬结合"];
+const COLOR = { "广告":"var(--ads)", "商业":"var(--biz)", "科技":"var(--tech)", "财经":"var(--fin)" };
+const ORDER = ["全部","广告","商业","科技","财经"];
+/* 三层只活在「商业」内部，其他一级分类不参与 */
+const TRACKS = ["软件","硬件","软硬结合"];
+const TCOLOR = { "软件":"var(--ads)", "硬件":"var(--tech)", "软硬结合":"var(--biz)" };
+const TORDER = { "软件":0, "硬件":1, "软硬结合":2 };
 const WINDOW_DAYS = 7;
 
-let filter = "全部";
+let filter = "全部", trackFilter = "全部";
 const readKey = "intel_read_v5", briefKey = "intel_brief_closed";
 let readSet = (()=>{ try{ return new Set(JSON.parse(localStorage.getItem(readKey)||"[]")); }catch(e){ return new Set(); } })();
 const saveRead = ()=>{ try{ localStorage.setItem(readKey, JSON.stringify([...readSet])); }catch(e){} };
@@ -196,18 +209,44 @@ function inWindow(){
   });
 }
 
+/* 当前列表：一级分类筛 + 商业内二级筛 + 商业内按软件→硬件→软硬结合排 */
+function currentPool(){
+  let pool = inWindow().filter(c=> filter==="全部" || c.domain===filter);
+  if(filter==="商业"){
+    if(trackFilter!=="全部") pool = pool.filter(c=>c.track===trackFilter);
+    pool = pool.slice().sort((a,b)=>(TORDER[a.track]??9)-(TORDER[b.track]??9)
+      || (a.date<b.date?1:a.date>b.date?-1:0));
+  }
+  return pool;
+}
+
 function renderTabs(){
   const pool = inWindow();
   const tabs = document.getElementById("tabs");
   tabs.innerHTML = "";
   ORDER.forEach(name=>{
-    const n = name==="全部" ? pool.length : pool.filter(c=>c.track===name).length;
+    const n = name==="全部" ? pool.length : pool.filter(c=>c.domain===name).length;
     const b = document.createElement("button");
     b.className="tab"; b.setAttribute("role","tab");
     b.setAttribute("aria-selected", filter===name ? "true":"false");
     b.innerHTML = `<span>${name}</span><b>${n}</b>`;
-    b.onclick = ()=>{ filter=name; render(); };
+    b.onclick = ()=>{ filter=name; if(name!=="商业") trackFilter="全部"; render(); };
     tabs.appendChild(b);
+  });
+
+  const subs = document.getElementById("subs");
+  if(filter!=="商业"){ subs.hidden = true; subs.innerHTML = ""; return; }
+  const biz = pool.filter(c=>c.domain==="商业");
+  subs.hidden = false;
+  subs.innerHTML = "";
+  ["全部", ...TRACKS].forEach(name=>{
+    const n = name==="全部" ? biz.length : biz.filter(c=>c.track===name).length;
+    const b = document.createElement("button");
+    b.className="sub"; b.setAttribute("role","tab");
+    b.setAttribute("aria-selected", trackFilter===name ? "true":"false");
+    b.innerHTML = `<span>${name}</span><b>${n}</b>`;
+    b.onclick = ()=>{ trackFilter=name; render(); };
+    subs.appendChild(b);
   });
 }
 
@@ -266,12 +305,12 @@ function cardHTML(c){
   const playing = curId === c.id && !player.paused;
   return `
   <article class="story${read?" is-read":""}${openSet.has(c.id)?" open":""}${playing?" playing":""}" data-id="${c.id}"
-           style="--c:${COLOR[c.track]||"#7D7B76"}">
+           style="--c:${(c.domain==="商业" ? TCOLOR[c.track] : COLOR[c.domain])||"#7D7B76"}">
     ${c.audio ? `<button class="play${playing?" on":""}" data-play="${c.id}" aria-label="播放这一条"><span class="tri"></span></button>` : ""}
     <div class="kicker">
-      <span class="k-domain">${esc(c.track)}</span>
+      <span class="k-domain">${esc(c.domain)}${c.track?` · ${esc(c.track)}`:""}</span>
       <span class="k-sep"></span>
-      <span class="k-meta">${esc(c.domain)}　${md(c.date)}　${esc(c.source)}</span>
+      <span class="k-meta">${md(c.date)}　${esc(c.source)}</span>
     </div>
     <h2 class="t-title">${esc(c.title)}</h2>
     <p class="stand">${esc(c.stand)}</p>
@@ -291,7 +330,7 @@ function markRead(el){
 
 /* ---------- 播放 ---------- */
 function startFrom(id){
-  const pool = inWindow().filter(c=> filter==="全部" || c.track===filter).filter(c=>c.audio);
+  const pool = currentPool().filter(c=>c.audio);
   const i = pool.findIndex(c=>c.id===id);
   if(i < 0) return;
   queue = [];
@@ -338,7 +377,7 @@ function syncPlayState(){
 function render(){
   renderTabs();
 
-  const pool = inWindow().filter(c=> filter==="全部" || c.track===filter);
+  const pool = currentPool();
   const unread = pool.filter(c=>!readSet.has(c.id));
   const read   = pool.filter(c=> readSet.has(c.id));
 
