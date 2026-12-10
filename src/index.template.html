@@ -156,6 +156,28 @@ body{background:var(--paper);color:var(--ink);
   .story{padding-right:40px}
   .story.playing::after{left:-17px}
 }
+
+/* 指标表 */
+.itab{margin:30px 0 6px;border-top:1px solid var(--line);padding-top:22px}
+.itab-h{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:4px}
+.itab-t{font-size:15px;font-weight:700;letter-spacing:.02em}
+.itab-n{font-size:11.5px;color:var(--muted)}
+.itab-f{font-size:11.5px;color:var(--muted);line-height:1.7;margin-top:14px}
+.ir{padding:14px 0;border-bottom:1px solid var(--line)}
+.ir:last-of-type{border-bottom:none}
+.ir-top{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+.ir-name{font-size:13px;line-height:1.5;color:#2c2a26}
+.ir-val{font-size:21px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.01em;white-space:nowrap}
+.ir-val i{font-size:11px;font-weight:500;color:var(--muted);font-style:normal;margin-left:2px}
+.ir-meta{display:flex;align-items:center;gap:10px;margin-top:6px;font-size:11.5px;color:var(--muted);flex-wrap:wrap}
+.ir-d{font-variant-numeric:tabular-nums;padding:1px 6px;border-radius:3px;background:#F1EFEA;color:#4a463f}
+.ir-d.up{background:#EAF0EA;color:#3F6B45}
+.ir-d.down{background:#F5ECEA;color:#8A4B3E}
+.ir-q{margin-left:auto;font-size:11.5px;color:var(--muted);background:none;border:none;padding:2px 0;cursor:pointer;border-bottom:1px dashed #CFCBC2;font-family:inherit}
+.ir-note{display:none;margin-top:10px;padding:11px 13px;background:#FAF8F3;border-radius:6px;font-size:12px;line-height:1.85;color:#4a463f}
+.ir-note b{font-weight:600;color:#2c2a26}
+.ir.open .ir-note{display:block}
+.ir-pend .ir-val{color:var(--muted);font-size:15px}
 </style>
 </head>
 <body>
@@ -379,6 +401,30 @@ function syncPlayState(){
 }
 
 /* ---------- 渲染 ---------- */
+
+/* 指标表：只在「制度 → 指标」下出现，是长期基线，不受 7 天窗口限制 */
+function indicatorTable(){
+  const list = DATA.indicators || [];
+  if(!list.length) return "";
+  const head = `<div class="itab-h"><span class="itab-t">指标基线</span>
+    <span class="itab-n">${list.length} 项 · 更新至 ${esc((DATA.indUpdated||"").slice(0,7))}</span></div>`;
+  const rows = list.map((it,i)=>{
+    const v = (it.latest===null||it.latest===undefined) ? `<span class="ir-val">待采集</span>`
+      : `<span class="ir-val">${esc(it.latest)}<i>${esc(it.unit||"")}</i></span>`;
+    const dcls = it.delta>0 ? "up" : it.delta<0 ? "down" : "";
+    const d = it.delta_text ? `<span class="ir-d ${dcls}">${esc(it.delta_text)}</span>` : "";
+    return `<div class="ir${it.latest===null?" ir-pend":""}" data-i="${i}">
+      <div class="ir-top"><span class="ir-name">${esc(it.name)}</span>${v}</div>
+      <div class="ir-meta">${d}<span>${esc(it.as_of||"—")}</span><span>${esc(it.cadence||"")}</span>
+        <button class="ir-q" type="button">口径</button></div>
+      <div class="ir-note"><b>怎么来的　</b>${esc(it.derive||"")}<br><b>要注意　</b>${esc(it.caveat||"")}<br><b>来源　</b>${esc(it.source||"")}${it.url?` · <a href="${esc(it.url)}" target="_blank" rel="noopener">原文</a>`:""}</div>
+    </div>`;
+  }).join("");
+  return `<section class="itab">${head}${rows}
+    <div class="itab-f">各指标的统计频率与口径不同，只能各自纵向比，不横向相加或排名。表内数值取各自最新一次公开发布，含修正值。</div>
+  </section>`;
+}
+
 function render(){
   renderTabs();
 
@@ -397,6 +443,7 @@ function render(){
       h += read.map(cardHTML).join("");
     }
   }
+  if(filter==="制度" && trackFilter==="指标") h += indicatorTable();
   h += `<div class="tail">仅显示最近 ${WINDOW_DAYS} 天 · 更早的已归档</div>`;
 
   document.getElementById("list").innerHTML = h;
@@ -414,6 +461,13 @@ function render(){
       } else {
         openSet.add(id); el.classList.add("open");
       }
+    });
+  });
+
+  document.querySelectorAll(".ir-q").forEach(btn=>{
+    btn.addEventListener("click", e=>{
+      e.stopPropagation();
+      btn.closest(".ir").classList.toggle("open");
     });
   });
 

@@ -9,6 +9,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TPL = os.path.join(ROOT, "src", "index.template.html")
 RECORDS = os.path.join(ROOT, "data", "records.jsonl")
 BRIEF = os.path.join(ROOT, "data", "brief.json")
+IND = os.path.join(ROOT, "data", "indicators.json")
 OUTP = os.path.join(ROOT, "index.html")
 WINDOW_DAYS = 7
 
@@ -34,11 +35,14 @@ def main():
             if (base - datetime.date.fromisoformat(r["date"])).days < WINDOW_DAYS]
 
     brief = json.load(open(BRIEF, encoding="utf-8"))
+    ind = json.load(open(IND, encoding="utf-8")) if os.path.exists(IND) else {"indicators": []}
     data = {
         "updated": brief.get("updated", ""),
         "transition": brief.get("transition", ""),
         "brief": {"lede": brief.get("lede", ""), "points": brief.get("points", [])},
         "cards": kept,
+        "indicators": ind.get("indicators", []),
+        "indUpdated": ind.get("updated", ""),
     }
 
     tpl = open(TPL, encoding="utf-8").read()
