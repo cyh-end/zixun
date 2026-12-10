@@ -1,0 +1,65 @@
+{
+  "updated": "2026-12-10",
+  "title": "AI 长期关注这三个问题",
+  "intro": "判断 AI 有没有真的开始替代劳动，不看模型能力，看这三件事。三个问题对应三个阶段：招聘需求下降、流程自动化、人力实质减少。顺序不一定严格发生。",
+  "note": "只在结论发生变化时更新，日常数据发布不改这一段。改了就在这里留日期。",
+  "items": [
+    {
+      "key": "entry_level",
+      "q": "企业有没有系统性减少初级岗位招聘？",
+      "stage": "第一阶段 · 招聘需求下降",
+      "status": "已经出现",
+      "level": "on",
+      "criteria": "业务规模还在涨，但要求两年以内经验的岗位占比持续下降；同时资深岗没有同步收缩。只有前者是周期，两者同时出现才是结构变化。",
+      "finding": "出现了，而且不是经济周期。软件开发者岗位里要求两年以内经验的占比，从 2022 年初的 19.3% 降到 2026 年初的 14.1%，要求十年以上的从 10.7% 升到 15.9%。同期开发者总就业仍在增长，企业不是不招人，是不再招人来学着干。同样的形态也出现在律师助理、市场助理、数据科学家。",
+      "facts": [
+        "22–25 岁在 AI 高暴露职业的就业相对下降 16%，同职业的资深员工稳定或增长（斯坦福 Digital Economy Lab，ADP 数据）",
+        "科技大厂应届招聘比 2019 年降约 65%，早期创业公司降约 76%（SignalFire 2026）",
+        "八类 AI 暴露岗位的初级职位比 2023 年初低 51.5%，软件工程 −66%，客服 −61%（ResumeUp）"
+      ],
+      "as_of": "2026-12",
+      "sources": [
+        {"name": "Fortune / Burning Glass + Girls Who Code", "url": "https://fortune.com/2026/12/08/young-workers-ai-entry-level-software-jobs-bar-going-up-burning-glass-girls-who-code/"},
+        {"name": "LinkedIn 劳动力市场更新", "url": "https://economicgraph.linkedin.com/content/dam/me/economicgraph/en-us/PDF/AI-Labor-Market-Update-April2026.pdf"}
+      ]
+    },
+    {
+      "key": "end_to_end",
+      "q": "AI 能不能独立跑完一整条业务流程？",
+      "stage": "第二阶段 · 流程自动化",
+      "status": "局部出现",
+      "level": "mid",
+      "criteria": "从需求分析、方案制定、执行、质检到交付，全链条由 AI 跑完，人只在旁边看。单点任务做得好不算，要能对结果负责。",
+      "finding": "单环节已经跑通，跨部门的完整流程还没到。客服是最靠前的一个：Zendesk 敢把计价改成按 AI 解决的对话收费，说明它对机器独立收尾这件事有把握，公司自报 AI 处理了 80%–90% 的客服交互。线索筛选也到了这一步，HubSpot 敢按合格线索收 10 美元一条。但再往上走，涉及跨团队协调、责任认定、例外处理的流程，仍然要人兜。",
+      "facts": [
+        "Zendesk 12 月起按 AI 解决的对话计费，只对 72 小时内没被重开的工单收钱",
+        "Salesforce 用「agentic work units」计量 AI 交付的工作量，累计 24 亿个单位，Agentforce ARR 8 亿美元、同比增 169%",
+        "能端到端跑完的仍集中在边界清晰、可验证成败的流程，例如客服和线索筛选"
+      ],
+      "as_of": "2026-12",
+      "sources": [
+        {"name": "Customer Service Manager / Zendesk", "url": "https://customerservicemanager.com/zendesk-moves-to-outcome-based-ai-pricing-as-customer-service-shifts-toward-ai-agents/"},
+        {"name": "Salesforce FY26 Q4 财报", "url": "https://s205.q4cdn.com/626266368/files/doc_financials/2026/q4/CRM-Q4-FY26-Earnings-Press-Release.pdf"}
+      ]
+    },
+    {
+      "key": "headcount",
+      "q": "营收在涨的公司，人是不是真的少了？",
+      "stage": "第三阶段 · 人力实质减少",
+      "status": "已经出现，归因待定",
+      "level": "mid",
+      "criteria": "营收和产出没有下降，员工数持续往下走，而且公司能说清这种减少主要来自 AI，不是来自去层级、砍业务或者周期性降本。",
+      "finding": "现象有了，因果关系还没被严格证明。亚马逊三个月裁掉 3 万企业岗位、约占其企业员工 9%，同期营收仍在增长，CEO 贾西事先就说过 AI 会让企业员工总数下降。Salesforce 的客服团队从约 9000 人减到 5000 人，首席执行官的表述是需要更少的人头，因为 Agentforce 接走了工作量，而公司 FY26 营收 415 亿美元、同比增 10%。问题在于这些公司同时也在去层级、砍非核心业务，AI 到底贡献了多少，外部算不出来。",
+      "facts": [
+        "2026 年科技业裁员超过 12 万人，多数公司营收创纪录，省下的钱流向 AI 与算力投资",
+        "亚马逊 2025 年 10 月裁 1.4 万、2026 年 1 月再裁 1.6 万，2026 年内又有多轮千人级调整",
+        "判断卡点：缺少「同等产出下人数减少」的对照组，公司披露的都是自己的说法"
+      ],
+      "as_of": "2026-12",
+      "sources": [
+        {"name": "TechCrunch 裁员名单", "url": "https://techcrunch.com/2026/07/25/the-running-list-major-tech-layoffs-in-2026-where-employers-cited-ai/"},
+        {"name": "36 氪：超 12 万人被裁", "url": "https://m.36kr.com/p/3869562814797062"}
+      ]
+    }
+  ]
+}

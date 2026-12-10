@@ -178,6 +178,34 @@ body{background:var(--paper);color:var(--ink);
 .ir-note b{font-weight:600;color:#2c2a26}
 .ir.open .ir-note{display:block}
 .ir-pend .ir-val{color:var(--muted);font-size:15px}
+
+/* 三问模块 */
+.qmod{margin:34px 0 6px;border-top:1px solid var(--line);padding-top:24px}
+.qmod-h{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:6px}
+.qmod-t{font-size:15px;font-weight:700;letter-spacing:.02em}
+.qmod-n{font-size:11.5px;color:var(--muted)}
+.qmod-i{font-size:12px;line-height:1.85;color:var(--muted);margin-bottom:20px}
+.qi{padding:18px 0;border-bottom:1px solid var(--line)}
+.qi:last-of-type{border-bottom:none}
+.qi-top{display:flex;align-items:flex-start;gap:9px;margin-bottom:8px}
+.qi-num{flex:none;width:19px;height:19px;border-radius:50%;background:#EFEBE2;color:#5B564D;
+  font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.qi-q{font-size:14px;font-weight:600;line-height:1.6;color:#26241f}
+.qi-badge{flex:none;margin-left:auto;font-size:10.5px;padding:2px 7px;border-radius:3px;white-space:nowrap;margin-top:3px}
+.qi-badge.on{background:#F5E9E6;color:#8A4B3E}
+.qi-badge.mid{background:#F7F1E3;color:#7A5F26}
+.qi-badge.off{background:#EFEFEC;color:#77736B}
+.qi-stage{font-size:11px;color:var(--muted);margin:0 0 10px 28px;letter-spacing:.02em}
+.qi-find{font-size:13px;line-height:1.95;color:#33302a;margin:0 0 12px 28px}
+.qi-sub{margin:0 0 10px 28px;padding:12px 14px;background:#FAF8F3;border-radius:6px}
+.qi-sub b{font-size:11px;color:#8A8378;font-weight:600;letter-spacing:.06em;display:block;margin-bottom:6px}
+.qi-sub ul{margin:0;padding-left:15px}
+.qi-sub li{font-size:12px;line-height:1.85;color:#4a463f;margin-bottom:3px}
+.qi-sub li:last-child{margin-bottom:0}
+.qi-src{margin-left:28px;font-size:11.5px;color:var(--muted)}
+.qi-src a{color:var(--muted);text-decoration:none;border-bottom:1px solid #DDD8CE;margin-right:12px}
+.qi-src a:hover{color:#26241f}
+.qmod-f{font-size:11.5px;color:var(--muted);line-height:1.7;margin-top:16px}
 </style>
 </head>
 <body>
@@ -425,6 +453,34 @@ function indicatorTable(){
   </section>`;
 }
 
+
+/* AI 三问：长期问题清单，只在结论变化时更新 */
+function questionModule(){
+  const q = DATA.questions || {};
+  const list = q.items || [];
+  if(!list.length) return "";
+  const rows = list.map((it,i)=>`
+    <div class="qi">
+      <div class="qi-top">
+        <span class="qi-num">${i+1}</span>
+        <span class="qi-q">${esc(it.q)}</span>
+        <span class="qi-badge ${esc(it.level||"off")}">${esc(it.status||"未出现")}</span>
+      </div>
+      <div class="qi-stage">${esc(it.stage||"")}</div>
+      <p class="qi-find">${esc(it.finding||"")}</p>
+      <div class="qi-sub"><b>怎么判断</b>${esc(it.criteria||"")}</div>
+      ${(it.facts||[]).length?`<div class="qi-sub"><b>手里的证据</b><ul>${it.facts.map(f=>`<li>${esc(f)}</li>`).join("")}</ul></div>`:""}
+      <div class="qi-src">${(it.sources||[]).map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join("")}<span>${esc(it.as_of||"")}</span></div>
+    </div>`).join("");
+  return `<section class="qmod">
+    <div class="qmod-h"><span class="qmod-t">${esc(q.title||"AI 长期关注这三个问题")}</span>
+      <span class="qmod-n">更新至 ${esc(q.updated||"")}</span></div>
+    <div class="qmod-i">${esc(q.intro||"")}</div>
+    ${rows}
+    <div class="qmod-f">${esc(q.note||"")}</div>
+  </section>`;
+}
+
 function render(){
   renderTabs();
 
@@ -443,7 +499,7 @@ function render(){
       h += read.map(cardHTML).join("");
     }
   }
-  if(filter==="制度" && trackFilter==="指标") h += indicatorTable();
+  if(filter==="制度" && trackFilter==="指标"){ h += indicatorTable(); h += questionModule(); }
   h += `<div class="tail">仅显示最近 ${WINDOW_DAYS} 天 · 更早的已归档</div>`;
 
   document.getElementById("list").innerHTML = h;

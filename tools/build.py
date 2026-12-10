@@ -10,6 +10,7 @@ TPL = os.path.join(ROOT, "src", "index.template.html")
 RECORDS = os.path.join(ROOT, "data", "records.jsonl")
 BRIEF = os.path.join(ROOT, "data", "brief.json")
 IND = os.path.join(ROOT, "data", "indicators.json")
+QUES = os.path.join(ROOT, "data", "questions.json")
 OUTP = os.path.join(ROOT, "index.html")
 WINDOW_DAYS = 7
 
@@ -36,6 +37,7 @@ def main():
 
     brief = json.load(open(BRIEF, encoding="utf-8"))
     ind = json.load(open(IND, encoding="utf-8")) if os.path.exists(IND) else {"indicators": []}
+    qs = json.load(open(QUES, encoding="utf-8")) if os.path.exists(QUES) else {}
     data = {
         "updated": brief.get("updated", ""),
         "transition": brief.get("transition", ""),
@@ -43,6 +45,7 @@ def main():
         "cards": kept,
         "indicators": ind.get("indicators", []),
         "indUpdated": ind.get("updated", ""),
+        "questions": qs,
     }
 
     tpl = open(TPL, encoding="utf-8").read()
