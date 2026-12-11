@@ -92,6 +92,13 @@ body{background:var(--paper);color:var(--ink);
 .grp.read-grp{padding-top:34px}
 .grp.read-grp .grp-t{color:var(--ink-4)}
 
+/* 日期分隔线：每天一条，最新的一天在最上面 */
+.dayline{display:flex;align-items:center;gap:10px;padding:20px 0 4px;
+  font-size:11.5px;letter-spacing:.1em;color:var(--ink-3);font-weight:500}
+.dayline.is-today{color:var(--unread)}
+.dayline i{flex:1;height:1px;background:var(--rule)}
+.dayline b{font-weight:400;font-size:10px;color:var(--ink-4);letter-spacing:.04em;margin-left:2px}
+
 /* 资讯条 */
 .story{padding:22px 0 20px;border-bottom:1px solid var(--rule);cursor:pointer;
   position:relative;padding-right:42px}
@@ -101,6 +108,8 @@ body{background:var(--paper);color:var(--ink);
 .k-domain{color:var(--c);font-weight:500;letter-spacing:.1em}
 .k-sep{width:14px;height:1px;background:var(--rule)}
 .k-meta{color:var(--ink-4);letter-spacing:.02em}
+.k-pd{color:var(--ink-3);font-weight:500}
+.k-ev{color:var(--ink-4)}
 .t-title{font-family:"Noto Serif SC",serif;font-size:21px;font-weight:600;line-height:1.46;
   letter-spacing:-.01em;color:var(--ink);
   display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;transition:opacity .15s}
@@ -282,12 +291,22 @@ let queue = [], qi = -1, curId = null;
 
 function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
 const md = d => d.slice(5);
+const pd = c => c.pdate || c.date;          // 更新日期（入库那天）
+const WD = ["周日","周一","周二","周三","周四","周五","周六"];
+function dayLabel(d){
+  const t = new Date(d + "T00:00:00");
+  return `${t.getMonth()+1} 月 ${t.getDate()} 日`;
+}
+function dayWeek(d){
+  const t = new Date(d + "T00:00:00");
+  return WD[t.getDay()];
+}
 
 function inWindow(){
-  const pool = DATA.cards.slice().sort((a,b)=> a.date < b.date ? 1 : -1);
-  const base = new Date(pool[0].date + "T00:00:00");
+  const pool = DATA.cards.slice().sort((a,b)=> pd(a) < pd(b) ? 1 : -1);
+  const base = new Date(pd(pool[0]) + "T00:00:00");
   return pool.filter(c=>{
-    const t = new Date(c.date + "T00:00:00");
+    const t = new Date(pd(c) + "T00:00:00");
     return Math.round((base - t)/86400000) < WINDOW_DAYS;
   });
 }
@@ -298,7 +317,7 @@ function currentPool(){
   if(TRACKED.includes(filter)){
     if(trackFilter!=="全部") pool = pool.filter(c=> matchTrack(c, trackFilter));
     pool = pool.slice().sort((a,b)=>(TORDER[a.track]??9)-(TORDER[b.track]??9)
-      || (a.date<b.date?1:a.date>b.date?-1:0));
+      || (pd(a)<pd(b)?1:pd(a)>pd(b)?-1:0));
   }
   return pool;
 }
@@ -416,7 +435,7 @@ function cardHTML(c){
     <div class="kicker">
       <span class="k-domain">${esc(c.domain)}${c.track?` · ${esc(c.track)}`:""}</span>
       <span class="k-sep"></span>
-      <span class="k-meta">${md(c.date)}　${esc(c.source)}</span>
+      <span class="k-meta"><b class="k-pd">${md(pd(c)).replace("-","/")}</b>　${esc(c.source)}</span>
     </div>
     <h2 class="t-title">${esc(c.title)}</h2>
     <p class="stand">${esc(c.stand)}</p>
@@ -428,6 +447,20 @@ function cardHTML(c){
       ${c.url ? `<a class="link" href="${esc(c.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">原文 →</a>` : ""}
     </div>
   </article>`;
+}
+
+function listHTML(arr, today){
+  let out = "", last = "";
+  arr.forEach(c=>{
+    const d = pd(c);
+    if(d !== last){
+      const n = arr.filter(x=> pd(x) === d).length;
+      out += `<div class="dayline${d===today?" is-today":""}"><span>${dayLabel(d)}<b>${dayWeek(d)} · ${n} 条</b></span><i></i></div>`;
+      last = d;
+    }
+    out += cardHTML(c);
+  });
+  return out;
 }
 
 function markRead(el){
@@ -540,16 +573,19 @@ function render(){
   const pool = currentPool();
   const unread = pool.filter(c=>!readSet.has(c.id));
   const read   = pool.filter(c=> readSet.has(c.id));
+  const today = DATA.updated ? DATA.updated.slice(0,10) : (pool[0] ? pd(pool[0]) : "");
+  const byDate = (a,b)=> pd(a) < pd(b) ? 1 : pd(a) > pd(b) ? -1 : (a.id < b.id ? -1 : 1);
+  unread.sort(byDate); read.sort(byDate);
 
   let h = `<div id="briefHost"></div>`;
   if(!pool.length){
     h += `<div class="empty">最近 7 天这个分类还没有内容</div>`;
   } else {
     h += `<div class="grp"><span class="grp-t">未读</span><span class="grp-n">${unread.length} 条</span><span class="grp-line"></span></div>`;
-    h += unread.length ? unread.map(cardHTML).join("") : `<div class="empty" style="padding:26px 0">都看完了</div>`;
+    h += unread.length ? listHTML(unread, today) : `<div class="empty" style="padding:26px 0">都看完了</div>`;
     if(read.length){
       h += `<div class="grp read-grp"><span class="grp-t">已读</span><span class="grp-n">${read.length} 条</span><span class="grp-line"></span></div>`;
-      h += read.map(cardHTML).join("");
+      h += listHTML(read, today);
     }
   }
   if(filter==="制度" && trackFilter==="指标"){ h += indicatorTable(); h += questionModule(); }

@@ -30,10 +30,16 @@ def main():
     if not rows:
         raise SystemExit("records.jsonl 是空的")
 
-    rows.sort(key=lambda r: (r["date"], r["id"]), reverse=True)
-    base = datetime.date.fromisoformat(rows[0]["date"])
+    # 「更新日期」= 入库那天的日期（created 的前 10 位），事件日期 date 保留在卡片里
+    for r in rows:
+        r["pdate"] = (r.get("created") or "")[:10] or r["date"]
+
+    # 最新更新日期在前；同一天内按当天编排顺序（id 升序）
+    rows.sort(key=lambda r: r["id"])
+    rows.sort(key=lambda r: r["pdate"], reverse=True)
+    base = datetime.date.fromisoformat(rows[0]["pdate"])
     kept = [r for r in rows
-            if (base - datetime.date.fromisoformat(r["date"])).days < WINDOW_DAYS]
+            if (base - datetime.date.fromisoformat(r["pdate"])).days < WINDOW_DAYS]
 
     brief = json.load(open(BRIEF, encoding="utf-8"))
     ind = json.load(open(IND, encoding="utf-8")) if os.path.exists(IND) else {"indicators": []}
