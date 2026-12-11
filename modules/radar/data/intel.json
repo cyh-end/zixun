@@ -1,0 +1,3568 @@
+{
+ "products": [
+  {
+   "id": "chatgpt",
+   "name": "ChatGPT",
+   "logoText": "GPT",
+   "web": true,
+   "ios": true,
+   "android": true,
+   "category": "llm",
+   "pay": "freemium",
+   "access": "vpn",
+   "link": "https://chatgpt.com",
+   "company": "OpenAI（美国）",
+   "companyBg": "2015 年成立于旧金山，创始人含 Sam Altman、Ilya Sutskever 等。2026 年 6 月已官宣递交 IPO 申请文件（未确定上市时间表）。截至 2026 年，公开口径周活跃用户约 12 亿，企业客户贡献营收约四成。",
+   "desc": "全球用户量最大的通用 AI 助手，2026 年主力模型为 GPT-5.6 三档（Sol 旗舰 / Terra 均衡 / Luna 快速廉价），并已把 Codex、ChatGPT Work 整合为工作场景入口。",
+   "features": [
+    {
+     "name": "通用对话与深度推理",
+     "desc": "日常问答和复杂推理的主入口",
+     "modules": [
+      "GPT-5.6 Sol / Terra / Luna 三档模型切换",
+      "最大推理努力（max）模式，可让模型长时间深度思考",
+      "105 万 token 上下文，单次可读整个代码库或超长文档",
+      "Composer 预测：自动建议下一条消息（Pro）"
+     ]
+    },
+    {
+     "name": "Agent 与工作流",
+     "desc": "从对话转向“替你干活”",
+     "modules": [
+      "Ultra 模式：默认 4 个子 Agent 并行协作",
+      "ChatGPT Work（Pro / Enterprise）承接岗位级工作流",
+      "Codex 桌面端：多文件改码、跑测试、给 diff",
+      "Programmatic Tool Calling：工具链在内存中编排执行"
+     ]
+    },
+    {
+     "name": "文件与多模态",
+     "desc": "把资料与图像变成可问答对象",
+     "modules": [
+      "PDF / Word / Excel 解析与总结",
+      "Google Drive 文件在 Library 内直接挂载引用",
+      "图片理解、图表解读、文生图",
+      "语音输入与朗读"
+     ]
+    },
+    {
+     "name": "自定义与生态",
+     "desc": "把能力固化成工具",
+     "modules": [
+      "自定义 GPTs 创建与发布",
+      "项目（Projects）独立记忆设置：默认记忆 / 项目专属记忆",
+      "插件与 MCP 工具接入"
+     ]
+    },
+    {
+     "name": "商业化形态",
+     "desc": "多条收入线并行",
+     "modules": [
+      "Free / Go（8 美元/月）/ Plus / Pro 订阅",
+      "免费版与 Go 版测试广告（回答底部，标注广告）",
+      "API 按 token 计费",
+      "企业版按席位"
+     ]
+    }
+   ],
+   "crowd": "个人用户、知识工作者、开发者、中小企业与大型企业",
+   "need": "通用问答、写作润色、研究检索、代码辅助、文档处理、自动化任务执行",
+   "pricing": "Free 免费；Go 8 美元/月（部分地区带广告）；Plus 20 美元/月起；Pro 更高额度；企业版按席位；API 按 token 计费。",
+   "revenue": "未上市但已递交 IPO 申请；公开口径企业营收占比约四成，具体财务以招股书为准。2026 年 1 月起开启广告测试，8 美元低价档在全球铺开。",
+   "growth": [
+    {
+     "m": "10 月",
+     "v": 88,
+     "label": "49.9 亿次访问"
+    },
+    {
+     "m": "11 月",
+     "v": 95,
+     "label": "约 51 亿（估）"
+    },
+    {
+     "m": "12 月",
+     "v": 100,
+     "label": "约 52 亿（估）"
+    }
+   ],
+   "growthNote": "口径：网页月访问量（Exploding Topics 2026 年 10 月数据 49.9 亿次、占 AI 工具流量 47%），11–12 月为趋势估算。移动端另有约 12 亿周活口径，两者不可直接相加。",
+   "competitive": "绝对头部：用户规模、生态（GPTs / API / Codex）与品牌认知全面领先。弱点：所有档位都有额度上限，重任务成本高；部分地区访问受限；广告引入后体验存在争议。编程单项已被 Claude 系在部分榜单反超。",
+   "updates": [
+    {
+     "time": "2026-12",
+     "title": "Composer 预测正式发布 + Tax Checkup 上线",
+     "hot": true,
+     "content": "对话结束后自动建议下一条消息（按 Tab 采纳，不消耗额度）；同时上线报税自查工具，帮助整理税务材料并估算应缴/应退。",
+     "changes": [
+      "Composer 预测：桌面/网页按 Tab 采纳建议",
+      "Tax Checkup 面向美国 Free/Go/Plus/Pro 灰度",
+      "取消 Plus/Pro 的 Instant→Thinking 自动切换，改为手动选模式",
+      "项目记忆可在创建后修改为“仅项目内记忆”"
+     ],
+     "feedback": "社区评价：Composer 预测把重复提问变成一次 Tab，顺手；取消自动思考切换后，用户需要自己判断要不要开深度推理，新手反而更容易拿到浅答案。",
+     "compare": "横向对比：预测式输入目前只有 ChatGPT 做到产品级，Claude、Gemini 尚无同类；但在“超长任务稳定性”上，Claude Opus 5.5 与 Fable 5.2 仍被开发者评价更稳。综合仍是行业头部。",
+     "source": "https://help.openai.com"
+    },
+    {
+     "time": "2026-11",
+     "title": "GPT-5.6 三档模型全面可用，Ultra 多 Agent 并行",
+     "hot": true,
+     "content": "Sol / Terra / Luna 三档按任务强度选择；Ultra 模式默认 4 个子 Agent 并行拆解复杂任务。",
+     "changes": [
+      "Sol 旗舰、Terra 约半价接近上代旗舰、Luna 最廉价",
+      "Ultra：4 Agent 并行协作",
+      "上下文 105 万 token、输出上限 128K",
+      "Codex 与 ChatGPT Work 统一入口"
+     ],
+     "feedback": "社区评价：性价比明显提升，Terra 兼顾日常；Ultra 在复杂科研/工程任务上确实更快，但并行子任务的中间过程不易审计。",
+     "compare": "横向对比：Sol 在软件工程基准上与 Claude Fable 5.2 互有胜负（FrontierCode 2.0 49.0% vs 49.1%）；Terra 半价策略直接压制 Gemini 与国内模型的定价空间。属行业头部。",
+     "source": "https://openai.com/blog"
+    },
+    {
+     "time": "2026-06",
+     "title": "Codex 升级为全行业智能体工作平台",
+     "hot": false,
+     "content": "从编程工具扩展为“AI 上岗”平台，覆盖数据分析、创意设计、销售、产品设计、投研等岗位工作流。",
+     "changes": [
+      "六大岗位工作流插件",
+      "Codex 周活 500 万，其中 20% 非程序员",
+      "企业营收占比升至约四成"
+     ],
+     "feedback": "社区评价：非技术岗也能用，但工作流模板还是偏美国岗位习惯。",
+     "compare": "横向对比：与 Claude Code 的企业级 Agent 定位正面竞争，OpenAI 胜在岗位模板与生态，Claude 胜在代码质量口碑。",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "logoText": "Cl",
+   "web": true,
+   "ios": true,
+   "android": true,
+   "category": "llm",
+   "pay": "freemium",
+   "access": "vpn",
+   "link": "https://claude.ai",
+   "company": "Anthropic（美国）",
+   "companyBg": "2021 年由 Dario Amodei、Daniela Amodei 等前 OpenAI 成员创立，主打安全对齐与长上下文能力。2026 年主力模型为 Claude Fable 5.2 / Opus 5.5 / Sonnet 5.5 三代并行，企业与专业开发者渗透率高。",
+   "desc": "以长文写作、复杂分析与编程见长的通用助手，2026 年在多个开发者评测榜（Arena WebDev、FrontierCode 2.0）位居第一梯队。",
+   "features": [
+    {
+     "name": "长上下文与写作",
+     "desc": "最被认可的能力",
+     "modules": [
+      "200K–1M token 上下文",
+      "长文档精读、逐段引用与改写",
+      "结构化长文写作（报告 / 方案 / 论文）",
+      "语气与风格复刻"
+     ]
+    },
+    {
+     "name": "编程与 Agent",
+     "desc": "开发者首选之一",
+     "modules": [
+      "Fable 5.2：Arena WebDev 榜首（1822）",
+      "Opus 5.5：性价比版本，半价承担多数任务",
+      "Claude Code：终端内多文件改动、跑测试",
+      "SWE / Terminal 类基准长期靠前"
+     ]
+    },
+    {
+     "name": "研究与分析",
+     "desc": "专业场景",
+     "modules": [
+      "多文档交叉比对",
+      "数据表与图表解读",
+      "结论与风险点归纳"
+     ]
+    },
+    {
+     "name": "协作与安全",
+     "desc": "企业采购理由",
+     "modules": [
+      "Projects 项目空间",
+      "权限与审计日志",
+      "安全对齐策略与内容护栏"
+     ]
+    }
+   ],
+   "crowd": "专业写作者、研究者、开发者、企业团队",
+   "need": "长文档处理、深度写作、代码工程、合规要求高的企业场景",
+   "pricing": "Free 有额度；Pro 约 20 美元/月起；Max 更高额度；Team / Enterprise 按席位；API 按 token（Sonnet 5.5 约 2/10 美元每百万 token，Opus 5.5 约 4/20）。",
+   "revenue": "未上市，营收与估值以融资和公开报道为准（2026 年企业采购数据中占相当份额）；无官方财报。",
+   "growth": [
+    {
+     "m": "10 月",
+     "v": 86,
+     "label": "约 11.5 亿次访问"
+    },
+    {
+     "m": "11 月",
+     "v": 93,
+     "label": "约 12.4 亿（估）"
+    },
+    {
+     "m": "12 月",
+     "v": 100,
+     "label": "约 13.3 亿（估）"
+    }
+   ],
+   "growthNote": "口径：网页月访问量（Exploding Topics 2026 年 10 月约 11.5 亿次、占比 10.9%），11–12 月为趋势估算。企业侧付费增长快于消费侧。",
+   "competitive": "长文与编程口碑第一梯队，企业采购比例高；弱项是无图像生成、消费端品牌声量不及 ChatGPT、部分地区访问受限。",
+   "updates": [
+    {
+     "time": "2026-11",
+     "title": "Claude Fable 5.2 发布，登顶 WebDev 榜",
+     "hot": true,
+     "content": "新一代旗舰，在 Arena WebDev 以 1822 分登顶，领先 Opus 5.5（1820）与 Sonnet 5.5（1773）。",
+     "changes": [
+      "Arena WebDev 第一（1822）",
+      "FrontierCode 2.0 49.1%，微超 GPT-6.2 Astra 的 49.0%",
+      "LiveBench 2.0 长程 Agent 82.9 分居首",
+      "定价 8/40 美元每百万 token，为 Opus 5.5 两倍"
+     ],
+     "feedback": "社区评价：代码质量确实好，但价格是硬门槛；多数人日常还是用 Opus 5.5。",
+     "compare": "横向对比：与 GPT-5.6 Sol 在编程基准上几乎打平（差距 0.1 个百分点），但在 Terminal-Bench 4.1 上落后 Kimi K3.1 Pro（61.6% vs 68.2%）。整体属行业头部，非全面领先。",
+     "source": "https://www.anthropic.com/news"
+    },
+    {
+     "time": "2026-10",
+     "title": "Opus 5.5 成为“半价主力”",
+     "hot": false,
+     "content": "在多数任务上与旗舰差距很小，价格约为一半，成为团队默认选择。",
+     "changes": [
+      "xhigh 档 57.5 分 / 6.05 美元一任务，高于 Sonnet 5.5 的 54.7 / 10.02",
+      "image-to-WebDev 榜第一"
+     ],
+     "feedback": "社区评价：性价比路线正确，日常够用。",
+     "compare": "横向对比：与 OpenAI 的 Terra 半价档形成正面价格战；在同等成本下 Claude 的代码质量仍略优。",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "id": "gemini",
+   "name": "Gemini",
+   "logoText": "Ge",
+   "bg": "#4285F4",
+   "web": true,
+   "ios": true,
+   "android": true,
+   "category": "llm",
+   "pay": "freemium",
+   "access": "vpn",
+   "link": "https://gemini.google.com",
+   "company": "Google（美国）",
+   "companyBg": "Google 旗下大模型与助手品牌，2024 年起整合 Workspace、搜索与 Android 生态。2026 年主力为 Gemini 4 系列（Carbon / Neon），视频侧为 Veo 3.1。",
+   "desc": "与 Google 生态深度绑定的通用助手，多模态理解与视频生成（Veo 3.1）是差异化优势。",
+   "features": [
+    {
+     "name": "通用助手",
+     "desc": "Google 生态入口",
+     "modules": [
+      "Gemini 4 Carbon / Neon 两档模型",
+      "Gmail / Docs / Drive 内联调用",
+      "搜索 AI 模式联动"
+     ]
+    },
+    {
+     "name": "多模态与视频",
+     "desc": "差异化能力",
+     "modules": [
+      "图像理解与多图推理",
+      "Veo 3.1 视频生成（含原生音频）",
+      "图像/视频编辑"
+     ]
+    },
+    {
+     "name": "研究型能力",
+     "desc": "深度检索",
+     "modules": [
+      "Deep Research 多轮检索",
+      "长报告自动生成与引用",
+      "NotebookLM 文档问答联动"
+     ]
+    },
+    {
+     "name": "开发与 Agent",
+     "desc": "开发者向",
+     "modules": [
+      "AI Studio / API",
+      "函数调用与 Agent 编排",
+      "Android 系统级接入"
+     ]
+    }
+   ],
+   "crowd": "Google 生态用户、学生研究者、开发者、企业（Workspace）",
+   "need": "日常问答、邮件文档处理、深度研究、视频与图像生成",
+   "pricing": "Free 基础；Google AI Pro 约 20 美元/月（含 Veo、更高额度）；企业随 Workspace 套餐；API 按 token。",
+   "revenue": "隶属 Alphabet，无单独公开营收；AI 相关收入体现在 Google Cloud 与广告业务。",
+   "growth": [
+    {
+     "m": "10 月",
+     "v": 80,
+     "label": "约 11.8 亿次访问"
+    },
+    {
+     "m": "11 月",
+     "v": 90,
+     "label": "约 13.2 亿（估）"
+    },
+    {
+     "m": "12 月",
+     "v": 100,
+     "label": "约 14.7 亿（估）"
+    }
+   ],
+   "growthNote": "口径：网页月访问量（2026 年 10 月约 11.8 亿次、占比 11.2%，App 月活超 10 亿）；11–12 月为趋势估算。",
+   "competitive": "生态整合最好，多模态与视频能力强；弱项是美国以外部分功能受限、区域化能力差异大，长文写作口碑不及 Claude。",
+   "updates": [
+    {
+     "time": "2026-11",
+     "title": "Veo 3.1 / Omni 1.2 Flash 视频能力下放",
+     "hot": true,
+     "content": "视频生成质量与价格双优化，Omni 1.2 Flash 以约 0.07 美元/秒进入视频榜前列。",
+     "changes": [
+      "Veo 3.1 生产级输出（含音频）",
+      "Omni 1.2 Flash 低价档，约 0.07 美元/秒",
+      "新增视频编辑榜能力"
+     ],
+     "feedback": "社区评价：性价比高，但风格偏“安全牌”，创意镜头不够野。",
+     "compare": "横向对比：价格与出片稳定性优于 Sora（其消费端产品已于 2026 年 4 月停运）与 Runway，创作品味仍略逊可灵 4.0 的电影感。属行业头部。",
+     "source": "https://blog.google"
+    },
+    {
+     "time": "2026-10",
+     "title": "Gemini 4 系列分档上线",
+     "hot": false,
+     "content": "Carbon / Neon 两档覆盖旗舰与高性价比场景。",
+     "changes": [
+      "Carbon 旗舰、Neon 均衡",
+      "搜索与 Workspace 全量接入"
+     ],
+     "feedback": "社区评价：生态内很顺，出了 Google 就一般。",
+     "compare": "横向对比：多模态理解仍强于国内模型，但纯文本长文写作不如 Claude。",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "id": "doubao",
+   "name": "豆包",
+   "logoText": "豆",
+   "web": true,
+   "ios": true,
+   "android": true,
+   "category": "llm",
+   "pay": "freemium",
+   "access": "cn",
+   "link": "https://www.doubao.com",
+   "company": "字节跳动（中国）",
+   "companyBg": "字节跳动旗下通用 AI 助手，2023 年上线。2026 年月活长期居国内 AI 原生 App 第一（QuestMobile 2026 年 9 月 4.19 亿），并与即梦、剪映等内容生态打通。",
+   "desc": "国内用户规模最大的通用 AI 助手，覆盖问答、写作、图片/视频创作入口、学习与办公场景。",
+   "features": [
+    {
+     "name": "通用对话",
+     "desc": "国内最强流量入口",
+     "modules": [
+      "多轮问答与追问",
+      "长文写作与润色",
+      "多语言翻译",
+      "语音通话式交互"
+     ]
+    },
+    {
+     "name": "内容创作",
+     "desc": "与即梦/剪映联动",
+     "modules": [
+      "文生图 / 图生图入口",
+      "视频生成（Seedance 能力）",
+      "文案到成片的链路"
+     ]
+    },
+    {
+     "name": "学习与办公",
+     "desc": "高频使用场景",
+     "modules": [
+      "豆包爱学：学科解题与讲解",
+      "文档总结与表格解读",
+      "会议纪要整理"
+     ]
+    },
+    {
+     "name": "多模态",
+     "desc": "输入能力",
+     "modules": [
+      "图片识别与问答",
+      "截图解题",
+      "语音转写"
+     ]
+    }
+   ],
+   "crowd": "学生、职场人、普通大众、内容创作者",
+   "need": "日常问答、作业辅导、文案写作、图片视频生成、办公效率",
+   "pricing": "基础对话免费；会员订阅解锁更高额度与创作能力；企业版另计。",
+   "revenue": "隶属字节跳动，无单独公开营收；国内 AI 助手赛道商业化以会员 + 广告 + 生态导流为主。",
+   "growth": [
+    {
+     "m": "7 月",
+     "v": 91,
+     "label": "5.29 亿（Xsignal）"
+    },
+    {
+     "m": "9 月",
+     "v": 72,
+     "label": "4.19 亿（QuestMobile）"
+    },
+    {
+     "m": "12 月",
+     "v": 78,
+     "label": "约 4.6 亿（估）"
+    }
+   ],
+   "growthNote": "不同机构口径差异大：Xsignal 2026 年 7 月 5.29 亿、QuestMobile 2026 年 9 月 4.19 亿（同比 +143.6%）；12 月为趋势估算。柱高不代表绝对规模，仅表相对变化。",
+   "competitive": "用户规模断层第一、生态与内容生产能力最强；弱项是专业深度与海外能力，活跃率虽国内最高（2026Q1 约 33.5%）但份额增长已趋缓。",
+   "updates": [
+    {
+     "time": "2026-07",
+     "title": "Seedance 2.5 上线豆包专业版",
+     "hot": true,
+     "content": "单次生成 30 秒视频、支持多轮延长，最多 30 图 + 10 视频 + 10 音频参考。",
+     "changes": [
+      "30 秒单次生成、可多轮延长",
+      "多模态参考能力升级（图/视频/音频）",
+      "时间戳精准编辑、绿幕与视角编辑"
+     ],
+     "feedback": "社区评价：出片快且接得上剪映，专业创作者觉得可控性还差一档。",
+     "compare": "横向对比：与可灵 4.0 同代竞争，可灵在电影感与 4K/HDR 上更强，Seedance 胜在参考素材数量与编辑能力。国内属头部。",
+     "source": "https://seed.bytedance.com/zh/blog"
+    },
+    {
+     "time": "2026-01",
+     "title": "会员与创作额度体系调整",
+     "hot": false,
+     "content": "提升图片/视频生成额度与会员权益分层。",
+     "changes": [
+      "会员权益分层",
+      "创作额度提升"
+     ],
+     "feedback": "社区评价：日常够用，重度创作要额外付费。",
+     "compare": "横向对比：免费额度在三家国内助手里最宽松，属于拉新策略。",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "id": "deepseek",
+   "name": "DeepSeek",
+   "logoText": "DS",
+   "web": true,
+   "ios": true,
+   "android": true,
+   "category": "llm",
+   "pay": "freemium",
+   "access": "cn",
+   "link": "https://chat.deepseek.com",
+   "company": "深度求索（中国）",
+   "companyBg": "2023 年成立于杭州，由幻方量化背景团队创立。以开源模型与低价 API 著称，2026 年主力为 V4-Pro 系列，API 价格大幅下调。",
+   "desc": "以推理能力与极低价格著称的国产大模型，开发者与价格敏感用户的首选之一。",
+   "features": [
+    {
+     "name": "推理与问答",
+     "desc": "模型口碑最强的部分",
+     "modules": [
+      "V4-Pro 推理模型",
+      "数学 / 逻辑 / 代码题解答",
+      "长链推理展示"
+     ]
+    },
+    {
+     "name": "开放生态",
+     "desc": "开发者友好",
+     "modules": [
+      "开源权重可本地部署",
+      "API 价格极低（输入 1 元 / 输出 2 元每百万 token 级）",
+      "第三方客户端接入"
+     ]
+    },
+    {
+     "name": "文本处理",
+     "desc": "日常",
+     "modules": [
+      "长文总结",
+      "翻译",
+      "写作辅助"
+     ]
+    }
+   ],
+   "crowd": "开发者、学生研究者、价格敏感用户、需要私有化部署的团队",
+   "need": "推理题解、代码辅助、低成本批量调用、本地化部署",
+   "pricing": "C 端免费；API 极低价（2026 年 4 月 V4-Pro 输入从 10 元降至 1 元、输出 20 元降至 2 元每百万 token）。",
+   "revenue": "无公开营收与估值数据；以低价换规模，行业 Token 价格 2026 年 10 月较 2023 年基准下降约 84%。",
+   "growth": [
+    {
+     "m": "9 月",
+     "v": 70,
+     "label": "1.23 亿（QuestMobile）"
+    },
+    {
+     "m": "10 月",
+     "v": 72,
+     "label": "约 1.3 亿（估）"
+    },
+    {
+     "m": "12 月",
+     "v": 74,
+     "label": "约 1.4 亿（估）"
+    }
+   ],
+   "growthNote": "QuestMobile 2026 年 9 月 1.23 亿，同比下降 15.2%（同期模型口碑与价格均为国内最好之一）；10–12 月为趋势估算。用户时长反而高于豆包（月人均 136.7 分钟）。",
+   "competitive": "模型能力与性价比强，但产品化与生态弱，月活在下滑（2026 年 9 月同比 -15.2%）。典型“模型强、产品弱”。",
+   "updates": [
+    {
+     "time": "2026-04",
+     "title": "API 大幅降价，V4-Pro 输入价降至 1 元",
+     "hot": true,
+     "content": "输入从 10 元降至 1 元、输出从 20 元降至 2 元每百万 token。",
+     "changes": [
+      "输入价降 90%",
+      "输出价降 90%",
+      "带动国内整体 Token 价格下行"
+     ],
+     "feedback": "社区评价：便宜到可以随便跑批，但产品体验更新慢。",
+     "compare": "横向对比：价格已低于多数国产模型，接近智谱 GLM 与 Qwen 的低价档；模型能力仍属国内第一梯队。属行业头部（模型维度）。",
+     "source": "https://api-docs.deepseek.com"
+    },
+    {
+     "time": "2026-02",
+     "title": "V4 系列推理能力升级",
+     "hot": false,
+     "content": "推理链与数学能力进一步提升。",
+     "changes": [
+      "推理链更长更稳",
+      "代码题通过率提升"
+     ],
+     "feedback": "社区评价：做题很强，多轮任务不如头部产品。",
+     "compare": "横向对比：推理能力接近国际头部，产品化与多模态仍是短板。",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "id": "qwen",
+   "name": "通义千问（千问）",
+   "logoText": "千",
+   "web": true,
+   "ios": true,
+   "android": true,
+   "category": "llm",
+   "pay": "freemium",
+   "access": "cn",
+   "link": "https://tongyi.aliyun.com",
+   "company": "阿里巴巴（阿里云）",
+   "companyBg": "阿里云旗下大模型产品，2023 年发布，2026 年 1 月千问 App 全面接入淘宝、支付宝、淘宝闪购、飞猪、高德等生态，实现点外卖、购物、订机票等 AI 办事链路。",
+   "desc": "国内第二大规模通用助手，主打阿里生态内“AI 办事”（购物、出行、生活服务）。",
+   "features": [
+    {
+     "name": "通用对话",
+     "desc": "基础入口",
+     "modules": [
+      "多轮问答",
+      "长文写作",
+      "翻译与润色"
+     ]
+    },
+    {
+     "name": "AI 办事（生态交易）",
+     "desc": "最有差异化的部分",
+     "modules": [
+      "点外卖 / 购物下单",
+      "订机票酒店（飞猪 / 高德）",
+      "支付宝支付链路打通"
+     ]
+    },
+    {
+     "name": "办公与文档",
+     "desc": "B 端延伸",
+     "modules": [
+      "文档与表格解读",
+      "千问办公（独立入口）",
+      "与企业知识库对接"
+     ]
+    },
+    {
+     "name": "多模态",
+     "desc": "输入输出",
+     "modules": [
+      "图片理解",
+      "语音交互",
+      "实时翻译"
+     ]
+    }
+   ],
+   "crowd": "国内大众用户、阿里生态重度用户、企业员工",
+   "need": "日常问答、生活服务代办、办公文档处理、购物决策",
+   "pricing": "C 端免费；高级能力与 API 按量计费；云侧企业方案另计。",
+   "revenue": "隶属阿里集团，无单独公开营收；2026 年相关收入体现在阿里云与电商生态协同。",
+   "growth": [
+    {
+     "m": "6 月",
+     "v": 100,
+     "label": "1.67 亿"
+    },
+    {
+     "m": "9 月",
+     "v": 95,
+     "label": "1.58 亿"
+    },
+    {
+     "m": "12 月",
+     "v": 92,
+     "label": "约 1.5 亿（估）"
+    }
+   ],
+   "growthNote": "QuestMobile：2026 年 6 月 1.67 亿 → 9 月 1.58 亿（同比 +5076%，因基数低；季度环比 -5.4%）；12 月为趋势估算。活跃率仅约 17.1%，低于豆包一半。",
+   "competitive": "规模第二但活跃率偏低（用户来了不用），靠阿里生态能力留住人；弱项是产品黏性与模型绝对能力均不占优。",
+   "updates": [
+    {
+     "time": "2026-01",
+     "title": "千问 App 全面接入阿里生态，可点外卖订机票",
+     "hot": true,
+     "content": "打通淘宝、支付宝、飞猪、高德，实现对话内直接完成交易。",
+     "changes": [
+      "点外卖 / 购物 / 订票全链路",
+      "支付宝支付授权",
+      "高德出行联动"
+     ],
+     "feedback": "社区评价：办事确实方便，但授权与隐私顾虑不小；非阿里用户感知弱。",
+     "compare": "横向对比：生态交易闭环目前国内独一份（豆包偏内容、元宝偏微信），但模型能力不及同代竞品。属国内头部（规模维度）。",
+     "source": "https://tongyi.aliyun.com"
+    },
+    {
+     "time": "2026-09",
+     "title": "办公场景与表格自动化增强",
+     "hot": false,
+     "content": "表格分析与报告式输出能力提升。",
+     "changes": [
+      "表格自动分析",
+      "报告模板输出"
+     ],
+     "feedback": "社区评价：做周报省时间，口径仍需人工核。",
+     "compare": "横向对比：表格能力与豆包、Kimi 接近，弱于 ChatGPT 代码解释器。",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "id": "perplexity",
+   "name": "Perplexity",
+   "logoText": "Px",
+   "bg": "#1a1a1a",
+   "web": true,
+   "ios": true,
+   "android": true,
+   "category": "search",
+   "pay": "freemium",
+   "access": "vpn",
+   "link": "https://www.perplexity.ai",
+   "company": "Perplexity AI（美国）",
+   "companyBg": "2022 年成立于旧金山，定位“带引用的 AI 搜索引擎”，2026 年月访问约 9.8 亿次（占 AI 工具流量约 0.9%，绝对量在 AI 检索类第一）。",
+   "desc": "以实时检索 + 引用来源见长的 AI 检索产品，研究型问题的默认工具。",
+   "features": [
+    {
+     "name": "实时检索",
+     "desc": "核心能力",
+     "modules": [
+      "实时网页检索",
+      "回答逐条附来源链接",
+      "指定站点/时间范围检索"
+     ]
+    },
+    {
+     "name": "深度研究",
+     "desc": "长报告",
+     "modules": [
+      "多轮检索自动生成报告",
+      "报告导出与分享",
+      "学术/论文模式"
+     ]
+    },
+    {
+     "name": "文件与知识库",
+     "desc": "自有资料",
+     "modules": [
+      "上传 PDF 后问答",
+      "Spaces 专题空间",
+      "多文档比对"
+     ]
+    }
+   ],
+   "crowd": "研究者、记者、分析师、学生、需要核实来源的专业用户",
+   "need": "快速查证、带引用的事实检索、行业调研、报告初稿",
+   "pricing": "Free 无限基础检索；Pro 约 20 美元/月（更强模型与额度）；企业版另计；API 计费。",
+   "revenue": "未上市，营收与估值以公开融资披露为准；无官方财报。",
+   "growth": [
+    {
+     "m": "10 月",
+     "v": 92,
+     "label": "9.79 亿次访问"
+    },
+    {
+     "m": "11 月",
+     "v": 96,
+     "label": "约 10.2 亿（估）"
+    },
+    {
+     "m": "12 月",
+     "v": 100,
+     "label": "约 10.6 亿（估）"
+    }
+   ],
+   "growthNote": "Exploding Topics 2026 年 10 月网页访问 9.79 亿次；11–12 月为趋势估算。",
+   "competitive": "检索类第一，引用透明度最好；弱项是创作与长文能力弱、免费额度收紧后付费转化压力大。",
+   "updates": [
+    {
+     "time": "2026-10",
+     "title": "Deep Research 报告与引用可导出",
+     "hot": false,
+     "content": "深度检索报告支持结构化导出与逐条溯源。",
+     "changes": [
+      "报告导出",
+      "引用可点击溯源"
+     ],
+     "feedback": "社区评价：做行研初稿很省事，但来源质量仍需人工筛。",
+     "compare": "横向对比：引用质量优于 ChatGPT / Gemini 的联网模式，检索深度第一梯队；但报告写作不如 Claude。属行业头部（检索细分）。",
+     "source": "https://www.perplexity.ai/hub"
+    }
+   ]
+  },
+  {
+   "id": "midjourney",
+   "name": "Midjourney",
+   "logoText": "MJ",
+   "web": true,
+   "ios": false,
+   "android": false,
+   "category": "image",
+   "pay": "paid",
+   "access": "vpn",
+   "link": "https://www.midjourney.com",
+   "company": "Midjourney Inc.（美国）",
+   "companyBg": "2021 年由 David Holz 创立，小团队自研模型，早期以 Discord 机器人爆红，后推出网页版。未接受大规模外部融资，以订阅自负盈亏。2026 年仍是审美向出图的代表。",
+   "desc": "审美与艺术质感最强的文生图工具之一，设计师与创意行业的主力出图选择。",
+   "features": [
+    {
+     "name": "文生图",
+     "desc": "核心",
+     "modules": [
+      "提示词出图与参数权重",
+      "多比例多版本同批生成",
+      "风格化数值（--s）调节"
+     ]
+    },
+    {
+     "name": "参考控制",
+     "desc": "一致性",
+     "modules": [
+      "风格参考 sref",
+      "角色参考 cref",
+      "图像参考"
+     ]
+    },
+    {
+     "name": "编辑与修正",
+     "desc": "网页编辑器",
+     "modules": [
+      "局部重绘",
+      "扩图 Outpaint",
+      "变体生成 Vary",
+      "放大与细节增强"
+     ]
+    },
+    {
+     "name": "资产与授权",
+     "desc": "交付",
+     "modules": [
+      "作品库管理",
+      "按档位商用授权"
+     ]
+    }
+   ],
+   "crowd": "设计师、插画师、广告创意、内容创作者",
+   "need": "概念图、海报主视觉、角色设定、风格化视觉资产",
+   "pricing": "纯订阅、无免费额度（约 10 美元/月起）；高档位对应更多快速时长与商用授权。",
+   "revenue": "无公开营收与估值数据；以订阅规模自负盈亏（未上市）。",
+   "growth": [
+    {
+     "m": "10 月",
+     "v": 90,
+     "label": "—"
+    },
+    {
+     "m": "11 月",
+     "v": 95,
+     "label": "—"
+    },
+    {
+     "m": "12 月",
+     "v": 100,
+     "label": "—"
+    }
+   ],
+   "growthNote": "无公开访问/用户数据，柱高为示意；行业普遍认为增长已进入平台期，新功能拉动短、留存提升有限。",
+   "competitive": "审美第一梯队、社区风格资产厚；弱项：精确控制（文字/构图）不如新模型，无免费额度，门槛高。",
+   "updates": [
+    {
+     "time": "2026-09",
+     "title": "风格参考与角色一致性升级",
+     "hot": true,
+     "content": "角色参考与风格迁移更稳定，做系列图更省事。",
+     "changes": [
+      "角色一致性跨图保持",
+      "风格参考权重可调",
+      "编辑器局部重绘增强"
+     ],
+     "feedback": "社区评价：系列图好用，复杂姿势仍易崩、文字仍不擅长。",
+     "compare": "横向对比：一致性与 Flux、Seedream（即梦）差距在缩小，审美仍最好；在可控性维度已被反超。属行业头部（审美维度）。",
+     "source": "https://www.midjourney.com/updates"
+    }
+   ]
+  },
+  {
+   "id": "jimeng",
+   "name": "即梦 AI",
+   "logoText": "即",
+   "web": true,
+   "ios": true,
+   "android": false,
+   "category": "video",
+   "pay": "freemium",
+   "access": "cn",
+   "link": "https://jimeng.jianying.com",
+   "company": "字节跳动（中国）",
+   "companyBg": "字节跳动旗下 AI 创作平台，与剪映、豆包打通；模型侧使用 Seedream（图）与 Seedance（视频）系列。2026 年月活约 1200–1930 万（QuestMobile 口径波动），国内创意类 AI 前列。",
+   "desc": "图片 + 视频一站式创作工具，Seedance 2.5 让单次视频生成达 30 秒并可多轮延长。",
+   "features": [
+    {
+     "name": "视频生成",
+     "desc": "核心，Seedance 2.5",
+     "modules": [
+      "单次 30 秒生成、多轮延长",
+      "首尾帧 / 关键帧控制",
+      "多模态参考：最多 30 图 + 10 视频 + 10 音频",
+      "时间戳精准编辑、绿幕与视角编辑"
+     ]
+    },
+    {
+     "name": "图片生成",
+     "desc": "Seedream 系列",
+     "modules": [
+      "文生图 / 图生图",
+      "风格模板与批量出图",
+      "角色一致性"
+     ]
+    },
+    {
+     "name": "数字人与口播",
+     "desc": "电商场景",
+     "modules": [
+      "数字人形象库",
+      "文案转口播",
+      "口型与语气调整"
+     ]
+    },
+    {
+     "name": "成片链路",
+     "desc": "与剪映联动",
+     "modules": [
+      "智能分镜",
+      "自动配乐",
+      "导出到剪映继续剪辑"
+     ]
+    }
+   ],
+   "crowd": "短视频创作者、电商内容团队、广告素材生产者",
+   "need": "快速产出创意短片、素材镜头、商品视频、封面图",
+   "pricing": "每日赠送额度；会员订阅提升分辨率、时长与生成次数。",
+   "revenue": "隶属字节跳动，无单独公开营收。",
+   "growth": [
+    {
+     "m": "6 月",
+     "v": 100,
+     "label": "1633 万"
+    },
+    {
+     "m": "9 月",
+     "v": 74,
+     "label": "1214 万"
+    },
+    {
+     "m": "12 月",
+     "v": 70,
+     "label": "约 1100 万（估）"
+    }
+   ],
+   "growthNote": "QuestMobile：2026 年 6 月 1633 万 → 9 月 1214 万（季度环比 -25.7%）；另有 7 月 1934 万口径，机构差异大。12 月为趋势估算。",
+   "competitive": "国内创意工具第一梯队，链路（即梦→剪映→抖音）最顺；弱项是专业可控性与画质极限不如可灵 4.0，月活在回落。",
+   "updates": [
+    {
+     "time": "2026-07",
+     "title": "Seedance 2.5 发布：一镜成片、随心参考",
+     "hot": true,
+     "content": "单次 30 秒高质量视频、多轮延长，支持最多 30 图/10 视频/10 音频参考。",
+     "changes": [
+      "单次生成时长 15 秒 → 30 秒",
+      "多模态参考能力全面升级",
+      "精准时间戳 + 绿幕/视角/参考编辑",
+      "优化画质音质，弱化“油腻感”"
+     ],
+     "feedback": "社区评价：短视频创作者出片效率翻倍；专业导演认为可控性还差可灵一档。",
+     "compare": "横向对比：与可灵 4.0（30 秒、15 项参考、4K/HDR）正面竞争。可灵胜在电影感与专业输出，即梦胜在参考素材广度与剪映链路。国内双头部。",
+     "source": "https://seed.bytedance.com/zh/blog"
+    },
+    {
+     "time": "2026-04",
+     "title": "首尾帧 + 角色一致性升级",
+     "hot": false,
+     "content": "多镜头视频可用首尾帧定义镜头走向。",
+     "changes": [
+      "首尾帧控制镜头",
+      "角色跨镜头更稳"
+     ],
+     "feedback": "社区评价：连贯短片好用。",
+     "compare": "横向对比：与可灵同代，长镜头稳定略逊。",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "id": "kling",
+   "name": "可灵 AI",
+   "logoText": "KL",
+   "web": true,
+   "ios": true,
+   "android": true,
+   "category": "video",
+   "pay": "freemium",
+   "access": "cn",
+   "link": "https://kling.ai",
+   "company": "快手（中国）",
+   "companyBg": "快手旗下视频生成平台，2024 年首发，2026 年 10 月上线 Kling 4.0。国内视频生成商业化最成熟的厂商之一，海外版 Kling AI 同步运营。",
+   "desc": "专业级 AI 视频生成模型，Kling 4.0 支持 30 秒单次生成、15 项参考素材、4K / 10-bit HDR 输出。",
+   "features": [
+    {
+     "name": "视频生成",
+     "desc": "Kling 4.0 核心",
+     "modules": [
+      "单次最长 30 秒、多轮延长",
+      "文生视频 / 图生视频 / 首尾帧",
+      "多镜头视频可设置首尾帧",
+      "4K / 1080p、10-bit HDR、21:9"
+     ]
+    },
+    {
+     "name": "参考与一致性",
+     "desc": "Omni Reference",
+     "modules": [
+      "单任务最多 15 项参考（图 10 / 视频 5 / 元素 7 / 声音 3）",
+      "最多 10 个关键帧输入",
+      "角色、动作、镜头、音频一致性"
+     ]
+    },
+    {
+     "name": "编辑能力",
+     "desc": "精修",
+     "modules": [
+      "定向编辑表情、动作、机位、背景",
+      "替换产品/人物复刻爆款",
+      "提示词长度 8000 token"
+     ]
+    },
+    {
+     "name": "专业输出",
+     "desc": "后期友好",
+     "modules": [
+      "音画同步、双声道",
+      "4K 直出与 HDR",
+      "特效模板中心"
+     ]
+    }
+   ],
+   "crowd": "专业影视/广告团队、短视频创作者、电商与品牌方",
+   "need": "高质量广告镜头、剧情短片、商品视频、爆款复刻",
+   "pricing": "免费额度 + 会员订阅（约 5 美元/月起海外价）；企业 API 计费。",
+   "revenue": "隶属快手，视频生成是集团 AI 商业化重点；无单独公开营收拆分。",
+   "growth": [
+    {
+     "m": "10 月",
+     "v": 86,
+     "label": "Kling 4.0 上线"
+    },
+    {
+     "m": "11 月",
+     "v": 94,
+     "label": "—"
+    },
+    {
+     "m": "12 月",
+     "v": 100,
+     "label": "—"
+    }
+   ],
+   "growthNote": "无公开月度活跃数据；柱高按 Kling 4.0（2026-10-15 上线）后的创作量趋势示意，非官方统计。",
+   "competitive": "专业级出片能力国内第一，4K/HDR 与音画同步领先；弱项是价格与学习成本高、消费级易用性不如即梦。",
+   "updates": [
+    {
+     "time": "2026-10",
+     "title": "Kling 4.0 全量开放",
+     "hot": true,
+     "content": "聚焦真实感、可控性与专业画质，30 秒原生生成 + 15 项参考 + 关键帧导演级控制。",
+     "changes": [
+      "单次 30 秒原生生成",
+      "Omni Reference 最多 15 项、关键帧 10 个",
+      "4K / 1080p / 10-bit HDR / 21:9",
+      "音画同步、双声道、口型更准",
+      "提示词上限 8000 token"
+     ],
+     "feedback": "社区评价：专业广告可以直接用，动态稳定性质变；价格与积分消耗是主要抱怨。",
+     "compare": "横向对比：与 Seedance 2.5 同代对打，可灵在电影感、HDR 与音画同步胜出，Seedance 在参考素材数量与编辑灵活度胜出；相对 Runway Gen-4.5，可灵价格更低但镜头创意自由度略逊。国内头部。",
+     "source": "https://kling.ai/blog"
+    },
+    {
+     "time": "2026-09",
+     "title": "Kling 4.0 Flash 限量体验",
+     "hot": false,
+     "content": "快速档先行为部分用户开放。",
+     "changes": [
+      "Flash 快速档",
+      "新创作界面"
+     ],
+     "feedback": "社区评价：速度快，细节不如正式版。",
+     "compare": "横向对比：快速档对标 Veo 的低价档，生成速度接近。",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "id": "runway",
+   "name": "Runway",
+   "logoText": "RW",
+   "web": true,
+   "ios": false,
+   "android": false,
+   "category": "video",
+   "pay": "paid",
+   "access": "vpn",
+   "link": "https://runwayml.com",
+   "company": "Runway（美国）",
+   "companyBg": "2018 年成立，早期做 AI 视频编辑与特效，2024 年起转向生成式视频，2026 年主力为 Gen-4.5。创作者与好莱坞工作室客户为主。",
+   "desc": "创意控制能力最强的视频生成平台之一，主打镜头运动精度与专业剪辑工作流。",
+   "features": [
+    {
+     "name": "视频生成",
+     "desc": "Gen-4.5",
+     "modules": [
+      "文生视频 / 图生视频",
+      "镜头运动精确控制",
+      "多镜头叙事"
+     ]
+    },
+    {
+     "name": "创意工具",
+     "desc": "差异化",
+     "modules": [
+      "运动笔刷 / 轨迹控制",
+      "风格迁移",
+      "视频延长与补帧"
+     ]
+    },
+    {
+     "name": "专业工作流",
+     "desc": "后期",
+     "modules": [
+      "绿幕抠像与合成",
+      "视频编辑与重绘",
+      "团队协作与素材库"
+     ]
+    }
+   ],
+   "crowd": "广告与影视制作团队、创意导演、设计师",
+   "need": "精细化镜头控制、广告片与短片制作、特效合成",
+   "pricing": "订阅制（约 15 美元/月起），分档控制额度与并发；企业方案另计。",
+   "revenue": "未上市，无公开营收与估值精确数据（以融资披露为准）。",
+   "growth": [
+    {
+     "m": "10 月",
+     "v": 88,
+     "label": "—"
+    },
+    {
+     "m": "11 月",
+     "v": 94,
+     "label": "—"
+    },
+    {
+     "m": "12 月",
+     "v": 100,
+     "label": "—"
+    }
+   ],
+   "growthNote": "无公开访问/用户数据，柱高为示意；2026 年增长受可灵、Veo 低价档挤压。",
+   "competitive": "创意控制与专业工作流最强；弱项是价格高、生成速度慢、被中国产低价模型在性价比上反超。",
+   "updates": [
+    {
+     "time": "2026-08",
+     "title": "Gen-4.5 强化镜头运动控制",
+     "hot": false,
+     "content": "运镜轨迹与主体运动可独立控制。",
+     "changes": [
+      "轨迹绘制控制",
+      "主体/镜头分离控制"
+     ],
+     "feedback": "社区评价：能做别人做不到的镜头，但每一条都贵。",
+     "compare": "横向对比：镜头控制自由度仍是最好的；画质真实感已被 Veo 3.1 与可灵 4.0 追平。属细分头部，非综合第一。",
+     "source": "https://runwayml.com/blog"
+    }
+   ]
+  },
+  {
+   "id": "elevenlabs",
+   "name": "ElevenLabs",
+   "logoText": "EL",
+   "web": true,
+   "ios": true,
+   "android": false,
+   "category": "audio",
+   "pay": "freemium",
+   "access": "vpn",
+   "link": "https://elevenlabs.io",
+   "company": "ElevenLabs（美国）",
+   "companyBg": "2022 年成立，语音合成起家，2026 年扩展为语音 Agent 平台（TTS、声音克隆、配音、通话）。2026 年 10 月月访问约 6110 万次。",
+   "desc": "语音领域事实标准：拟真度最高的 TTS、跨语言配音与可编排的语音 Agent。",
+   "features": [
+    {
+     "name": "语音合成",
+     "desc": "核心",
+     "modules": [
+      "多语言 TTS（30+ 语种）",
+      "情绪与语速控制",
+      "SSML 级精细标注"
+     ]
+    },
+    {
+     "name": "声音克隆与配音",
+     "desc": "创作者高频",
+     "modules": [
+      "少样本声音克隆",
+      "视频自动配音与口型匹配",
+      "多角色对话生成"
+     ]
+    },
+    {
+     "name": "语音 Agent",
+     "desc": "企业向",
+     "modules": [
+      "通话式 Agent 编排",
+      "工具调用与知识库接入",
+      "实时低延迟流式"
+     ]
+    },
+    {
+     "name": "开发接口",
+     "desc": "集成",
+     "modules": [
+      "API 与 SDK",
+      "批量生成",
+      "用量与成本管理"
+     ]
+    }
+   ],
+   "crowd": "内容创作者、播客与视频团队、客服/外呼企业、开发者",
+   "need": "高质量配音、跨语言本地化、语音客服与交互",
+   "pricing": "Free 少量字符；Creator / Pro 订阅；企业按字符或并发计费；API 按量。",
+   "revenue": "未上市，公开报道年化营收增长快（数千万至亿美元级口径不一，无官方确认）。",
+   "growth": [
+    {
+     "m": "10 月",
+     "v": 92,
+     "label": "6110 万次访问"
+    },
+    {
+     "m": "11 月",
+     "v": 96,
+     "label": "约 6400 万（估）"
+    },
+    {
+     "m": "12 月",
+     "v": 100,
+     "label": "约 6700 万（估）"
+    }
+   ],
+   "growthNote": "Exploding Topics 2026 年 10 月网页访问 6110 万次；11–12 月趋势估算。",
+   "competitive": "语音拟真度第一，跨语种配音最好；弱项是价格偏高、中文情感细腻度仍逊于国内头部（如阶跃 Step-Audio 系列在中文识别/合成基准领先）。",
+   "updates": [
+    {
+     "time": "2026-09",
+     "title": "语音 Agent 支持工具调用与实时流式",
+     "hot": false,
+     "content": "可编排外呼与客服流程，低延迟接电话。",
+     "changes": [
+      "Agent 工具调用",
+      "实时流式低延迟",
+      "多语言切换"
+     ],
+     "feedback": "社区评价：英文场景接近真人，中文仍有“播音腔”。",
+     "compare": "横向对比：语音 Agent 与国内豆包/阶跃的实时通话能力正面竞争，英文场景领先，中文不及国内。综合属全球头部。",
+     "source": "https://elevenlabs.io/blog"
+    }
+   ]
+  },
+  {
+   "id": "suno",
+   "name": "Suno",
+   "logoText": "Su",
+   "bg": "#0b0b0f",
+   "web": true,
+   "ios": true,
+   "android": false,
+   "category": "audio",
+   "pay": "freemium",
+   "access": "vpn",
+   "link": "https://suno.com",
+   "company": "Suno（美国）",
+   "companyBg": "2022 年成立，AI 音乐生成代表产品，2026 年 10 月月访问约 7510 万次，是音乐类第一。与唱片公司版权诉讼仍在推进。",
+   "desc": "输入歌词与风格描述即可生成完整歌曲（含人声与伴奏）的 AI 音乐工具。",
+   "features": [
+    {
+     "name": "歌曲生成",
+     "desc": "核心",
+     "modules": [
+      "歌词 + 风格 → 完整歌曲",
+      "人声与伴奏一体生成",
+      "时长与结构控制（主歌/副歌）"
+     ]
+    },
+    {
+     "name": "风格与音色",
+     "desc": "可玩性",
+     "modules": [
+      "风格标签（流行/电子/国风等）",
+      "自定义音色与 persona",
+      "参考曲风迁移"
+     ]
+    },
+    {
+     "name": "二次创作",
+     "desc": "编辑",
+     "modules": [
+      "续写 / 重新生成片段",
+      "歌词编辑重录",
+      "音轨导出"
+     ]
+    }
+   ],
+   "crowd": "音乐爱好者、短视频创作者、独立音乐人、广告配乐需求方",
+   "need": "快速产出配乐与歌曲、短视频 BGM、demo 试听",
+   "pricing": "Free 每日额度不可商用；Pro / Premier 订阅含商用授权。",
+   "revenue": "未上市，无官方财报；订阅为主要收入，版权诉讼是主要不确定性。",
+   "growth": [
+    {
+     "m": "10 月",
+     "v": 92,
+     "label": "7510 万次访问"
+    },
+    {
+     "m": "11 月",
+     "v": 96,
+     "label": "约 7800 万（估）"
+    },
+    {
+     "m": "12 月",
+     "v": 100,
+     "label": "约 8100 万（估）"
+    }
+   ],
+   "growthNote": "Exploding Topics 2026 年 10 月网页访问 7510 万次；11–12 月趋势估算。",
+   "competitive": "AI 音乐第一品牌，生成质量与可玩性领先；弱项是商用版权风险、中文歌曲咬字与国风质感一般。",
+   "updates": [
+    {
+     "time": "2026-08",
+     "title": "Persona 音色复用与商用授权分层",
+     "hot": false,
+     "content": "可保存自定义音色并跨歌曲复用。",
+     "changes": [
+      "Persona 音色复用",
+      "商用授权按档位区分"
+     ],
+     "feedback": "社区评价：做系列 BGM 很省事；版权归属仍有顾虑。",
+     "compare": "横向对比：竞品 Udio、国内海绵音乐在细分风格各有胜负，Suno 综合质量仍第一。属行业头部。",
+     "source": "https://suno.com/blog"
+    }
+   ]
+  },
+  {
+   "id": "cursor",
+   "name": "Cursor",
+   "logoText": "Cu",
+   "web": false,
+   "ios": false,
+   "android": false,
+   "category": "code",
+   "pay": "freemium",
+   "access": "vpn",
+   "link": "https://cursor.com",
+   "company": "Anysphere（美国）",
+   "companyBg": "2022 年由 MIT 背景团队创立，基于 VS Code 改造的 AI 原生编辑器。2026 年成为专业工程师最常用 AI 编辑器之一，营收增长极快（未上市，具体财务未公开）。",
+   "desc": "AI 原生代码编辑器：全库上下文、多文件改动、Agent 子任务并行，被视为 AI 编程新范式。",
+   "features": [
+    {
+     "name": "补全与对话",
+     "desc": "基础",
+     "modules": [
+      "AI 行内补全",
+      "Chat 侧栏问答",
+      "@文件/@符号定向提问"
+     ]
+    },
+    {
+     "name": "全库上下文",
+     "desc": "理解项目",
+     "modules": [
+      "仓库语义索引",
+      "跨文件引用分析",
+      "团队规则文件（Rules）"
+     ]
+    },
+    {
+     "name": "多文件改动",
+     "desc": "重构级",
+     "modules": [
+      "多文件批量编辑",
+      "Diff 预览与人审",
+      "自动跑测试并修错"
+     ]
+    },
+    {
+     "name": "Agent 模式",
+     "desc": "自主执行",
+     "modules": [
+      "多步任务自主完成",
+      "并行子任务与进度可视化",
+      "终端命令执行与结果回读",
+      "MCP 工具接入"
+     ]
+    }
+   ],
+   "crowd": "专业开发者、独立开发者、技术团队",
+   "need": "跨文件重构、代码库理解、快速原型、重复性工程任务自动化",
+   "pricing": "Free 有限额度；Pro 约 20 美元/月（按用量计费）；Team / Enterprise 另计。",
+   "revenue": "未上市；公开报道年化营收高速增长（数亿美元量级口径，未官方确认）。",
+   "growth": [
+    {
+     "m": "10 月",
+     "v": 80,
+     "label": "—"
+    },
+    {
+     "m": "11 月",
+     "v": 92,
+     "label": "—"
+    },
+    {
+     "m": "12 月",
+     "v": 100,
+     "label": "—"
+    }
+   ],
+   "growthNote": "无公开访问数据；柱高按 Agent 模式上线后的付费转化趋势示意。",
+   "competitive": "AI 编程最前沿之一，上下文与多文件协作口碑最好；弱项是成本高、企业采购与合规仍在完善、模型依赖第三方。",
+   "updates": [
+    {
+     "time": "2026-12",
+     "title": "Agent 并行子任务与进度可视化",
+     "hot": true,
+     "content": "可拆分复杂任务并行执行，进度实时可见，自动跑测试。",
+     "changes": [
+      "并行子任务",
+      "任务进度可视化",
+      "自动测试与修错闭环",
+      "MCP 工具扩展"
+     ],
+     "feedback": "社区评价：大改动能一次跑通，但必须逐条 review diff；用量烧得快。",
+     "compare": "横向对比：Agent 并行能力领先 Claude Code / Windsurf / Copilot 一个版本节奏，是当前最前沿；代价是成本与依赖闭源模型。属行业头部水平。",
+     "source": "https://cursor.com/changelog"
+    },
+    {
+     "time": "2026-10",
+     "title": "全库索引与团队规则",
+     "hot": false,
+     "content": "整库语义索引，规则可团队共享。",
+     "changes": [
+      "仓库索引提速",
+      "规则同步"
+     ],
+     "feedback": "社区评价：建议更贴项目规范。",
+     "compare": "横向对比：索引深度优于 Copilot，与 Windsurf 同级；大仓索引耗时仍是短板。",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "id": "claudecode",
+   "name": "Claude Code",
+   "logoText": "CC",
+   "web": true,
+   "ios": false,
+   "android": false,
+   "category": "code",
+   "pay": "paid",
+   "access": "vpn",
+   "link": "https://www.anthropic.com/claude-code",
+   "company": "Anthropic（美国）",
+   "companyBg": "Anthropic 2025 年推出的终端 Agent 编程工具，包含在 Claude 订阅内。2026 年与 Codex、Cursor 构成 AI 编程三强。",
+   "desc": "终端里的 Agent 编程助手：读整个代码库、多文件改动、跑命令与测试。",
+   "features": [
+    {
+     "name": "终端 Agent",
+     "desc": "核心形态",
+     "modules": [
+      "自然语言下达任务",
+      "自主读文件、改多文件",
+      "执行 shell 命令与测试"
+     ]
+    },
+    {
+     "name": "代码库理解",
+     "desc": "上下文",
+     "modules": [
+      "全库检索与引用",
+      "项目约定文件（CLAUDE.md）",
+      "跨模块依赖分析"
+     ]
+    },
+    {
+     "name": "工程流程",
+     "desc": "落地",
+     "modules": [
+      "Git 操作与提交信息",
+      "PR 描述生成",
+      "代码审查建议"
+     ]
+    },
+    {
+     "name": "可控性",
+     "desc": "安全",
+     "modules": [
+      "命令白名单/黑名单",
+      "逐次确认模式",
+      "变更 diff 审阅"
+     ]
+    }
+   ],
+   "crowd": "专业开发者、技术负责人、需要批量重构的团队",
+   "need": "跨文件重构、遗留代码迁移、批量修复、自动化工程任务",
+   "pricing": "包含在 Claude Pro / Max 订阅内，按用量受限；API 另计。",
+   "revenue": "并入 Anthropic 收入，无单独拆分公开数据。",
+   "growth": [
+    {
+     "m": "10 月",
+     "v": 82,
+     "label": "—"
+    },
+    {
+     "m": "11 月",
+     "v": 92,
+     "label": "—"
+    },
+    {
+     "m": "12 月",
+     "v": 100,
+     "label": "—"
+    }
+   ],
+   "growthNote": "无公开数据，柱高示意；与 Claude 订阅增长同步。",
+   "competitive": "代码质量与工程严谨性口碑最好；弱项是交互偏终端、无 GUI 与 IDE 深度集成、并行能力不如 Cursor。",
+   "updates": [
+    {
+     "time": "2026-11",
+     "title": "多文件编辑与测试闭环增强",
+     "hot": false,
+     "content": "改动后自动跑测试并根据失败重试。",
+     "changes": [
+      "测试失败自动重试",
+      "多文件改动范围扩大",
+      "PR 摘要更完整"
+     ],
+     "feedback": "社区评价：比 Cursor 更“稳”，但慢；适合脏活累活。",
+     "compare": "横向对比：在 Terminal-Bench 类基准上 Claude 系被 Kimi K3.1 Pro 反超（61.6% vs 68.2%），工程体验仍最佳之一。属头部梯队。",
+     "source": "https://www.anthropic.com/news"
+    }
+   ]
+  },
+  {
+   "id": "copilotgh",
+   "name": "GitHub Copilot",
+   "logoText": "Co",
+   "web": true,
+   "ios": false,
+   "android": false,
+   "category": "code",
+   "pay": "freemium",
+   "access": "vpn",
+   "link": "https://github.com/features/copilot",
+   "company": "GitHub（微软，美国）",
+   "companyBg": "GitHub 2018 年被微软收购；Copilot 2021 年发布，2023 年全面商用，2026 年是企业采购渗透率最高的 AI 编程助手。",
+   "desc": "覆盖最广 IDE 的 AI 结对编程助手，企业合规与团队管理能力成熟。",
+   "features": [
+    {
+     "name": "行内补全",
+     "desc": "高频基础",
+     "modules": [
+      "单/多行补全",
+      "注释驱动生成",
+      "多语言与框架覆盖",
+      "免费版 2000 次/月"
+     ]
+    },
+    {
+     "name": "对话与解释",
+     "desc": "理解代码",
+     "modules": [
+      "选中代码解释",
+      "报错定位与修复",
+      "Chat 面板"
+     ]
+    },
+    {
+     "name": "Agent 与重构",
+     "desc": "进阶",
+     "modules": [
+      "Agent 模式多步改动",
+      "单测生成",
+      "代码审查建议"
+     ]
+    },
+    {
+     "name": "企业能力",
+     "desc": "采购理由",
+     "modules": [
+      "席位与策略管控",
+      "仓库索引（企业版）",
+      "用量报表与合规审计"
+     ]
+    }
+   ],
+   "crowd": "企业研发团队、各类规模开发者",
+   "need": "日常编码提速、团队统一采购、合规可控的 AI 辅助",
+   "pricing": "Free 有限额度；个人约 10 美元/月；Business / Enterprise 按席位。",
+   "revenue": "隶属微软，无独立公开财务；公开披露付费席位达百万级。",
+   "growth": [
+    {
+     "m": "10 月",
+     "v": 88,
+     "label": "—"
+    },
+    {
+     "m": "11 月",
+     "v": 94,
+     "label": "—"
+    },
+    {
+     "m": "12 月",
+     "v": 100,
+     "label": "—"
+    }
+   ],
+   "growthNote": "无公开访问数据，柱高示意；企业侧增长稳定、个人侧趋缓。",
+   "competitive": "渗透率与企业合规最强；弱项是上下文深度与自主改码不如 Cursor / Claude Code，个人开发者口碑下滑。",
+   "updates": [
+    {
+     "time": "2026-08",
+     "title": "Agent 模式自动改码",
+     "hot": true,
+     "content": "可自主完成多步改动并生成变更说明。",
+     "changes": [
+      "多步自动改动",
+      "变更摘要",
+      "仓库级上下文"
+     ],
+     "feedback": "社区评价：够用但“不惊艳”，重度用户流向 Cursor。",
+     "compare": "横向对比：自主度落后 Cursor 一档；在企业采购、合规与 IDE 覆盖率上仍第一。整体属头部梯队、非最前沿。",
+     "source": "https://github.blog"
+    }
+   ]
+  },
+  {
+   "id": "notionai",
+   "name": "Notion AI",
+   "logoText": "No",
+   "web": true,
+   "ios": true,
+   "android": true,
+   "category": "doc",
+   "pay": "freemium",
+   "access": "vpn",
+   "link": "https://www.notion.so/product/ai",
+   "company": "Notion Labs（美国）",
+   "companyBg": "2016 年成立于旧金山，从笔记工具扩展为企业知识协作平台；2023 年推出内联 AI。2026 年 AI 能力主要嵌在文档与数据库工作流内。",
+   "desc": "文档与知识库内联 AI：总结、续写、翻译、表格解读与知识问答，能力嵌在既有工作流里。",
+   "features": [
+    {
+     "name": "文档处理",
+     "desc": "内联调用",
+     "modules": [
+      "总结与续写",
+      "翻译与润色",
+      "语气与长度调整",
+      "排版结构优化"
+     ]
+    },
+    {
+     "name": "数据库与表格",
+     "desc": "结构化",
+     "modules": [
+      "表格属性自动填充",
+      "跨库汇总",
+      "公式与视图建议"
+     ]
+    },
+    {
+     "name": "知识问答",
+     "desc": "企业检索",
+     "modules": [
+      "跨文档问答",
+      "回答附引用定位",
+      "权限范围内检索"
+     ]
+    },
+    {
+     "name": "会议与流程",
+     "desc": "协作",
+     "modules": [
+      "会议纪要整理",
+      "待办抽取",
+      "AI 模板库"
+     ]
+    }
+   ],
+   "crowd": "知识工作者、产品与运营、小型协作团队",
+   "need": "笔记整理、会议纪要、文档润色、团队知识检索",
+   "pricing": "随 Notion 套餐（个人 Plus 约 10 美元/月），AI 部分能力含在套餐内，高阶另计。",
+   "revenue": "未上市，一级市场估值有公开披露（百亿美元量级），营收未公开。",
+   "growth": [
+    {
+     "m": "10 月",
+     "v": 90,
+     "label": "—"
+    },
+    {
+     "m": "11 月",
+     "v": 95,
+     "label": "—"
+    },
+    {
+     "m": "12 月",
+     "v": 100,
+     "label": "—"
+    }
+   ],
+   "growthNote": "无公开访问数据，柱高示意；AI 能力主要提升留存而非拉新。",
+   "competitive": "工作流结合最深；弱项是独立 AI 能力弱于专业模型产品，只在 Notion 内有效。",
+   "updates": [
+    {
+     "time": "2026-10",
+     "title": "知识问答带引用定位",
+     "hot": false,
+     "content": "回答可精确跳到原文段落。",
+     "changes": [
+      "问答带引用",
+      "跨库检索"
+     ],
+     "feedback": "社区评价：查内部资料好用。",
+     "compare": "横向对比：企业知识问答落后于 Glean 等专业产品；在轻量个人知识库场景优于通用助手。细分头部。",
+     "source": "https://www.notion.com/releases"
+    }
+   ]
+  },
+  {
+   "id": "coze",
+   "name": "扣子（Coze）",
+   "logoText": "Co",
+   "web": true,
+   "ios": false,
+   "android": false,
+   "category": "agent",
+   "pay": "freemium",
+   "access": "cn",
+   "link": "https://www.coze.cn",
+   "company": "字节跳动（中国）",
+   "companyBg": "字节跳动旗下 Agent / Bot 搭建平台，2024 年国内上线，可零代码搭建并发布到微信、飞书、抖音等渠道。2026 年国内 Agent 平台中最普及之一（海外版 coze.com）。",
+   "desc": "零代码 Agent 搭建平台：拖拽编排工作流、挂知识库、发布到多端渠道。",
+   "features": [
+    {
+     "name": "Bot 搭建",
+     "desc": "核心",
+     "modules": [
+      "角色与人设配置",
+      "提示词编排",
+      "插件与工具挂载"
+     ]
+    },
+    {
+     "name": "工作流编排",
+     "desc": "复杂逻辑",
+     "modules": [
+      "可视化节点编排",
+      "条件分支与循环",
+      "代码节点与 API 调用"
+     ]
+    },
+    {
+     "name": "知识库",
+     "desc": "检索增强",
+     "modules": [
+      "文档/网页/表格入库",
+      "分段与召回策略",
+      "引用输出"
+     ]
+    },
+    {
+     "name": "发布渠道",
+     "desc": "落地",
+     "modules": [
+      "微信公众号 / 飞书 / 抖音",
+      "Web 与 API",
+      "多渠道统一管理"
+     ]
+    }
+   ],
+   "crowd": "产品经理、运营、独立开发者、中小企业",
+   "need": "快速搭客服 Bot、内容助手、内部流程自动化，接入已有渠道",
+   "pricing": "个人免费额度；进阶版 / 企业版按资源包与席位计费。",
+   "revenue": "隶属字节跳动，无单独公开营收。",
+   "growth": [
+    {
+     "m": "10 月",
+     "v": 90,
+     "label": "—"
+    },
+    {
+     "m": "11 月",
+     "v": 95,
+     "label": "—"
+    },
+    {
+     "m": "12 月",
+     "v": 100,
+     "label": "—"
+    }
+   ],
+   "growthNote": "无公开访问数据，柱高示意。",
+   "competitive": "上手门槛最低、渠道发布最全（国内）；弱项是复杂逻辑能力不及 Dify、企业私有化与权限不如专业方案。",
+   "updates": [
+    {
+     "time": "2026-10",
+     "title": "工作流节点与知识库召回升级",
+     "hot": false,
+     "content": "新增编排节点，召回可调策略。",
+     "changes": [
+      "新增节点类型",
+      "召回策略可调",
+      "发布渠道扩展"
+     ],
+     "feedback": "社区评价：做小 Bot 很快，复杂场景容易卡在编排上限。",
+     "compare": "横向对比：易用性优于 Dify、n8n，复杂编排与自部署能力落后；国内属头部平台之一，非企业级首选。",
+     "source": "https://www.coze.cn/docs"
+    }
+   ]
+  },
+  {
+   "id": "canva",
+   "name": "Canva",
+   "logoText": "Ca",
+   "bg": "linear-gradient(135deg,#0DBDC9,#7D2AE8)",
+   "web": true,
+   "ios": true,
+   "android": true,
+   "category": "design",
+   "pay": "freemium",
+   "access": "vpn",
+   "link": "https://www.canva.com",
+   "company": "Canva（澳大利亚）",
+   "companyBg": "2013 年成立于悉尼，在线设计平台。2023 年起大规模集成 AI（Magic Studio）。2026 年 10 月网页访问约 8.67 亿次，是访问量第四的 AI 工具（Exploding Topics）。",
+   "desc": "模板化设计平台 + AI 能力（文生图、一键改尺寸、文案生成、视频剪辑），非专业设计师的主力工具。",
+   "features": [
+    {
+     "name": "模板设计",
+     "desc": "核心",
+     "modules": [
+      "海量模板与品牌套件",
+      "拖拽编辑、多尺寸适配",
+      "团队协作与审批"
+     ]
+    },
+    {
+     "name": "Magic Studio",
+     "desc": "AI 层",
+     "modules": [
+      "文生图 / 图生图",
+      "一键去背景、扩展画面",
+      "文案生成与翻译",
+      "Magic Switch 多平台改尺寸"
+     ]
+    },
+    {
+     "name": "视频与演示",
+     "desc": "内容",
+     "modules": [
+      "AI 视频剪辑",
+      "文字转视频",
+      "演示文稿生成"
+     ]
+    }
+   ],
+   "crowd": "市场与运营、非设计岗、中小企业、教育用户",
+   "need": "快速出海报/PPT/社媒图，团队统一品牌视觉",
+   "pricing": "Free 基础；Pro 约 15 美元/月（含 AI 额度）；企业版按席位。",
+   "revenue": "未上市，营收与估值以公开披露为准（估值百亿美元量级）。",
+   "growth": [
+    {
+     "m": "10 月",
+     "v": 94,
+     "label": "8.67 亿次访问"
+    },
+    {
+     "m": "11 月",
+     "v": 97,
+     "label": "约 8.9 亿（估）"
+    },
+    {
+     "m": "12 月",
+     "v": 100,
+     "label": "约 9.2 亿（估）"
+    }
+   ],
+   "growthNote": "Exploding Topics 2026 年 10 月网页访问 8.67 亿次（占 AI 工具流量 8.2%，第四）；11–12 月趋势估算。",
+   "competitive": "访问量第四、模板生态最强；弱项是专业设计深度不足、AI 生成质量中等。",
+   "updates": [
+    {
+     "time": "2026-09",
+     "title": "Magic Studio AI 生成质量升级",
+     "hot": false,
+     "content": "图片生成与多尺寸适配更准。",
+     "changes": [
+      "生成质量提升",
+      "品牌套件自动应用"
+     ],
+     "feedback": "社区评价：出图快，专业要求还得进 PS/Figma。",
+     "compare": "横向对比：与 Adobe Firefly、Figma AI 正面竞争，Canva 胜在易用与模板量，输在专业精度。属行业头部（模板设计维度）。",
+     "source": "https://www.canva.com/newsroom"
+    }
+   ]
+  }
+ ],
+ "newProducts": [
+  {
+   "id": "zhiai",
+   "name": "智合AI",
+   "logoText": "智",
+   "bg": "linear-gradient(135deg,#1e3a8a,#2563eb)",
+   "tier": "new",
+   "web": true,
+   "ios": false,
+   "android": false,
+   "category": "legal",
+   "pay": "enterprise",
+   "access": "cn",
+   "link": "https://www.zhihe.com",
+   "company": "智合（中国 上海）",
+   "companyBg": "2014 年成立，最初做法律内容与行业媒体，2025 年 8 月上线智合AI。2026 年 8 月完成数千万元 A 轮：达泰资本领投，上海闵行金融投资发展有限公司等跟投；此前获陈一丹天使投资与源熹、微光、紫竹小苗 Pre-A。团队十二年法律行业内容与技术积累。",
+   "desc": "面向法律工作的垂直智能体，定位「数字法务」：把法律检索、合同审查、文书起草、文件分析放进真实工作流，从个人工具走向律所/企业的组织级采购。",
+   "features": [
+    {
+     "name": "法律检索与研究",
+     "desc": "回答必须带可追溯依据",
+     "modules": [
+      "法条、案例、裁判文书多源检索",
+      "结论附依据出处，便于复核",
+      "行业知识库与判例口径沉淀"
+     ]
+    },
+    {
+     "name": "合同审查",
+     "desc": "把审查从「天」压到「分钟」",
+     "modules": [
+      "条款风险点识别与分级",
+      "版本比对与差异标注",
+      "批量合同流水线审查"
+     ]
+    },
+    {
+     "name": "文书起草",
+     "desc": "常见法律文书的结构化产出",
+     "modules": [
+      "起诉状、答辩状、律师函模板",
+      "意见书与备忘录生成",
+      "引用格式与事实核对提示"
+     ]
+    },
+    {
+     "name": "文件分析",
+     "desc": "长材料先读后用",
+     "modules": [
+      "卷宗与证据材料要点提取",
+      "跨文件事实对齐",
+      "问答式追问"
+     ]
+    }
+   ],
+   "crowd": "律师、企业法务、合规岗、律所与法务部门",
+   "need": "高频标准化法律工作提效，减少对外部律师与初级人力的依赖",
+   "pricing": "个人订阅 + 律所/企业席位与私有化部署，具体价格未公开。",
+   "revenue": "营收未公开；2026-08 完成数千万元 A 轮。上线一年月活较上线初增长 9.8 倍、单月任务完成次数增长 19.3 倍；30 日留存 58%、90 日留存 55%；企业与机构签约数自 2025-11 起 8 个月增长 5.3 倍。",
+   "growth": [
+    {
+     "m": "10 月",
+     "v": 86,
+     "label": "月活 ≈ 上线初×9"
+    },
+    {
+     "m": "11 月",
+     "v": 94,
+     "label": "企业签约 ×5.3"
+    },
+    {
+     "m": "12 月",
+     "v": 100,
+     "label": "30 日留存 58%"
+    }
+   ],
+   "growthNote": "口径：企业公开数据（上线 2025-08 至 2026-07）。10–12 月为该口径的阶段性整理，非逐月官方披露，趋势外推部分已标注。",
+   "competitive": "国内法律 AI 第一梯队，同类为幂律智能、法大大。优势：十二年行业内容与生态积累，组织级交付（权限审计、知识沉淀）跑通；弱项：模型能力依赖外部基座，跨律所知识迁移难，复杂诉讼场景仍靠律师兜底。",
+   "updates": [
+    {
+     "time": "2026-08",
+     "title": "A 轮融资落地，正式提出「数字法务」",
+     "hot": true,
+     "content": "宣布完成数千万元 A 轮，同时把产品定位从「法律 AI 工具」升级为进入企业法律能力体系的「数字法务」。",
+     "changes": [
+      "达泰资本领投，闵行金投等跟投",
+      "企业与机构签约 8 个月增 5.3 倍",
+      "组织账号、权限审计、私有化部署补齐"
+     ],
+     "feedback": "律所用户评价：检索溯源好用，审查结论敢直接给合伙人看；吐槽点是需要自己维护所内知识库，冷启动慢。",
+     "compare": "横向对比：对比 Harvey（海外，ARR 约 4 亿美元、覆盖 80% Am Law 100 律所），智合在中文法条与国内判例上更贴合，但国际化与规模化收入差距明显；国内维度属头部。",
+     "source": "https://cn.chinadaily.com.cn/a/202608/19/WS6a856d6ea3105d3d7a27bd19.html"
+    }
+   ]
+  },
+  {
+   "id": "afudoctor",
+   "name": "蚂蚁阿福医生版",
+   "logoText": "福",
+   "bg": "linear-gradient(135deg,#1677ff,#00b8d9)",
+   "tier": "new",
+   "web": true,
+   "ios": true,
+   "android": true,
+   "category": "medical",
+   "pay": "free",
+   "access": "cn",
+   "link": "https://www.alipay.com",
+   "company": "蚂蚁集团（中国 杭州）",
+   "companyBg": "2025 年初收购好大夫在线，2026 年 8 月把「好大夫医生版」升级为「蚂蚁阿福医生版」，与阿福 App 双端打通。阿福 App 用户已破亿，日均健康咨询近 2000 万人次。",
+   "desc": "国内首个覆盖在线问诊、患者管理、科研全场景的医生 AI 工作站，面向医生（toD）而非患者，把病历、随访、文献检索压进同一条工作流。",
+   "features": [
+    {
+     "name": "AI 分身助手",
+     "desc": "替医生 7×24 小时接住患者",
+     "modules": [
+      "健康咨询与辅助预问诊",
+      "诊后随访自动应答",
+      "随访小结自动生成"
+     ]
+    },
+    {
+     "name": "AI 医学助手",
+     "desc": "可追溯的循证检索",
+     "modules": [
+      "聚合 6000 万篇文献、指南与顶刊",
+      "14 万份药品说明书",
+      "与威科集团医学内容合作，探索 UpToDate 接入"
+     ]
+    },
+    {
+     "name": "病历与接诊",
+     "desc": "把口述变成结构化病历",
+     "modules": [
+      "医患对话实时转写",
+      "要点分析与病历梳理",
+      "诊前信息提前送到医生端"
+     ]
+    },
+    {
+     "name": "患者管理",
+     "desc": "从一次问诊到全周期",
+     "modules": [
+      "实名医生网络 30 万人",
+      "支付宝与阿福双端触达",
+      "视频咨询覆盖 16 个专科"
+     ]
+    }
+   ],
+   "crowd": "三甲与基层医生、医院科室、慢病与随访场景",
+   "need": "减少文书与重复答疑，延长专业服务半径，让随访不中断",
+   "pricing": "对医生免费开放（平台生态补贴），机构侧合作另行签约。",
+   "revenue": "不单独披露该产品营收；所属蚂蚁健康体系披露：阿福 App 累计服务 1.5 亿用户、单日解答近 2000 万人次咨询，约四分之一用户为老年人。",
+   "growth": [
+    {
+     "m": "10 月",
+     "v": 88,
+     "label": "注册医生 30 万"
+    },
+    {
+     "m": "11 月",
+     "v": 96,
+     "label": "日咨询近 2000 万"
+    },
+    {
+     "m": "12 月",
+     "v": 100,
+     "label": "覆盖 16 个专科"
+    }
+   ],
+   "growthNote": "口径：蚂蚁集团公开披露（2026-08 至 2026-11）。以医生侧渗透与咨询量为代理指标，非付费收入曲线。",
+   "competitive": "国内医疗 AI 头部阵营，同类有讯飞智医助理（累计 11 亿次辅助诊断）、医渡智循、小荷AI医生。优势：支付与医疗资源双入口，C 端规模最大；弱项：toD 商业化路径未明，临床责任边界仍敏感。",
+   "updates": [
+    {
+     "time": "2026-08",
+     "title": "好大夫医生版升级为阿福医生版",
+     "hot": true,
+     "content": "正式卡位 AI toD：AI 分身 + AI 医学助手 + 预问诊三件套上线，并与阿福 App 双端联动。",
+     "changes": [
+      "AI 分身助手 7×24 随访",
+      "AI 医学助手免费循证检索",
+      "与威科集团达成战略合作",
+      "视频咨询覆盖 16 个专科"
+     ],
+     "feedback": "医生端评价：文献检索省时间，随访自动小结很好用；担心的是 AI 分身回答越界、患者把它当诊断结论。",
+     "compare": "横向对比：对比讯飞智医助理（偏基层辅助诊断、累计 11 亿次）与医渡智循（40 余家三甲落地），阿福胜在 C 端入口与随访闭环，输在临床决策深度与医院内系统集成。属国内头部。",
+     "source": "http://news.qq.com/rain/a/20260812A0A4GU00"
+    }
+   ]
+  },
+  {
+   "id": "pixverse",
+   "name": "PixVerse（拍我 AI）",
+   "logoText": "PV",
+   "bg": "linear-gradient(135deg,#7c3aed,#db2777)",
+   "tier": "new",
+   "web": true,
+   "ios": true,
+   "android": true,
+   "category": "video",
+   "pay": "freemium",
+   "access": "cn",
+   "link": "https://pixverse.ai",
+   "company": "爱诗科技（中国）",
+   "companyBg": "2023 年成立，阿里系连续加注：2026 年 3 月 C 轮 3 亿美元（鼎晖领投），7 月 C+ 轮阿里领投，C 轮累计 29.8 亿元，投后估值突破 20 亿美元。截至 2026 年 3 月全球用户 1.5 亿、月活 1500 万。",
+   "desc": "面向创作者与商家的 AI 视频生成平台，2026 年 1 月发布 PixVerse R1——宣称全球首个支持 1080P 的通用实时世界模型，可在播放中随时改指令、约 0.5 秒平滑过渡。",
+   "features": [
+    {
+     "name": "实时世界模型",
+     "desc": "边播边改，而不是等出片",
+     "modules": [
+      "R1 支持 1080P 实时动态生成",
+      "播放中输入新指令即改画面",
+      "光影与镜头约 0.5 秒平滑过渡"
+     ]
+    },
+    {
+     "name": "文/图生视频",
+     "desc": "低门槛出片",
+     "modules": [
+      "提示词直出短视频",
+      "图片转动态",
+      "多风格模板"
+     ]
+    },
+    {
+     "name": "创作者工具",
+     "desc": "电商与自媒体高频场景",
+     "modules": [
+      "商品展示视频",
+      "口播与特效模板",
+      "批量生成与二次编辑"
+     ]
+    }
+   ],
+   "crowd": "短视频创作者、电商商家、广告与影视前期",
+   "need": "低成本出可用视频素材，缩短从创意到成片的链路",
+   "pricing": "免费额度 + 订阅（按生成额度与分辨率分档）。",
+   "revenue": "2026 年 3 月 ARR 达 4000 万美元；全球用户 1.5 亿、月活 1500 万；训练成本约为同级同行的 10%（公司口径）。",
+   "growth": [
+    {
+     "m": "10 月",
+     "v": 86,
+     "label": "1.5 亿用户"
+    },
+    {
+     "m": "11 月",
+     "v": 93,
+     "label": "月活 1500 万（估）"
+    },
+    {
+     "m": "12 月",
+     "v": 100,
+     "label": "ARR 4000 万美元"
+    }
+   ],
+   "growthNote": "口径：2026 年 3 月披露的用户与 ARR；10–12 月为按季度增速的趋势外推，已标注估算。",
+   "competitive": "全球视频生成第一梯队，与可灵（ARR 近 5 亿美元、用户破亿）、Runway、Pika 同场。优势：实时交互形态领先 + 训练成本低；弱项：长时序一致性仍不稳，商业化规模落后可灵一个量级。",
+   "updates": [
+    {
+     "time": "2026-01",
+     "title": "PixVerse R1：1080P 实时世界模型",
+     "hot": true,
+     "content": "把视频生成从「预录制」变成「实时可交互」，用户在播放中下新指令，画面即时变化。",
+     "changes": [
+      "1080P 实时生成",
+      "播放中指令注入",
+      "0.5 秒级镜头过渡"
+     ],
+     "feedback": "创作者评价：交互感很新鲜，做分镜试错极快；但长时间连续改画面会出现主体漂移。",
+     "compare": "横向对比：可灵 4.0 在人物一致性与商用成熟度上更强，Runway 在专业后期链路上更完整；PixVerse 只在「实时交互」这一项领先。综合属全球第二梯队头部、国内第一梯队。",
+     "source": "https://36kr.com/p/3914940463601029"
+    }
+   ]
+  },
+  {
+   "id": "fishaudio",
+   "name": "Fish Audio",
+   "logoText": "FA",
+   "bg": "linear-gradient(135deg,#0f766e,#22d3ee)",
+   "tier": "new",
+   "web": true,
+   "ios": false,
+   "android": false,
+   "category": "voice",
+   "pay": "freemium",
+   "access": "vpn",
+   "link": "https://fish.audio",
+   "company": "Fish Audio（中国团队 / 海外运营）",
+   "companyBg": "创始人 Shijia Liao（00 后，前英伟达视觉基础模型研究），2024 年离职后用单卡训练出早期模型并开源；CEO Rissa Cao，团队 22 人。2026 年 7 月完成 5200 万美元种子轮，今日资本与 Coreline Ventures 联合领投。",
+   "desc": "开源 TTS 与声音克隆平台：5 秒音频、15 秒完成克隆，支持 80 多种语言。社区版开源、旗舰模型 S2.1 Pro 只走付费 API。",
+   "features": [
+    {
+     "name": "极速声音克隆",
+     "desc": "几秒素材就能复刻音色",
+     "modules": [
+      "5 秒参考音频",
+      "约 15 秒完成克隆",
+      "80+ 语言支持"
+     ]
+    },
+    {
+     "name": "TTS 合成",
+     "desc": "长文本与多语种朗读",
+     "modules": [
+      "S2.1 Pro 旗舰模型",
+      "情绪与语速控制",
+      "批量长文合成"
+     ]
+    },
+    {
+     "name": "开发者 API",
+     "desc": "开源基本盘转变现",
+     "modules": [
+      "付费 API 按量计费",
+      "GitHub 3.1 万星社区版",
+      "企业与开发者业务占收入约三分之二"
+     ]
+    }
+   ],
+   "crowd": "内容创作者、有声书与播客、游戏与出海本地化团队、开发者",
+   "need": "低成本高质量多语配音与音色定制",
+   "pricing": "开源社区版免费；S2.1 Pro 走付费 API；企业按量/合同。",
+   "revenue": "平台用户超 800 万；一年内 ARR 从 0 到 2100 万美元；2026-07 完成 5200 万美元种子轮；22 人团队，为人效最高的 AI 公司之一。",
+   "growth": [
+    {
+     "m": "10 月",
+     "v": 85,
+     "label": "800 万用户"
+    },
+    {
+     "m": "11 月",
+     "v": 93,
+     "label": "ARR 2100 万美元"
+    },
+    {
+     "m": "12 月",
+     "v": 100,
+     "label": "企业占收入 2/3"
+    }
+   ],
+   "growthNote": "口径：2026 年 7–9 月公开报道。用户与 ARR 为披露值，逐月曲线为趋势整理。",
+   "competitive": "开源 TTS 赛道头部，对标 ElevenLabs（商业化规模更大）、Cartesia。优势：克隆速度与多语种、开源口碑带来的自然流量；弱项：品牌与合规体系弱于 ElevenLabs，国内访问需代理。",
+   "updates": [
+    {
+     "time": "2026-07",
+     "title": "5200 万美元种子轮 + S2.1 Pro 只走付费 API",
+     "hot": false,
+     "content": "完成大额种子轮，同时把旗舰模型收进付费 API，明确「开源引流、API 变现」路径。",
+     "changes": [
+      "今日资本、Coreline 联合领投",
+      "S2.1 Pro 仅付费 API",
+      "企业与开发者贡献约 2/3 收入"
+     ],
+     "feedback": "开发者评价：克隆质量对得起价格，文档一般；社区担心开源版与付费版能力差距拉大。",
+     "compare": "横向对比：ElevenLabs 在情感表现与生态上仍领先，Cartesia 主打低延迟实时；Fish 靠价格与人效取胜，属全球语音合成第二梯队头部。",
+     "source": "https://m.thepaper.cn/newsDetail_forward_34003065"
+    }
+   ]
+  },
+  {
+   "id": "manus",
+   "name": "Manus",
+   "logoText": "Mn",
+   "bg": "linear-gradient(135deg,#111827,#4b5563)",
+   "tier": "new",
+   "web": true,
+   "ios": false,
+   "android": false,
+   "category": "agent",
+   "pay": "paid",
+   "access": "vpn",
+   "link": "https://manus.im",
+   "company": "Manus（中国团队 / 新加坡运营）",
+   "companyBg": "2025 年以通用 Agent 产品出圈；2025 年底 Meta 宣布以 20–30 亿美元收购，2026 年 4 月国家发改委外商投资安全审查办公室作出禁止投资决定（首例公开叫停的 AI 领域外资收购案），创始团队回购股份、腾讯成为最大股东，9 月 1 日恢复独立运营。",
+   "desc": "通用任务型 Agent：给一个目标，它自己拆步骤、调工具、交付文件。2026 年 6 月年化收入接近 5 亿美元，是通用 Agent 里最反常的一个样本。",
+   "features": [
+    {
+     "name": "端到端任务执行",
+     "desc": "交付结果而不是给建议",
+     "modules": [
+      "目标拆解与多步规划",
+      "浏览器、代码、文件工具链",
+      "中间产物可回看"
+     ]
+    },
+    {
+     "name": "多模态交付",
+     "desc": "文档、表格、网页都能出",
+     "modules": [
+      "报告与 PPT 生成",
+      "数据整理与图表",
+      "网页与小程序原型"
+     ]
+    },
+    {
+     "name": "云端常驻",
+     "desc": "任务不占本地算力",
+     "modules": [
+      "云端沙箱执行",
+      "长任务断点续跑",
+      "结果打包下载"
+     ]
+    }
+   ],
+   "crowd": "创业者、研究人员、运营与咨询从业者、独立开发者",
+   "need": "把「查资料—做分析—出成品」整段外包给 AI",
+   "pricing": "订阅制（按并发与额度分档），无免费长期档。",
+   "revenue": "2026 年 6 月年化收入接近 5 亿美元（报道口径）；Meta 曾出价 20–30 亿美元收购，被监管叫停后团队回购独立。",
+   "growth": [
+    {
+     "m": "10 月",
+     "v": 84,
+     "label": "收购被叫停"
+    },
+    {
+     "m": "11 月",
+     "v": 93,
+     "label": "独立运营恢复"
+    },
+    {
+     "m": "12 月",
+     "v": 100,
+     "label": "年化近 5 亿美元"
+    }
+   ],
+   "growthNote": "口径：媒体报道的 2026-06 年化收入与股权事件；其余月份无逐月披露，曲线为事件节点映射。",
+   "competitive": "通用 Agent 头部之一，对标 OpenAI 的 Agent 模式、Genspark、Lindy。优势：全流程交付能力强、真实付费验证；弱项：股权与合规事件带来不确定性，重度任务成本高。",
+   "updates": [
+    {
+     "time": "2026-09",
+     "title": "回购股份、恢复独立运营",
+     "hot": true,
+     "content": "Meta 收购被监管叫停后，创始团队回购股份，腾讯成为最大股东，9 月 1 日正式恢复独立运营。",
+     "changes": [
+      "发改委首次公开叫停 AI 外资收购",
+      "团队回购，腾讯最大股东",
+      "业务与产品线维持独立"
+     ],
+     "feedback": "用户评价：只关心还能不能用、会不会涨价；社区认为这是中国 AI 公司估值与监管的分水岭事件。",
+     "compare": "横向对比：OpenAI Agent 与 Genspark 在生态与渠道上更强，Manus 在「一次交付完整成品」上仍有优势；商业规模属通用 Agent 第一梯队。",
+     "source": "https://newmarketpitch.com/blogs/news/agentic-ai-top-startups"
+    }
+   ]
+  },
+  {
+   "id": "harvey",
+   "name": "Harvey",
+   "logoText": "Hv",
+   "bg": "linear-gradient(135deg,#111827,#6b7280)",
+   "tier": "new",
+   "web": true,
+   "ios": false,
+   "android": false,
+   "category": "legal",
+   "pay": "enterprise",
+   "access": "ent",
+   "link": "https://www.harvey.ai",
+   "company": "Harvey（美国）",
+   "companyBg": "由前律师与 AI 团队创办的法律 AI 公司，投资方含 OpenAI 创业基金、Sequoia 等。2026 年 ARR 约 4 亿美元，覆盖 80% 的 Am Law 100 律所。",
+   "desc": "面向大型律所与企业法务的 AI 工作平台，核心是把检索、尽调、文书、合同放进同一套可审计的工作流，卖给的是机构而不是个人。",
+   "features": [
+    {
+     "name": "法律研究与尽调",
+     "desc": "大规模文档里的证据定位",
+     "modules": [
+      "判例与监管文件检索",
+      "尽调清单自动化",
+      "结论附引用"
+     ]
+    },
+    {
+     "name": "文书与合同",
+     "desc": "起草、审阅、批量比对",
+     "modules": [
+      "合同条款风险标注",
+      "版本差异比对",
+      "多语言文档处理"
+     ]
+    },
+    {
+     "name": "机构级工作流",
+     "desc": "卖点在权限与审计",
+     "modules": [
+      "单点登录与权限体系",
+      "操作审计留痕",
+      "与 iManage/SharePoint 集成"
+     ]
+    }
+   ],
+   "crowd": "Am Law 100 律所、企业法务与合规部门、投行尽调团队",
+   "need": "在高保密、强审计的法律场景里规模化使用 AI",
+   "pricing": "企业定制（按席位/用量），不公开标价。",
+   "revenue": "2026 年 ARR 约 4 亿美元；覆盖 80% 的 Am Law 100 律所（第三方估算口径）。",
+   "growth": [
+    {
+     "m": "10 月",
+     "v": 88,
+     "label": "覆盖 80% Am Law 100"
+    },
+    {
+     "m": "11 月",
+     "v": 94,
+     "label": "ARR 约 4 亿美元"
+    },
+    {
+     "m": "12 月",
+     "v": 100,
+     "label": "机构续约扩张"
+    }
+   ],
+   "growthNote": "口径：2026-10 第三方机构估算（newmarketpitch）。收入与覆盖率为估算值，非公司财报。",
+   "competitive": "全球法律 AI 明确的第一名，同类 Litera Lito、Cognition 的法律模块。优势：机构信任与集成深度形成切换壁垒；弱项：价格高、对中小律所不友好，中文法域几乎空白。",
+   "updates": [
+    {
+     "time": "2026-10",
+     "title": "ARR 约 4 亿美元，稳居法律 AI 第一",
+     "hot": false,
+     "content": "第三方统计显示其年化收入约 4 亿美元，Am Law 100 覆盖率达 80%，成为法律 AI 的商业化标杆。",
+     "changes": [
+      "ARR 约 4 亿美元",
+      "80% Am Law 100 采用",
+      "与律所文档系统集成加深"
+     ],
+     "feedback": "律所合伙人评价：敢用在真实案件上，审计留痕是关键；抱怨按席位计价对实习生不友好。",
+     "compare": "横向对比：Litera 走「AI 免费送进既有产品」路线，三个月月活涨 10 倍；Harvey 走高端机构路线。综合属全球绝对头部。",
+     "source": "https://newmarketpitch.com/blogs/news/agentic-ai-top-startups"
+    }
+   ]
+  },
+  {
+   "id": "sierra",
+   "name": "Sierra",
+   "logoText": "Si",
+   "bg": "linear-gradient(135deg,#065f46,#10b981)",
+   "tier": "new",
+   "web": false,
+   "ios": false,
+   "android": false,
+   "category": "sales",
+   "pay": "enterprise",
+   "access": "ent",
+   "link": "https://sierra.ai",
+   "company": "Sierra（美国）",
+   "companyBg": "由前 Salesforce 联席 CEO Bret Taylor 与 OpenAI 董事会成员 Clay Bavor 创办，主打用 Agent 替代人工客服。2026 年年化收入约为同类 Decagon 的 2 倍，估值约为其 3.5 倍。",
+   "desc": "企业级客服 Agent 平台：不是聊天机器人，而是能查订单、改地址、发起退款、按流程升级人工的「会办事的客服」。按结果计费是其最受关注的设计。",
+   "features": [
+    {
+     "name": "客服 Agent",
+     "desc": "直接完成任务而非转人工",
+     "modules": [
+      "订单查询与状态修改",
+      "退款与换货流程发起",
+      "复杂工单自动升级"
+     ]
+    },
+    {
+     "name": "知识与流程编排",
+     "desc": "把 SOP 变成 Agent 动作",
+     "modules": [
+      "知识库自动同步",
+      "多系统 API 编排",
+      "对话质检与回归测试"
+     ]
+    },
+    {
+     "name": "结果计费",
+     "desc": "按解决率付费的商业模式",
+     "modules": [
+      "按成功解决计费",
+      "人工接管率监控",
+      "A/B 与灰度发布"
+     ]
+    }
+   ],
+   "crowd": "电商与 SaaS 客服中心、CX 负责人、外包客服替换场景",
+   "need": "把重复咨询成本压下来，同时不牺牲解决率",
+   "pricing": "企业定制，按「成功解决」计费为主。",
+   "revenue": "未公开精确营收；第三方估算其年化收入约为 Decagon 的 2 倍，估值约为 3.5 倍。",
+   "growth": [
+    {
+     "m": "10 月",
+     "v": 86,
+     "label": "估算收入领先 Decagon 2×"
+    },
+    {
+     "m": "11 月",
+     "v": 93,
+     "label": "估值溢价 3.5×"
+    },
+    {
+     "m": "12 月",
+     "v": 100,
+     "label": "企业续约扩张"
+    }
+   ],
+   "growthNote": "口径：2026-10 第三方估算。收入与估值为估算值，公司未披露财报。",
+   "competitive": "客服 Agent 头部，与 Decagon、Intercom Fin、Parloa（ARR 5000 万美元+）竞争。优势：结果计费降低采购顾虑、创始人渠道强；弱项：重度定制交付成本高，非英语市场覆盖薄。",
+   "updates": [
+    {
+     "time": "2026-10",
+     "title": "估值溢价扩大，客服 Agent 赛道分化",
+     "hot": false,
+     "content": "第三方数据显示 Sierra 收入约为 Decagon 两倍，估值却高出 3.5 倍，资本市场给「客服自动化龙头」明显溢价。",
+     "changes": [
+      "收入约为 Decagon 2 倍",
+      "估值约为 3.5 倍",
+      "按结果计费模式被更多厂商跟进"
+     ],
+     "feedback": "CX 负责人评价：解决率确实比传统机器人高；但迁移知识和历史工单是最大工作量。",
+     "compare": "横向对比：Intercom Fin 靠既有客服系统存量客户，Decagon 主打产品化交付；Sierra 在品牌与计费创新上领先，属全球第一梯队。",
+     "source": "https://newmarketpitch.com/blogs/news/agentic-ai-top-startups"
+    }
+   ]
+  },
+  {
+   "id": "cognition",
+   "name": "Cognition（Devin / Windsurf）",
+   "logoText": "Co",
+   "bg": "linear-gradient(135deg,#1e1b4b,#6366f1)",
+   "tier": "new",
+   "web": true,
+   "ios": false,
+   "android": false,
+   "category": "code",
+   "pay": "paid",
+   "access": "vpn",
+   "link": "https://cognition.ai",
+   "company": "Cognition（美国）",
+   "companyBg": "2023 年成立，2025 年收购 Windsurf 编码业务。2026 年 9 年年化收入约 10 亿美元（含 Windsurf），估值约 480 亿美元，是 Agent 赛道商业化最激进的一家。",
+   "desc": "把「写代码」交给 Agent：Devin 在云端独立开分支、跑测试、提 PR；Windsurf 则是人机同写的 IDE。两条产品线覆盖「全自动」与「半自动」。",
+   "features": [
+    {
+     "name": "Devin 自主开发",
+     "desc": "接一个 issue 交一个 PR",
+     "modules": [
+      "云端独立开发环境",
+      "自动跑测试与修 bug",
+      "PR 描述与变更说明"
+     ]
+    },
+    {
+     "name": "Windsurf 协同编辑",
+     "desc": "人在环内的编码体验",
+     "modules": [
+      "多文件上下文理解",
+      "终端命令执行",
+      "代码库索引"
+     ]
+    },
+    {
+     "name": "工程化能力",
+     "desc": "真正卡住同行的地方",
+     "modules": [
+      "大规模仓库索引",
+      "CI 集成与回归",
+      "企业权限与审计"
+     ]
+    }
+   ],
+   "crowd": "工程团队、DevOps、需要自动化重复改码的企业",
+   "need": "减少重复性改码与测试成本，让 Agent 承接可验证的任务",
+   "pricing": "订阅制（个人/团队）+ 企业定制。",
+   "revenue": "2026 年 9 年年化收入约 10 亿美元（含 2025 年收购的 Windsurf 业务）；估值约 480 亿美元；算力成本被披露为压力点。",
+   "growth": [
+    {
+     "m": "10 月",
+     "v": 85,
+     "label": "年化约 10 亿美元"
+    },
+    {
+     "m": "11 月",
+     "v": 93,
+     "label": "估值 480 亿美元"
+    },
+    {
+     "m": "12 月",
+     "v": 100,
+     "label": "企业席位扩张"
+    }
+   ],
+   "growthNote": "口径：2026-09/10 第三方估算。含 Windsurf 收入，不等于 Devin 单产品；曲线为趋势整理。",
+   "competitive": "编码 Agent 头部，对标 Cursor、GitHub Copilot、Claude Code。优势：端到端自主性最强；弱项：算力成本高、复杂仓库成功率不稳、估值先行于利润。",
+   "updates": [
+    {
+     "time": "2026-09",
+     "title": "年化收入约 10 亿美元，估值 480 亿美元",
+     "hot": true,
+     "content": "含 Windsurf 业务的年化收入冲到约 10 亿美元，成为 Agent 赛道收入规模最大的专业化公司。",
+     "changes": [
+      "Devin + Windsurf 双线整合",
+      "企业版权限与审计补齐",
+      "算力成本成为主要财务压力"
+     ],
+     "feedback": "开发者评价：简单 issue 交给 Devin 很省事；复杂重构仍然要人盯着，返工不少。",
+     "compare": "横向对比：Cursor 在交互效率上仍是开发者首选，Claude Code 在长任务稳定性口碑更好，Copilot 靠存量生态；Cognition 在「完全托管」这一档领先，属全球头部。",
+     "source": "https://newmarketpitch.com/blogs/news/agentic-ai-top-startups"
+    }
+   ]
+  },
+  {
+   "id": "workbuddy",
+   "name": "腾讯 WorkBuddy",
+   "logoText": "WB",
+   "bg": "linear-gradient(135deg,#0ea5e9,#2563eb)",
+   "tier": "new",
+   "web": true,
+   "ios": false,
+   "android": false,
+   "category": "agent",
+   "pay": "freemium",
+   "access": "cn",
+   "link": "https://workbuddy.tencent.com",
+   "company": "腾讯（中国 深圳）",
+   "companyBg": "2026 年 6 月随「效率智能体工具集」发布，是腾讯面向白领的 AI 智能体桌面工作台；企业版 WorkBuddy Enterprise 与 Agent Suite 同期推出。",
+   "desc": "桌面端 AI 工作台：把腾讯文档、腾讯会议、ima 知识库、QQ 邮箱串成一条链，Agent 与人在同一份文档里接力写。个人版发布 3 个月迭代 43 个版本。",
+   "features": [
+    {
+     "name": "桌面工作台",
+     "desc": "Agent 常驻在桌面而非网页",
+     "modules": [
+      "桌面端常驻运行",
+      "本地文件与剪贴板读入",
+      "多任务并行"
+     ]
+    },
+    {
+     "name": "办公套件打通",
+     "desc": "One ID 串起文档/网盘/会议",
+     "modules": [
+      "腾讯文档同文档协作写",
+      "腾讯会议 Context 沉淀",
+      "ima 个人知识库接入"
+     ]
+    },
+    {
+     "name": "企业版",
+     "desc": "卖点在可控与可管",
+     "modules": [
+      "7×24 数字员工席位",
+      "基于项目的团队人机协作",
+      "企业级管理后台"
+     ]
+    }
+   ],
+   "crowd": "白领、运营与职能岗、中小企业、需要可控 AI 的大企业",
+   "need": "把分散的办公动作收进一个 Agent，减少在各 App 之间搬运",
+   "pricing": "个人版免费/增值；企业版按席位订阅。",
+   "revenue": "未单独披露该产品收入；企业侧腾讯云与办公智能体套件整体计入，具体 ARR 无公开数据。",
+   "growth": [
+    {
+     "m": "10 月",
+     "v": 82,
+     "label": "发布 3 个月迭代 43 版"
+    },
+    {
+     "m": "11 月",
+     "v": 92,
+     "label": "DAU 效率智能体前列"
+    },
+    {
+     "m": "12 月",
+     "v": 100,
+     "label": "企业版铺开"
+    }
+   ],
+   "growthNote": "口径：腾讯 2026-06 发布会与官方口径；无逐月用户/收入披露，曲线为产品迭代与铺开节奏的映射。",
+   "competitive": "国内办公 Agent 头部之一，对标飞书智能伙伴、钉钉 AI、豆包工作。优势：腾讯文档/会议生态天然入口；弱项：跨企业系统集成弱，桌面端形态在国内接受度仍在培育。",
+   "updates": [
+    {
+     "time": "2026-06",
+     "title": "WorkBuddy 个人版 + 企业版同步发布",
+     "hot": false,
+     "content": "随腾讯云效率智能体工具集发布，个人版主打开箱即用，企业版提供数字员工席位与管理后台。",
+     "changes": [
+      "发布 3 个月迭代 43 个版本",
+      "One ID 打通文档/网盘/会议",
+      "企业版 7×24 数字员工"
+     ],
+     "feedback": "用户评价：在腾讯文档里直接喊 Agent 改稿很顺；吐槽桌面端占资源、跨公司文件协作仍麻烦。",
+     "compare": "横向对比：飞书智能伙伴在多维表格与审批链路上更深，钉钉 AI 在组织管理上更全；WorkBuddy 胜在文档协作体验，属国内第一梯队。",
+     "source": "http://www.news.cn/tech/20260605/e410f96e4f594ec0b92a4054faed70de/c.html"
+    }
+   ]
+  },
+  {
+   "id": "codebuddy",
+   "name": "腾讯 CodeBuddy",
+   "logoText": "CB",
+   "bg": "linear-gradient(135deg,#0f172a,#38bdf8)",
+   "tier": "new",
+   "web": true,
+   "ios": false,
+   "android": false,
+   "category": "code",
+   "pay": "freemium",
+   "access": "cn",
+   "link": "https://codebuddy.tencent.com",
+   "company": "腾讯（中国 深圳）",
+   "companyBg": "腾讯云 2026 年推出的编码智能体，率先同时支持插件、IDE、CLI 三种形态，覆盖编码、评审、测试、运维全研发流程。",
+   "desc": "国内少见的「三形态」编码 Agent：插件里轻量补全、IDE 里多文件改造、CLI 里跑自动化，同一套模型能力覆盖研发全链路。",
+   "features": [
+    {
+     "name": "三形态接入",
+     "desc": "不绑定单一编辑器",
+     "modules": [
+      "VS Code / JetBrains 插件",
+      "独立 IDE",
+      "命令行 CLI"
+     ]
+    },
+    {
+     "name": "研发全流程",
+     "desc": "从写码到运维",
+     "modules": [
+      "代码生成与补全",
+      "代码评审与风险提示",
+      "单测生成、故障排查"
+     ]
+    },
+    {
+     "name": "企业落地",
+     "desc": "国内合规与内网部署",
+     "modules": [
+      "私有化与内网模型",
+      "代码不出域",
+      "团队规则与知识沉淀"
+     ]
+    }
+   ],
+   "crowd": "国内研发团队、需要内网合规的企业、传统行业 IT 部门",
+   "need": "在数据不出内网的前提下用上编码 Agent",
+   "pricing": "个人免费额度 + 团队/企业订阅（含私有化）。",
+   "revenue": "未单独披露营收；腾讯云 AI 编码业务未公开拆分数据。",
+   "growth": [
+    {
+     "m": "10 月",
+     "v": 84,
+     "label": "三形态全量开放"
+    },
+    {
+     "m": "11 月",
+     "v": 93,
+     "label": "企业内网部署增加"
+    },
+    {
+     "m": "12 月",
+     "v": 100,
+     "label": "研发流程覆盖"
+    }
+   ],
+   "growthNote": "口径：腾讯云 2026 年公开信息；无用户与收入披露，曲线为形态铺开的节奏映射。",
+   "competitive": "国内编码 Agent 第一梯队，对标通义灵码、文心快码、Cursor（海外）。优势：三形态 + 内网私有化，正对中国企业合规痛点；弱项：模型能力与 Cursor/Claude Code 仍有差距，生态插件少。",
+   "updates": [
+    {
+     "time": "2026-06",
+     "title": "插件 / IDE / CLI 三形态齐发",
+     "hot": false,
+     "content": "成为国内首个三种形态并行的编码智能体，主打研发全流程与企业内网部署。",
+     "changes": [
+      "插件、IDE、CLI 三形态",
+      "覆盖评审、测试、运维",
+      "支持私有化与代码不出域"
+     ],
+     "feedback": "开发者评价：内网能跑是最大卖点；补全质量比海外头部差一档，复杂重构不太敢放手。",
+     "compare": "横向对比：Cursor 与 Claude Code 在代码理解深度上领先，通义灵码在国内插件生态更成熟；CodeBuddy 以合规部署取胜，属国内头部、全球第二梯队。",
+     "source": "http://www.news.cn/tech/20260605/e410f96e4f594ec0b92a4054faed70de/c.html"
+    }
+   ]
+  },
+  {
+   "id": "qwenapp",
+   "name": "千问 App",
+   "logoText": "千",
+   "bg": "linear-gradient(135deg,#615ced,#8b5cf6)",
+   "tier": "new",
+   "web": true,
+   "ios": true,
+   "android": true,
+   "category": "life",
+   "pay": "free",
+   "access": "cn",
+   "link": "https://www.tongyi.com",
+   "company": "阿里巴巴（中国 杭州）",
+   "companyBg": "通义千问体系 2026 年全面接入淘宝、支付宝、淘宝闪购、飞猪、高德等阿里生态，上线超 400 项「AI 办事」功能，成为全球首个能真实完成生活复杂任务的 AI 助手。",
+   "desc": "从「会聊」走向「会办」：说一句话就能点餐、打车、订票、查快递、办政务，背后调用的是阿里生态的真实服务，而不是给建议。",
+   "features": [
+    {
+     "name": "生活办事",
+     "desc": "真实下单与预约",
+     "modules": [
+      "餐饮点餐、出行打车",
+      "文旅景区与门票",
+      "政务民生查询办理"
+     ]
+    },
+    {
+     "name": "多端入口",
+     "desc": "不必打开某个 App",
+     "modules": [
+      "手机与车机",
+      "智能眼镜等终端",
+      "支付宝生态内调用"
+     ]
+    },
+    {
+     "name": "对话与问答",
+     "desc": "基础能力仍保留",
+     "modules": [
+      "长文与图片理解",
+      "多轮任务确认",
+      "结果可回溯"
+     ]
+    }
+   ],
+   "crowd": "普通消费者、下沉市场用户、需要「一句话办事」的中老年群体",
+   "need": "把散落在各个 App 里的生活服务收进一句自然语言",
+   "pricing": "对用户免费，成本由生态侧消化。",
+   "revenue": "不单独披露；阿里云与电商生态整体计入，该产品无公开 ARR。",
+   "growth": [
+    {
+     "m": "10 月",
+     "v": 84,
+     "label": "接入 400+ 办事能力"
+    },
+    {
+     "m": "11 月",
+     "v": 93,
+     "label": "生态入口扩展"
+    },
+    {
+     "m": "12 月",
+     "v": 100,
+     "label": "终端形态铺开"
+    }
+   ],
+   "growthNote": "口径：2026 年阿里公开信息与第三方图谱报告；无逐月用户数据，曲线为能力铺开的映射。",
+   "competitive": "国内生活办事类 AI 唯一做到「闭环下单」的体量级玩家，对标美团/京东的 AI 助手、豆包 AI 手机。优势：生态即壁垒；弱项：「能办」的边界受各业务权限约束，出错后的责任归属不清。",
+   "updates": [
+    {
+     "time": "2026-06",
+     "title": "400+ 项 AI 办事功能接入",
+     "hot": true,
+     "content": "千问 App 全面打通淘宝、支付宝、飞猪、高德等生态，成为首个能真实完成生活复杂任务的 AI 助手。",
+     "changes": [
+      "400+ 项办事能力",
+      "手机/车机/眼镜多端",
+      "从建议走向真实下单"
+     ],
+     "feedback": "用户评价：订票打车确实一句话搞定；遇到改签退订等异常，还得跳回原 App。",
+     "compare": "横向对比：豆包在内容与陪伴上更强，美团 AI 在外卖场景更专；千问在「跨业务代办」上独一档，属国内头部。",
+     "source": "https://pdf.dfcfw.com/pdf/H3_AP202605261822869329_1.pdf?1779781832000.pdf"
+    }
+   ]
+  },
+  {
+   "id": "operaai",
+   "name": "Opera AI 浏览器",
+   "logoText": "Op",
+   "bg": "linear-gradient(135deg,#be123c,#f43f5e)",
+   "tier": "new",
+   "web": true,
+   "ios": true,
+   "android": true,
+   "category": "portal",
+   "pay": "freemium",
+   "access": "vpn",
+   "link": "https://www.opera.com",
+   "company": "Opera（挪威 / 中国昆仑万维控股）",
+   "companyBg": "昆仑万维旗下浏览器平台。2026 年上半年营收 3.54 亿美元、同比 +24%，调整后 EBITDA 0.84 亿美元（+31%）；2026 年二季度全球月活 2.88 亿。",
+   "desc": "把浏览器做成 AI Agent 的流量入口：2026 年 1 月 AI 能力全量落到 Opera One/GX/Air 三条产品线，3 月安卓端上线 Think Deeper 强化推理与联网检索。",
+   "features": [
+    {
+     "name": "AI 原生浏览",
+     "desc": "浏览时顺手把内容处理掉",
+     "modules": [
+      "YouTube 内容解析",
+      "语音与文字互转",
+      "多类型文件智能分析"
+     ]
+    },
+    {
+     "name": "Agent 入口",
+     "desc": "浏览器层级接管任务",
+     "modules": [
+      "截图快速分享与理解",
+      "AI 壁纸生成",
+      "标签页与模块化升级"
+     ]
+    },
+    {
+     "name": "移动端推理",
+     "desc": "Think Deeper 能力下沉",
+     "modules": [
+      "安卓端深度思考",
+      "联网检索增强",
+      "跨端同步"
+     ]
+    }
+   ],
+   "crowd": "重度浏览器用户、游戏玩家（GX）、跨境与多语用户",
+   "need": "不装新工具，在浏览这一动作里直接用上 AI",
+   "pricing": "浏览器免费，AI 增值功能部分订阅。",
+   "revenue": "2026 上半年营收 3.54 亿美元（同比 +24%）；调整后 EBITDA 0.84 亿美元（+31%）；全球月活 2.88 亿，其中 GX 0.37 亿。",
+   "growth": [
+    {
+     "m": "10 月",
+     "v": 86,
+     "label": "MAU 2.88 亿"
+    },
+    {
+     "m": "11 月",
+     "v": 94,
+     "label": "营收 3.54 亿美元"
+    },
+    {
+     "m": "12 月",
+     "v": 100,
+     "label": "EBITDA +31%"
+    }
+   ],
+   "growthNote": "口径：昆仑万维 2026 年半年报（营收与 EBITDA 为上半年累计，MAU 为 Q2 时点值）。曲线为公开财务指标映射。",
+   "competitive": "浏览器 AI 化赛道里商业化最实的一家，对标 Chrome+Gemini、Arc、Perplexity 浏览器。优势：已有 2.8 亿用户的存量入口 + 真实盈利；弱项：AI 功能深度不及原生 AI 产品，区域可用性受限。",
+   "updates": [
+    {
+     "time": "2026-03",
+     "title": "安卓端上线 Think Deeper",
+     "hot": false,
+     "content": "把「深度思考 + 强化检索」下沉到移动端，提升回答质量与可靠性，同时 GX 登陆 Linux。",
+     "changes": [
+      "安卓端 Think Deeper",
+      "GX 支持 Linux",
+      "AI 能力三产品线全量"
+     ],
+     "feedback": "用户评价：看视频顺手总结很实用；吐槽 AI 面板偶尔抢焦点、企业内网部署麻烦。",
+     "compare": "横向对比：Chrome 靠 Gemini 深度集成，Arc 主打体验创新；Opera 胜在存量用户变现，属全球浏览器 AI 化第一梯队。",
+     "source": "https://paper.cnstock.com/html/2026-08/20/content_2256690.htm"
+    }
+   ]
+  },
+  {
+   "id": "dramawave",
+   "name": "DramaWave（AI 短剧）",
+   "logoText": "DW",
+   "bg": "linear-gradient(135deg,#7f1d1d,#f59e0b)",
+   "tier": "new",
+   "web": true,
+   "ios": true,
+   "android": true,
+   "category": "video",
+   "pay": "freemium",
+   "access": "vpn",
+   "link": "https://www.dramawave.com",
+   "company": "昆仑万维 · 天工 AI（中国）",
+   "companyBg": "昆仑万维 AI 短剧业务：前端分发平台 DramaWave 与 FreeReels，后端工业化的 SkyProduction。2026 年上半年合计 MAU 居海外短剧市场第一，FreeReels 为出海短剧 APP 下载量第一。",
+   "desc": "用 AI 把短剧从「拍」变成「生产」：80% 以上新增内容由 AI 生成，单月流水已过 6500 万美元，是 AI 内容工业化里最赚钱的形态之一。",
+   "features": [
+    {
+     "name": "AI 原生生产",
+     "desc": "从剧本到成片一条线",
+     "modules": [
+      "SkyProduction 工业化产线",
+      "虚拟演员与一致性保持",
+      "多语配音与本地化"
+     ]
+    },
+    {
+     "name": "分发平台",
+     "desc": "Front-end 直接变现",
+     "modules": [
+      "DramaWave / FreeReels 双平台",
+      "按集付费与订阅",
+      "投放与推荐算法"
+     ]
+    },
+    {
+     "name": "成本结构",
+     "desc": "这是它跑通的关键",
+     "modules": [
+      "单集成本远低于实拍",
+      "批量产能",
+      "题材快速试错"
+     ]
+    }
+   ],
+   "crowd": "海外短剧用户、内容出海团队、MCN 与投流方",
+   "need": "低成本、高产能地供给可付费的连续剧内容",
+   "pricing": "免费试看 + 按集解锁/订阅。",
+   "revenue": "2026 年 6 月底单月流水超 6500 万美元；AI 短剧平台 ARR 突破 7 亿美元；合计 MAU 居海外短剧市场第一，FreeReels 预估下载量破 2 亿。",
+   "growth": [
+    {
+     "m": "10 月",
+     "v": 86,
+     "label": "单月流水 6500 万美元"
+    },
+    {
+     "m": "11 月",
+     "v": 94,
+     "label": "ARR 7 亿美元"
+    },
+    {
+     "m": "12 月",
+     "v": 100,
+     "label": "MAU 海外第一"
+    }
+   ],
+   "growthNote": "口径：昆仑万维 2026 年半年报与公开披露。其余月份为按季度趋势的整理，非逐月披露。",
+   "competitive": "AI 短剧赛道规模第一，对标中文在线、点众等出海玩家。优势：自建产线 + 自有分发，闭环最完整；弱项：内容同质化与平台审核风险，长期留存依赖题材创新。",
+   "updates": [
+    {
+     "time": "2026-09",
+     "title": "AI 原生化转型完成，80% 新增内容由 AI 生成",
+     "hot": true,
+     "content": "DramaWave 完成 AI 原生化转型，后端 SkyProduction 工业化产线接管大部分新增内容。",
+     "changes": [
+      "80% 新增内容由 AI 生成",
+      "单月流水超 6500 万美元",
+      "ARR 突破 7 亿美元"
+     ],
+     "feedback": "从业者评价：产能和成本优势肉眼可见；担心 AI 面孔同质化，用户追剧黏性不如真人爆款。",
+     "compare": "横向对比：可灵、PixVerse 提供的是「工具」，DramaWave 卖的是「成品内容」；在 AI 内容变现上它跑得最前，属全球细分第一。",
+     "source": "https://paper.cnstock.com/html/2026-08/20/content_2256690.htm"
+    }
+   ]
+  }
+ ],
+ "guides": [
+  {
+   "id": "g1",
+   "title": "AI 剪视频全流程：素材到成片",
+   "coverUrl": "assets/cover-video.jpg",
+   "coverBy": "抖音电商学习中心",
+   "topic": "video_edit",
+   "source": "抖音",
+   "sourceType": "public",
+   "link": "https://school.jinritemai.com/doudian/web/article/aJjFcXhjd1zB",
+   "summary": "去口水词 → 自动字幕 → 配乐卡点 → 成片导出的完整链路；配图来自抖音电商官方《5 分钟玩转 AIGC》教程。"
+  },
+  {
+   "id": "g2",
+   "title": "AI 绘图提示词结构化写法",
+   "coverUrl": "",
+   "coverBy": "",
+   "topic": "image_gen",
+   "source": "小红书",
+   "sourceType": "login",
+   "link": "https://www.xiaohongshu.com/explore",
+   "summary": "主体 + 风格 + 光影 + 构图 + 负面词的模板写法，提升出图稳定性（需登录）。"
+  },
+  {
+   "id": "g3",
+   "title": "用 Agent 自动出周报与数据报表",
+   "coverUrl": "",
+   "coverBy": "",
+   "topic": "agent",
+   "source": "知乎",
+   "sourceType": "login",
+   "link": "https://www.zhihu.com/topic/2866062/hot",
+   "summary": "表格读取 → 指标解读 → 结论生成 → 文档排版的自动化搭法（部分回答需登录）。"
+  },
+  {
+   "id": "g4",
+   "title": "AI 配音与情绪音色挑选",
+   "coverUrl": "",
+   "coverBy": "",
+   "topic": "audio",
+   "source": "B 站",
+   "sourceType": "public",
+   "link": "https://search.bilibili.com/all?keyword=AI%E9%85%8D%E9%9F%B3",
+   "summary": "口播旁白、角色配音的音色选择、语速停顿与降噪处理经验。"
+  },
+  {
+   "id": "g5",
+   "title": "长文档总结与个人知识库搭建",
+   "coverUrl": "",
+   "coverBy": "",
+   "topic": "office",
+   "source": "微信公众号",
+   "sourceType": "public",
+   "link": "https://mp.weixin.qq.com",
+   "summary": "资料收集、切片入库、问答检索与定期复盘的知识库工作流。"
+  },
+  {
+   "id": "g6",
+   "title": "AI 写文案：广告标题与卖点拆解",
+   "coverUrl": "",
+   "coverBy": "",
+   "topic": "writing",
+   "source": "微博",
+   "sourceType": "restrict",
+   "link": "https://s.weibo.com/weibo?q=AI%E6%96%87%E6%A1%88",
+   "summary": "卖点 → 痛点 → 多版本标题产出与 A/B 测试思路（部分内容受限）。"
+  },
+  {
+   "id": "g7",
+   "title": "图生视频与导出：参数清单",
+   "coverUrl": "assets/cover-capcut.jpg",
+   "coverBy": "CapCut 官方教程",
+   "topic": "video_edit",
+   "source": "CapCut 官网",
+   "sourceType": "public",
+   "link": "https://www.capcut.com/resource/how-to-make-an-ai-video-for-free",
+   "summary": "以 Seedance 2.5 草稿起步、逐档升分辨率到 1080p 再导出的完整参数表（免登录可看）。"
+  },
+  {
+   "id": "g8",
+   "title": "AI PPT 生成与人工修正清单",
+   "coverUrl": "",
+   "coverBy": "",
+   "topic": "office",
+   "source": "小红书",
+   "sourceType": "login",
+   "link": "https://www.xiaohongshu.com/explore",
+   "summary": "大纲生成 → 排版套用 → 数据页与结论页人工核对的标准动作（需登录）。"
+  },
+  {
+   "id": "g9",
+   "title": "AI 行业图谱：一年怎么跟完新工具",
+   "coverUrl": "assets/cover-report.jpg",
+   "coverBy": "量子位智库《2026 中国 AI 应用全景图谱》",
+   "topic": "office",
+   "source": "量子位",
+   "sourceType": "public",
+   "link": "https://www.eet-china.com/mp/a501846.html",
+   "summary": "用全景图谱按赛道归类、按商业化节点筛选，建立自己的 AI 产品跟踪表（免登录可读）。"
+  }
+ ],
+ "ideas": [
+  {
+   "id": "i1",
+   "title": "AI 数字员工入编",
+   "logoText": "员",
+   "hook": "给 AI 一个工号、一套 KPI，让它像同事一样被管理",
+   "heat": "近 30 天企业侧讨论最密集的方向",
+   "stage": "已有雏形产品，组织制度尚未跟上",
+   "kind": "软件",
+   "points": [
+    "生成式 AI 的下一站不是「工具」，是「编制内的 AI 业务实体」：有工号、有主管、有汇报线，可被分配工作、评估绩效、优化汰换。",
+    "企业讨论重点从「能不能用」转向「怎么管」：权限、审计、产出归属、绩效标准。"
+   ],
+   "why": "2026 年企业侧数据同时指向规模化：北大《2026 雇佣关系趋势报告》显示 59.7% 的职场人所在企业在不同程度使用数字员工，13.4% 已正式入编并设考核指标；阿里云研究院调研中 20% 的组织已规模化部署、42% 在部分岗位试点；制造端已有工厂跑着 80 多名数字员工，单供应链场景日耗词元超 90 亿。",
+   "audience": "企业 CIO/HR/运营负责人、流程与组织设计岗；诉求是把重复岗位成本降下来，同时不破坏权限与责任体系。",
+   "blockers": "51.3% 的企业对 AI 产出的知识产权归属规定模糊或尚未制定；绩效口径、出错责任、与现有 OA/ERP 的身份打通都还没有标准答案。",
+   "sources": [
+    {
+     "name": "北京大学《2026 雇佣关系趋势报告》",
+     "type": "报告 PDF",
+     "url": "https://www.nsd.pku.edu.cn/docs/2026-11/765deadab76d4a4ca5e43b1d52445169.pdf"
+    },
+    {
+     "name": "阿里云研究院《人工智能应用发展趋势报告（2026）》",
+     "type": "报告 PDF",
+     "url": "https://merak.alicdn.com/aliyundotcom-report/2026-09-2019.pdf"
+    },
+    {
+     "name": "新华网：智能体深度入局，企业加速拥抱人机协同",
+     "type": "央媒报道",
+     "url": "http://imgs.xinhuanet.com/tech/20261201/c0cdb24a693c4ec68b5713b48e3a2c70/c.html"
+    },
+    {
+     "name": "中国经济网：数字员工走进千行百业（中兴 80 名数字员工）",
+     "type": "行业报道",
+     "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202611/t20261113_3293984.shtml"
+    }
+   ]
+  },
+  {
+   "id": "i2",
+   "title": "AI 云陪诊",
+   "logoText": "诊",
+   "hook": "从挂号到取药，整条就医流程交给一个 AI 陪着走",
+   "heat": "医院侧落地最快，媒体讨论集中在 2026 下半年",
+   "stage": "已在多家医院跑通，尚未成为独立可购买的产品",
+   "kind": "软件",
+   "points": [
+    "不是「问诊机器人」，而是「就医代办」：预问诊、分诊、导航、报告解读、用药指导、随访串成一条线。",
+    "关键价值在老人与异地就医人群——他们的问题往往不是不懂医学，而是不知道下一步去哪。"
+   ],
+   "why": "蚂蚁阿福「云陪诊」已覆盖全国 400 多家医疗机构、30 余个就医节点；华西「皮西西」累计服务 85 万人次、月均 10 万；安医大一附院「晓安」智能导诊超 7 万人次、预问诊 13.7 万人次、自动生成病历 14 万份。三个不同量级的医院同时给出数据，说明不是单点样板。",
+   "audience": "老年人及其子女、异地就医者、慢病复诊人群；诉求是少跑窗口、少问人、知道下一步去哪。",
+   "blockers": "医院系统彼此割裂（各院自有公众号/小程序），AI 拿不到排号与报告的完整权限；出现误导时的责任归属未定。",
+   "sources": [
+    {
+     "name": "中国日报：外滩大会，阿福云陪诊覆盖 400+ 医疗机构",
+     "type": "央媒报道",
+     "url": "http://cn.chinadaily.com.cn/a/202609/10/WS6aa1fbbee4b09a165c78901d.html"
+    },
+    {
+     "name": "光明日报：华西「皮西西」累计服务 85 万人次",
+     "type": "央媒报道",
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202607/30/content_20758.html"
+    },
+    {
+     "name": "新华网安徽：安医大一附院「晓安」全场景陪诊",
+     "type": "央媒报道",
+     "url": "http://www.ah.news.cn/20260826/5d3ece5af5dd4916917881463ada0019/c.html"
+    }
+   ]
+  },
+  {
+   "id": "i3",
+   "title": "AI 眼镜当智能体入口",
+   "logoText": "镜",
+   "hook": "不用掏手机，眼镜就是那个一直在场的 AI",
+   "heat": "2026 年 12 月新品开售，讨论度陡升",
+   "stage": "硬件已上市，软件生态还在补",
+   "kind": "软硬结合",
+   "points": [
+    "眼镜占第一视角、耳机占语音、手表占体征——「AI 终端矩阵」正在替代「下一个 iPhone」的叙事。",
+    "真正的分水岭不是参数，而是能不能连上真实服务：翻译、导航、识别菜单与路牌，都是可以立刻验证的高频动作。"
+   ],
+   "why": "2026 年 12 月 10 日谷歌与三星合作的智能眼镜正式开售，搭载 Gemini，支持 70 多种语言实时翻译、地图导航与 Personal Intelligence；产业侧数据也在验证需求：前 10 个月重点平台智能眼镜销售额增长 1 倍。产业分析普遍判断未来 3–5 年眼镜是手机的补充设备而非独立终端。",
+   "audience": "差旅与跨境人群、需要解放双手的现场作业者、第一视角内容创作者；诉求是「需要时它在场，不需要时不打扰」。",
+   "blockers": "刚需未必高频——续航、重量、佩戴舒适度决定日活；生态开放与端云协同仍是瓶颈；国内可用性与数据合规需另算。",
+   "sources": [
+    {
+     "name": "界面新闻：谷歌与三星智能眼镜 12 月 10 日开售",
+     "type": "科技媒体",
+     "url": "https://www.jiemian.com/article/15433401.html"
+    },
+    {
+     "name": "中国新闻网：AI 眼镜产业呼唤协同开放应用生态",
+     "type": "央媒报道",
+     "url": "http://www.chinanews.com.cn/gn/2026/12-10/10745934.shtml"
+    },
+    {
+     "name": "中国科技网：智能眼镜是智能体的理想载体",
+     "type": "行业报道",
+     "url": "http://www.stdaily.com/web/gdxw/2026-12/09/content_627228.html"
+    },
+    {
+     "name": "腾讯新闻：前 10 月智能眼镜销售额增长 1 倍",
+     "type": "电视报道",
+     "url": "https://news.qq.com/rain/a/20261210A0FCTT00"
+    }
+   ]
+  },
+  {
+   "id": "i4",
+   "title": "AI 陪伴硬件 + 长期记忆",
+   "logoText": "伴",
+   "hook": "一个记得你、会主动开口的桌面小东西",
+   "heat": "消费电子展与家庭场景持续讨论",
+   "stage": "产品已出现，情绪价值能否付费未验证",
+   "kind": "软硬结合",
+   "points": [
+    "陪伴硬件的卖点不是「更聪明」，而是「长期记忆 + 主动服务」：记得你的作息、情绪与习惯。",
+    "形态在分化：桌面萌宠、机器狗、可穿戴，各自绑定不同场景（独居、老人、儿童）。"
+   ],
+   "why": "2026 年 AWE 与消博会现场，归墟「小优」、Fuzozo 芙崽等陪伴硬件集中亮相，均搭载大模型实现情绪感知、长期记忆与拟人化交互；厂商公开表述是「从响应需求升级为主动发现、主动帮助」。同期 2026 年前 10 月具身智能机器人销售额增长 25.2%，说明品类整体在起量。",
+   "audience": "独居青年、有老人的家庭、儿童教育场景；诉求是陪伴与安全守护（用药提醒、跌倒预警、紧急求助）。",
+   "blockers": "复购与付费意愿弱，硬件毛利被芯片成本挤压；隐私（持续收音/摄像）与情感依赖的伦理争议；同质化严重。",
+   "sources": [
+    {
+     "name": "新华网：「AI+消费」加速走向日常生活（陪伴硬件）",
+     "type": "央媒报道",
+     "url": "https://www.news.cn/fortune/20260318/b5b362210de74fdc9fae9d1ae710ae53/c.html"
+    },
+    {
+     "name": "腾讯新闻：AI 硬件集合门店与品类增长数据",
+     "type": "电视报道",
+     "url": "https://news.qq.com/rain/a/20261210A0FCTT00"
+    },
+    {
+     "name": "网易新闻：亚马逊 2027 年起推多款移动 AI 设备",
+     "type": "科技媒体",
+     "url": "https://c.m.163.com/news/a/LDQQ79QE05198CJN.html"
+    }
+   ]
+  },
+  {
+   "id": "i5",
+   "title": "AI 短剧工业化",
+   "logoText": "剧",
+   "hook": "把拍短剧变成开产线：成本砍到十分之一",
+   "heat": "资本与从业者双向热议，变现已被验证",
+   "stage": "已规模化变现，是「想法落地」的最佳样本",
+   "kind": "软件",
+   "points": [
+    "核心不是「AI 能生成视频」，而是「AI 能稳定产出可付费的连续剧」。",
+    "成本结构是决定性变量：单集制作从 30–50 万元压到 3–5 万元，才能支撑批量试错题材。"
+   ],
+   "why": "行业口径显示 AI 短剧制作成本已从传统实拍 30–50 万元压缩到 3–5 万元，质量达到可商用标准；爆款 AI 短剧虚拟女主角单条短广告报价达数十万元。变现端，昆仑万维 AI 短剧平台 2026 年 6 月底单月流水超 6500 万美元、ARR 突破 7 亿美元，80% 以上新增内容由 AI 生成。",
+   "audience": "内容出海团队、MCN 与投流方、中小影视制作公司；诉求是低成本、高产能、可快速试错。",
+   "blockers": "AI 面孔同质化导致用户追剧黏性下降；平台审核与备案口径、虚拟演员肖像与版权归属仍是灰区。",
+   "sources": [
+    {
+     "name": "新华网：AI 视频大模型竞速商业化（成本 30–50 万 → 3–5 万）",
+     "type": "央媒报道",
+     "url": "https://www.news.cn/tech/20260807/1605ef446e5045b7ba0ee55245ce731c/c.html"
+    },
+    {
+     "name": "上海证券报：昆仑万维半年报，AI 短剧单月流水超 6500 万美元",
+     "type": "财报/媒体",
+     "url": "https://paper.cnstock.com/html/2026-08/20/content_2256690.htm"
+    },
+    {
+     "name": "证券时报：天工 AI 短剧 ARR 突破 7 亿美元",
+     "type": "财经媒体",
+     "url": "https://stcn.com/article/kx-tag-detail.html?tag=QlchWAKkqlTt"
+    }
+   ]
+  },
+  {
+   "id": "i6",
+   "title": "词元（Token）零售化",
+   "logoText": "元",
+   "hook": "算力开始像商品一样被摆上货架按量卖",
+   "heat": "新出现的交易形态，讨论集中在电商侧",
+   "stage": "刚出现交易场景，定价与计量标准未成型",
+   "kind": "软件",
+   "points": [
+    "词元从「技术计量单位」变成「可零售的商品单位」：不同国产模型的算力套餐集中上架。",
+    "这意味着 AI 能力正在被当作水电煤来卖——按量、可囤、可跨模型比价。"
+   ],
+   "why": "2026 年 12 月电商平台出现「词元专区」，不同国产大模型算力套餐集中上架，短短一周卖出约 20 万亿词元；同期 AI 硬件集合门店半年开出 11 家，说明「AI 能力商品化」正在从线上延伸到线下零售。",
+   "audience": "开发者与中小团队、需要临时算力的内容团队、把 AI 当生产资料的个体创业者；诉求是低门槛、可小额试用、不必绑定单一厂商。",
+   "blockers": "计量不透明（不同模型 token 含义不等价）、套餐有效期与退款规则缺失、企业采购的发票与合规链路尚未补齐。",
+   "sources": [
+    {
+     "name": "腾讯新闻：电商「词元专区」一周售出约 20 万亿词元",
+     "type": "电视报道",
+     "url": "https://news.qq.com/rain/a/20261210A0FCTT00"
+    },
+    {
+     "name": "中国日报：从「能生成」到「能行动」，AI 新经济落地",
+     "type": "央媒报道",
+     "url": "http://cn.chinadaily.com.cn/a/202609/10/WS6aa1fbbee4b09a165c78901d.html"
+    }
+   ]
+  }
+ ],
+ "tech": [
+  {
+   "id": "t1",
+   "domain": "pc",
+   "product": "豆包 / ChatGPT",
+   "title": "一句话让它动鼠标：AI 是怎么自动操作电脑的",
+   "hook": "它会自己点按钮、填表单、关弹窗，像有一只手在替你操作。",
+   "lead": "在豆包电脑版或 ChatGPT 里说「帮我把这三行数据填进网页后台」，屏幕上真的会出现鼠标移动、逐个点击、输入框被填满，遇到弹窗还会自己关掉。你看到的不是聊天框在回话，而是一个会动手的助手。",
+   "why": "它能做到，靠的不是接管某个软件的接口，而是「看屏幕、点坐标」，把一次任务拆成几十个很小的循环。",
+   "how": [
+    "每一个循环只有四步：先截取当前屏幕（或读取界面元素的可访问性信息），再让多模态模型把画面翻译成「这里有个输入框、右边是确认按钮」这样的理解，然后由模型输出一条结构化指令——点击坐标、输入文字、滚动或按键，最后由外部脚本真的去执行。执行完再截一张图，回到第一步。",
+    "关键在于这个闭环。模型不需要一次就做对，因为第二张截图会把它自己刚才的错误摆在眼前：按钮点偏了、菜单没展开，它能看到结果再调整，甚至回退重来。这也是它慢的原因——一次点击基本等于一次模型推理，几十步就是几十次调用，所以你会看到它一格一格地动。",
+    "还要分清是谁在「操作」。模型本身只会预测下一个动作，不会真的控制鼠标；真正动手的是外面那层自动化程序，用浏览器自动化框架或系统的辅助功能接口去落坐标。模型只是不断被问「下一步该点什么」，然后给出答案。"
+   ],
+   "verify": "留意它失败时的反应：如果点错之后会重新截图、重新找按钮，说明走的是看屏幕的闭环；如果速度极快且从不出错，多半是走了官方接口或事先写好的脚本，那就不算「看着屏幕操作」。",
+   "sources": [
+    {
+     "name": "Anthropic 官方文档：Computer use 工具",
+     "type": "官方文档",
+     "url": "https://docs.anthropic.com/en/docs/agents-and-tools/computer-use"
+    },
+    {
+     "name": "论文 ReAct：把推理和行动串成循环（arXiv）",
+     "type": "论文",
+     "url": "https://arxiv.org/abs/2303.11366"
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "domain": "tool",
+   "product": "ChatGPT / 豆包 / Claude",
+   "title": "它说「我查一下」的时候，其实是在调用一个函数",
+   "hook": "问天气、查汇率、下单，它会先动手去查，再把结果讲给你。",
+   "lead": "问一句「明天北京冷不冷」，它不回你「无法获取实时信息」，而是先说「我查一下」，然后给出带具体温度的回答；让它订票，它会去调订票的能力。这背后是同一件事：模型决定要动手，然后把动手的结果拿回来继续说话。",
+   "why": "模型本身连不上网、也没有数据库，但它可以被训练成「知道自己缺什么，并说出要调用哪个工具」。",
+   "how": [
+    "具体做法是让模型输出一段结构化内容，比如「工具名：查天气，参数：城市=北京，日期=明天」。这段内容不是给人看的，是给外面程序看的。程序识别出来，真去调那个接口，拿到「零下 3 度、晴」的结果，再把它作为一条新消息塞回对话。模型看到结果，接着把话说完。",
+    "所以模型真正学会的是两件事：什么时候该调用工具，以及参数该按什么格式写。它不理解「天气接口」怎么实现，只学会了在「需要实时数据」这种情境下输出一段固定格式的请求。工具越多，它越要靠名字和描述判断该用哪一个，描述写得含糊，它就会调错。",
+    "这也是它偶尔会「假装查过」的原因：调用失败、或者压根没触发调用时，模型仍可能按语言习惯编一个像样的答案。判断真假要看有没有调用记录，而不是看回答像不像。"
+   ],
+   "verify": "支持工具调用的产品里，通常能看到「正在搜索」「正在使用 …」这类中间状态，那就是调用发生的时刻；如果没有这类提示却给了实时数据，要警惕是编的。",
+   "sources": [
+    {
+     "name": "Anthropic 官方文档：Tool use（工具调用）",
+     "type": "官方文档",
+     "url": "https://docs.anthropic.com/en/docs/build-with-claude/tool-use/overview"
+    },
+    {
+     "name": "论文 ReAct：推理与工具调用交替进行（arXiv）",
+     "type": "论文",
+     "url": "https://arxiv.org/abs/2303.11366"
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "domain": "memory",
+   "product": "ChatGPT / Claude",
+   "title": "它记得你住哪儿，是因为每次开场都重读了一遍便签",
+   "hook": "换一个全新对话，它还记得你的口味、时区、项目约定。",
+   "lead": "第一次告诉它「我在上海，回复尽量简短」，几天后开一个全新对话，它还是这么回你。看起来像「记住了」，但模型每次对话开始时其实什么都不记得——它没有跨对话的记忆，对话结束时上下文就被清空了。",
+   "why": "记忆不存在模型里，而是存在模型外面，每次开场重新读进来。",
+   "how": [
+    "做法很朴素：系统维护一份「关于这个用户的便签」，可能是几个文件，也可能是几十条摘要。每次新对话开始，把这份便签悄悄放进提示词最前面，模型一开口就已经读过了。对话中出现了值得记的事，模型会被指示调用写入工具，把新条目追加进便签；下次用时再读回来。",
+    "因为便签每次都要塞进上下文，它必然有容量上限，也必然要被压缩：条目太多就得合并、淘汰、摘要，这个过程会丢细节，也会把一次性的说法固化成「事实」。所以记忆常见的毛病不是「记不住」，而是记错了还坚持——你三个月前随口一句偏好，可能一直挂在便签上。",
+    "这也解释了为什么不同产品的记忆差别很大：差别不在模型多聪明，而在这套读写便签的规则设计得多细——什么时候写、写多少、什么时候删。"
+   ],
+   "verify": "在设置里找「记忆 / 个性化」的条目列表，你能直接看到它记了什么；删掉一条再开新对话，如果它的态度立刻变了，说明记忆就是靠这份列表在起作用。",
+   "sources": [
+    {
+     "name": "Anthropic 官方文档：Memory（长期记忆）",
+     "type": "官方文档",
+     "url": "https://docs.anthropic.com/en/docs/build-with-claude/memory"
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "domain": "doc",
+   "product": "豆包 / ChatGPT",
+   "title": "上传 PDF 就能答得准，靠的是先检索再回答",
+   "hook": "几十页的合同丢进去，它能答出具体条款还带页码。",
+   "lead": "把一份 60 页的招标文件拖进对话框，问「投标保证金什么时候退」，它答得又快又准，还标出在第 12 页。模型并没有把 60 页全「读懂背下来」，它读的其实只是其中几段。",
+   "why": "这套办法叫检索增强：先把文档拆成小块存起来，提问时只把最相关的几块交给模型。",
+   "how": [
+    "入库时，文档被切成几百字一段的小块，每块都转成一个「语义向量」——可以理解成把这段话压缩成一组数字，意思相近的段落数字也相近。提问时，问题也被转成同样的向量，去库里找数字最接近的几块，通常取三到十块，连同问题一起交给模型。",
+    "模型这时的工作不是「读完整份文档」，而是「根据这几段材料回答问题」。所以它引用的页码，本质上是检索命中的那一块所在的位置；它答不出来，往往是那一段压根没被检索到，切块时被切断了上下文，或者问题里的说法跟原文用词差太远。",
+    "这还带来一个典型失败：材料没检索到时，模型仍会顺着语气往下写，看起来像在引用文档，其实在编。所以带引用的问答要养成看引用落点的习惯——引用指向的段落能不能支撑这句话，比答案本身更值得核对。"
+   ],
+   "verify": "问一个文档里根本不存在的条款，看它是否老实说「文中没有」；如果它编出一段还带页码，说明检索和拒答的边界没做好。",
+   "sources": [
+    {
+     "name": "论文 RAG：检索增强生成原始论文（arXiv）",
+     "type": "论文",
+     "url": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+     "name": "论文 检索增强生成综述（arXiv）",
+     "type": "论文",
+     "url": "https://arxiv.org/abs/2312.10997"
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "domain": "code",
+   "product": "Claude Code",
+   "title": "能改代码跑测试，是把终端当成了自己的手",
+   "hook": "它能读整个仓库、改文件、跑命令，报错了自己回头修。",
+   "lead": "在终端里说「把这个页面的分页改成一页 20 条，跑一下测试」，它会先翻目录、读相关文件、改代码、执行测试，测试挂了就自己看报错再改一遍。整个过程你能看到它一条条地执行命令，而不是一次性把代码贴给你。",
+   "why": "它不是「更聪明的补全」，而是一个带着工具、能看真实结果的循环。",
+   "how": [
+    "它能用的工具就那几种：读文件、搜代码、写文件、执行命令。循环也很直白——先看清现状（读目录、读文件），再决定改哪里，改完真的跑一遍，把输出当观察结果继续判断。和前面讲的操作电脑是同一套骨架，只是这里的「屏幕」换成了终端输出和文件内容。",
+    "它能改对的关键，是每一步都对着真实文件、真实报错，而不是凭记忆猜代码长什么样。人写代码的痛点是「看不见全局」，它反而每次都重新读一遍，所以不会像聊天式补全那样改着改着就把上下文丢了。长对话能撑住，靠的是把前面不变的部分缓存起来，降低重复计算成本。",
+    "代价是它必须被约束：改文件要确认、危险命令要拦截、权限要分级，否则一次误判就能把工作区弄乱。所以这类工具的产品力，一半在模型，一半在权限和回退设计。"
+   ],
+   "verify": "故意让它改一个会引发测试失败的地方，观察它是否读报错、定位到具体行号再改；只会反复重写整个文件、不看报错的，说明循环没打通。",
+   "sources": [
+    {
+     "name": "Anthropic 官方文档：Claude Code 概览",
+     "type": "官方文档",
+     "url": "https://docs.anthropic.com/en/docs/claude-code/overview"
+    },
+    {
+     "name": "Anthropic 官方文档：Prompt caching（提示缓存）",
+     "type": "官方文档",
+     "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-caching"
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "domain": "image",
+   "product": "即梦 / Midjourney",
+   "title": "一句话出图，是从一团噪点里一点点「雕」出来的",
+   "hook": "同一句提示每次结果都不同，但都长在你要的方向上。",
+   "lead": "输入「雨夜的便利店，暖黄灯光，胶片质感」，几秒后出现一张能用的图；再点一次，构图和细节全变了，但气氛还是那个气氛。它不是在图库里找图，也不是在拼接素材，而是从一张纯噪点开始画。",
+   "why": "这类模型学的是「怎么把噪点一步步变干净」，文字只在每一步负责定方向。",
+   "how": [
+    "训练时，干净的图被一点点加噪，直到变成雪花；模型反复看「加噪前」和「加噪后」，学会了一个反向动作：给定一张带噪的图，预测里面的噪声是什么。生成时从纯噪声起步，每一步减掉一点预测出来的噪声，几十步之后画面浮出来。",
+    "文字怎么起作用？提示词的语义被编码成一串向量，在每一步去噪时注入，告诉模型「该往便利店、雨夜、暖光这个方向减噪」。所以提示词影响的是方向而不是像素，写得越具体，它在每一步的判断就越稳。",
+    "每次结果不同，是因为起点那团随机噪声不同——噪声本身带着构图和布局的倾向，所以同一提示能出无数张「都对」的图。局部重绘、改姿势也是同一机制：把要改的区域重新加噪再走一遍去噪，其余部分锁住不动。"
+   ],
+   "verify": "把同一提示连出四张，看构图是否随机而风格一致；如果四张几乎一模一样，多半是固定了随机种子或走了模板，不是从零采样。",
+   "sources": [
+    {
+     "name": "论文 DDPM：扩散模型原始论文（arXiv）",
+     "type": "论文",
+     "url": "https://arxiv.org/abs/2006.11239"
+    },
+    {
+     "name": "论文 Classifier-Free Guidance：提示词如何增强引导（arXiv）",
+     "type": "论文",
+     "url": "https://arxiv.org/abs/2207.12598"
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "domain": "voice",
+   "product": "豆包",
+   "title": "读得自然、还能克隆音色，语音是怎么合成的",
+   "hook": "停顿、重音、气口都像真人，几句话就能复制一个人的音色。",
+   "lead": "让豆包念一段产品文案，它会在逗号处短停、句末降调、遇到数字自动换成口语读法；用几秒钟录音做参考，它还能用那个人的音色念新句子。这两件事看着不同，底层是同一条链路。",
+   "why": "它不拼接录音片段，而是先预测「这段话该发出什么声音的样子」，再还原成波形。",
+   "how": [
+    "文本先被转成读音单位（音素），再结合标点和语义预测韵律——哪里停、哪里重、语速多少。这套韵律不是靠规则表写死的，是模型从大量真人录音里学出来的，所以它能处理「这个方案吧，其实还行」这种语气微妙的地方。",
+    "接着模型预测一段声学特征，可以理解为声音的「草图」：每个时刻该有哪些频率、多强的能量。最后由声码器把这张草图还原成能听的波形。过去拼接式合成听起来有机器味，就是因为片段边界对不上；现在整句一起生成，衔接自然。",
+    "克隆音色是同一个模型加一个额外条件：从几秒参考音频里提取一个音色向量，生成时每一层都注入它，于是同样的文本会按那个人的嗓音说出来。它学的是音色和说话习惯，不是那个人的内容，所以能用它说原主人没说过的话——这也是这类能力必须被授权约束的原因。"
+   ],
+   "verify": "注意标点之外的处理：数字、英文缩写、多音字读得对不对，能反映它是真在做文本规范化，还是只按字符硬读。",
+   "sources": [
+    {
+     "name": "论文 Tacotron 2：神经语音合成（arXiv）",
+     "type": "论文",
+     "url": "https://arxiv.org/abs/1712.05884"
+    },
+    {
+     "name": "论文 FastSpeech 2：韵律与时长建模（arXiv）",
+     "type": "论文",
+     "url": "https://arxiv.org/abs/2006.04558"
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "domain": "reason",
+   "product": "ChatGPT / 豆包",
+   "title": "让它「先想一步再答」，为什么数学题就变准了",
+   "hook": "同一道题，直接要答案容易错，让它一步步写反而对。",
+   "lead": "一道带单位的应用题，直接问答案，它常给出一个看着合理其实算错的数；加一句「一步步算」，正确率明显上升。同一套模型参数，差别只在于它写不写中间过程。",
+   "why": "因为模型每算一步都要花一份固定的计算量，把过程写出来，等于给自己多发了几张草稿纸。",
+   "how": [
+    "生成式模型每输出一个字，背后是一轮固定的计算，算完就往前走，不能回头改。一道需要五步运算的题，如果要求一步给出答案，它必须在一次计算里把五步全压进去，很容易中途走偏。",
+    "把中间步骤写成文字，这些步骤就成了下一轮的输入：算完「单价 × 数量 = 总额」，结果会出现在上下文里，模型下一步直接拿来用，不用重新推。于是原本一次要干的活被拆成五次，每次负担更轻，还能在过程中暴露错误、被自己或外部工具纠正。",
+    "但要说清边界：写得像推理，不等于真的在推理。步骤自洽但前提错的情况很常见，长链条还会把早期的错误一路放大。所以现在主流做法是再叠一层验证——用工具算数、跑代码，或者让另一次生成检查这次的步骤，而不是只相信它写得漂亮。"
+   ],
+   "verify": "同一道多步计算题，对比「直接给答案」和「要求列步骤」两次的结果；如果列了步骤仍算错，重点看它在哪一步换了单位或漏了条件，那才是模型的真实短板。",
+   "sources": [
+    {
+     "name": "论文 Chain-of-Thought：思维链提示（arXiv）",
+     "type": "论文",
+     "url": "https://arxiv.org/abs/2201.11903"
+    },
+    {
+     "name": "论文 Let's Verify Step by Step：逐步验证（arXiv）",
+     "type": "论文",
+     "url": "https://arxiv.org/abs/2305.20050"
+    }
+   ]
+  }
+ ],
+ "labels": {
+  "CATEGORY_LABEL": {
+   "llm": "LLM 对话",
+   "search": "AI 检索",
+   "image": "图像生成",
+   "video": "视频生成",
+   "audio": "音频 / 音乐",
+   "code": "代码",
+   "doc": "文档 / 知识库",
+   "agent": "Agent 平台",
+   "design": "设计 / 办公",
+   "legal": "法律垂直",
+   "medical": "医疗健康",
+   "voice": "语音 / TTS",
+   "sales": "客服 / 营销",
+   "life": "生活办事",
+   "portal": "AI 入口"
+  },
+  "PAY_LABEL": {
+   "free": "免费",
+   "freemium": "免费增值",
+   "paid": "订阅付费",
+   "one_time": "一次性买断",
+   "enterprise": "企业定制"
+  },
+  "ACCESS_LABEL": {
+   "cn": "国内直连",
+   "vpn": "海外需代理",
+   "lock": "地域风控锁",
+   "ent": "企业准入"
+  },
+  "GUIDE_TOPIC_LABEL": {
+   "video_edit": "视频剪辑",
+   "image_gen": "图像生成",
+   "audio": "音频配音",
+   "agent": "Agent 工作流",
+   "office": "办公效率",
+   "writing": "文案写作",
+   "other": "其他"
+  },
+  "SOURCE_TYPE_LABEL": {
+   "public": "免登录可看",
+   "login": "需登录查看",
+   "restrict": "受限 / 不稳定"
+  },
+  "TECH_DOMAIN_LABEL": {
+   "pc": "电脑操作",
+   "tool": "工具调用",
+   "memory": "长期记忆",
+   "doc": "文档问答",
+   "code": "编程代理",
+   "image": "图像生成",
+   "voice": "语音合成",
+   "reason": "推理"
+  }
+ }
+}
