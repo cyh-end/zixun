@@ -1,0 +1,48 @@
+[
+ {
+  "id": "20261212-09",
+  "date": "2026-12-11",
+  "domain": "大模型",
+  "track": "",
+  "task": "大模型",
+  "title": "GPT-6.3 能直接听声音看画面，还能自己干一整天",
+  "stand": "闭源。API 价没动，长视频分析成本降了九成五",
+  "body": [
+   "闭源。12-11 发布，ChatGPT 与 Codex 面向 Plus、Pro、Business、Edu、Enterprise 分批开放，API 名称 gpt-6.3-astra。",
+   "原生音视频是这次最实的变化：声音直接当 token 处理，视频帧联合编码而不是逐帧喂，模型能听出转写漏掉的语气和背景声，也能看见静帧里看不出的运动；处理一小时视频时，它自己决定回看哪几秒、用更高帧率重看。",
+   "持续模式放在 Codex 和 Responses API：一个请求可以连续做几小时，有时超过一天，反复质疑假设、换路径。难题集给到 24 小时后从 67.3% 升到 78.5%，给定制 AI 硬件写高性能内核的那组从 60.8% 升到 76.5%。",
+   "价格没动：每百万输入 8 美元、缓存输入 0.4、输出 40，付费订阅额度提到三倍，速度提升 25%。效果体现在端到端成本上——一小时视频问答从 5.11 美元降到 0.26 美元。只有它能做还是补齐：音频与画面同源理解、再加小时级自主执行，这个组合是它独有；但「看视频」Gemini 早就做了，它更像是把两者捆在一起。风险在持续模式按时间烧钱，跑一夜的账单没人愿意无条件付。"
+  ],
+  "source": "OpenAI 发布页 / TradePoint / 财联社",
+  "url": "https://tradepoint.io/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode/",
+  "repo": "",
+  "tags": [
+   "闭源",
+   "多模态",
+   "agent"
+  ]
+ },
+ {
+  "id": "20261212-10",
+  "date": "2026-12-10",
+  "domain": "大模型",
+  "track": "",
+  "task": "大模型",
+  "title": "8.8B 的扩散模型，解码快一倍还全开源",
+  "stand": "同一套权重既起草又验证，SWE-bench 61.1%",
+  "body": [
+   "开源，权重在 Hugging Face 的 Zyphra/ZAYA1.5-8B-Diffusion，Apache 2.0，可商用。8.8B 总参数、每 token 激活 1.3B，40 层、每层 16 个专家取 1 个，上下文 13 万 token。",
+   "做法是把起草和验证压进同一次前向：同一套权重先用掩码扩散一次画出 7 个草稿，再自回归验证，输出分布与逐 token 生成一致，解码快 1.7 到 2.1 倍。单张 B200、单请求约每秒 1200 token，128 并发下每秒超过 2.5 万 token。",
+   "成绩在 61.1%（SWE-bench Verified），16 项编码、agent、推理评测平均 49.5%，与体量三四倍的模型打平。当天就有 vLLM 镜像和 GGUF，本地也能跑。",
+   "只有它能做还是补齐：扩散式解码不是它首创，把草稿与验证合到一次前向是工程上的补齐，价值在「同样权重、更少时间」。风险在长输出与工具调用循环里，扩散解码的稳定性还没经过大规模验证，真上生产得自己压测。"
+  ],
+  "source": "Zyphra / MarkTechPost / Hugging Face",
+  "url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
+  "repo": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
+  "tags": [
+   "开源",
+   "扩散语言模型",
+   "Apache2.0"
+  ]
+ }
+]

@@ -1,0 +1,54 @@
+[
+ {
+  "id": "20261212-15",
+  "date": "2026-12-11",
+  "domain": "AI产品",
+  "track": "拆解",
+  "task": "拆解",
+  "title": "让模型直接听和看，比转写再问便宜在哪",
+  "stand": "两条路扔掉的信息不一样，差价只是结果",
+  "body": [
+   "结论：同一条一小时视频，让模型直接听和看，比先转成文字、再抽几帧去问，答对率略高一点①，单次成本却只有原来的十九分之一②。差价不是重点，重点在两种做法各自扔掉的信息，永远补不回来。",
+   "边界：会议纪要、监控告警这类「说了什么、发生了什么」的问题，两条路结果差不多；语气里的犹豫、背景里那声异响、两帧之间完成的动作，只有直接听看才拿得到。短视频、结构固定的场景，转写抽帧仍是最省的。",
+   "机制一：先把声音转成文字，再按固定间隔抽帧，拼成一段文本喂给模型。最脆的环节是采样率——抽帧间隔决定漏掉多少动作，转写决定丢掉多少语气，两处都是有损压缩，模型再强也补不回被抹掉的那部分。",
+   "机制二：声音直接切成 token 进模型，多帧联合编码，比一帧一张少掉大量重复；模型还能自己决定回看哪几秒、换更高的帧率重看。最脆的环节是上下文预算：一小时素材压得再狠也要占掉一大块窗口，回看几次就撞上限。",
+   "取舍：流水线胜在便宜、可缓存、可复核，转写稿和抽出来的帧都能存下来查；原生胜在没有那次信息折损，代价是每个新问题都要重新读一遍视频，缓存只能缓存 token，缓存不了理解。",
+   "判断：两条路互换的是前期固定成本和每次提问的边际成本。同一段素材要反复追问很多轮，转写一次摊薄最划算；只问一次、又必须靠声音和动作下判断，直接听看反而更省。",
+   "版本与观察点：这一版的原生音视频只在闭源旗舰上有，开放权重模型仍是用视觉编码器拼帧。后面看两件事——小时级视频的单次成本还会不会继续往下掉，以及会不会出现只算那几秒的按段计费。"
+  ],
+  "source": "OpenAI 发布说明 / TradePoint / AInvest",
+  "url": "https://tradepoint.io/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode/",
+  "repo": "",
+  "notes": [
+   {
+    "k": "小一",
+    "tip": "LVBench 一小时长视频问答准确率：GPT-6.2 为 89.5%，GPT-6.3 为 90.6%",
+    "url": "https://tradepoint.io/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode/"
+   },
+   {
+    "k": "小二",
+    "tip": "同一段一小时视频的单次问答成本：GPT-6.2 为 5.11 美元，GPT-6.3 为 0.26 美元，降幅 94.9%，约 19.6 倍",
+    "url": "https://www.ainvest.com/news/gpt-6-point-3-astra-is-a-price-cut-inside-an-upgrade-2612/"
+   }
+  ],
+  "refs": [
+   {
+    "t": "OpenAI，《Introducing GPT-6.3 Astra》发布说明（原生音视频理解、帧联合编码、持续模式）",
+    "u": "http://www.shturl.cc/f70c9a16676702864719c14f65d29005"
+   },
+   {
+    "t": "TradePoint，《OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode》，LVBench 成本与准确率对照",
+    "u": "https://tradepoint.io/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode/"
+   },
+   {
+    "t": "AInvest，《GPT-6.3 Astra Is a Price Cut Inside an Upgrade》，LVBench 一小时视频单次成本 $5.11 → $0.26",
+    "u": "https://www.ainvest.com/news/gpt-6-point-3-astra-is-a-price-cut-inside-an-upgrade-2612/"
+   }
+  ],
+  "tags": [
+   "拆解",
+   "原生多模态",
+   "成本结构"
+  ]
+ }
+]
