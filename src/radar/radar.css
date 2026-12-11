@@ -31,6 +31,25 @@
   #radarApp .read-badge{ position: absolute; top: 10px; right: 10px; z-index: 4; cursor: pointer; }
   #radarApp .read-badge:hover{ background: #e5e7eb; }
   #radarApp .card .badge-dot{ right: 14px; }
+
+  /* 热度 / 排名 五格条：卡片右上角 */
+  #radarApp .card-topline{ display: flex; align-items: flex-start; justify-content: flex-end; gap: 8px; margin-bottom: -4px; min-height: 15px; }
+  #radarApp .rb-static{ position: static; align-self: center; }
+  #radarApp .card .badge-dot.rb-static{ position: static; box-shadow: none; width: 7px; height: 7px; }
+  #radarApp .meters{ display: flex; align-items: center; gap: 10px; }
+  #radarApp .meter{ display: flex; align-items: center; gap: 3px; }
+  #radarApp .meter-k{ font-size: 9.5px; color: #a3a9b4; letter-spacing: .3px; }
+  #radarApp .meter-b{ display: inline-flex; align-items: flex-end; gap: 1.5px; height: 13.5px; }
+  #radarApp .mb{ display: block; width: 3px; border-radius: 1.5px; background: #dedad2; }
+  #radarApp .mb:nth-child(1){ height: 4px; } #radarApp .mb:nth-child(2){ height: 6px; }
+  #radarApp .mb:nth-child(3){ height: 8.5px; } #radarApp .mb:nth-child(4){ height: 11px; } #radarApp .mb:nth-child(5){ height: 13.5px; }
+  #radarApp .mb.on.heat{ background: #e8663b; }
+  #radarApp .mb.on.rank{ background: #4c6ea8; }
+
+  #radarApp .hero-meters{ display: flex; flex-direction: column; gap: 4px; margin-top: 4px; }
+  #radarApp .hm-item{ display: flex; align-items: center; gap: 6px; }
+  #radarApp .hm-note{ font-size: 10.5px; color: #8b93a1; }
+
   /* 已读折叠块 */
   #radarApp .read-fold{ grid-column: 1/-1; margin-top: 4px; border-top: 1px dashed var(--line); padding-top: 14px; }
   #radarApp .read-fold-head{ width: 100%; display: flex; justify-content: space-between; align-items: center; background: none;

@@ -38,6 +38,7 @@ def main():
     if not a.skip_audio:
         run("生成音频（只补缺的）", [PY, "tools/make_audio.py"])
     run("裁掉 7 天外的资讯与音频", [PY, "tools/prune.py"])
+    run("刷新产品热度与排名", [PY, "tools/rank.py"])
     run("重建页面", [PY, "tools/build.py"])
     run("表内统计", [PY, "tools/store.py", "stats"])
     print("\n✓ 完成。音频地址需上传后回写 audio 字段再 build 一次（云主机部署后自动处理）。")

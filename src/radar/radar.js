@@ -263,6 +263,19 @@ function logoHtml(p, cls) {
   return `<div class="${cls}"${bg}>${img}<span>${p.logoText}</span></div>`;
 }
 
+function meterCells(level, kind){
+  let out = "";
+  for(let i=1;i<=5;i++) out += `<i class="mb${i<=level?" on":""} ${kind}"></i>`;
+  return out;
+}
+
+function meterRow(p){
+  return `<div class="meters">
+      <div class="meter" title="热度：${p.heatNote||""}"><span class="meter-k">热度</span><span class="meter-b">${meterCells(p.heat,"heat")}</span></div>
+      <div class="meter" title="排名：${p.rankNote||""}"><span class="meter-k">排名</span><span class="meter-b">${meterCells(p.rank,"rank")}</span></div>
+    </div>`;
+}
+
 function productCard(p) {
   const m = markOf(p.id);
   const hasBadge = p.updates.some(u => u.hot && !m.readUpdate && String(u.time) >= "2026-09");
@@ -271,8 +284,12 @@ function productCard(p) {
   return `
   <div class="card" data-id="${p.id}" data-type="product">
     ${m.pin ? `<span class="pin-flag">📌 置顶</span>` : ""}
-    ${hasBadge ? `<span class="badge-dot" title="有未读热议更新"></span>` : ""}
-    ${m.read ? `<span class="tag lock read-badge" data-act="unread" title="点一下回到未读">已读</span>` : ""}
+
+    <div class="card-topline">
+      ${hasBadge ? `<span class="badge-dot rb-static" title="有未读热议更新"></span>` : ""}
+      ${meterRow(p)}
+      ${m.read ? `<span class="tag lock read-badge rb-static" data-act="unread" title="点一下回到未读">已读</span>` : ""}
+    </div>
     <div class="card-top">
       ${logoHtml(p, "logo-box")}
       <div class="card-head">
@@ -622,6 +639,10 @@ function renderDetail(id) {
         <div class="hero-main">
           <div class="hero-name">${p.name}</div>
           <div class="hero-sub">${p.company}　·　${CATEGORY_LABEL[p.category]}</div>
+          <div class="hero-meters">
+            <span class="hm-item"><span class="meter-k">热度</span><span class="meter-b">${meterCells(p.heat,"heat")}</span><span class="hm-note">${p.heatNote||""}</span></span>
+            <span class="hm-item"><span class="meter-k">排名</span><span class="meter-b">${meterCells(p.rank,"rank")}</span><span class="hm-note">${p.rankNote||""}${p.rankEst?"（估算）":""}</span></span>
+          </div>
           <div class="tag-row">
             <span class="tag">${PAY_LABEL[p.pay]}</span>
             <span class="tag">${ACCESS_LABEL[p.access]}</span>

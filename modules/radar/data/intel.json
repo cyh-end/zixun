@@ -134,7 +134,14 @@
      "source": ""
     }
    ],
-   "blurb": "问问题、写材料、看长文档，不满意就接着追问"
+   "blurb": "问问题、写材料、看长文档，不满意就接着追问",
+   "heat": 5,
+   "heatNote": "约 52.0 亿次/月（公开口径）",
+   "heatSrc": "Exploding Topics / 榜单公开数据",
+   "rank": 5,
+   "rankNo": 1,
+   "rankNote": "Similarweb AI 榜第 1（2026-11）",
+   "rankEst": false
   },
   {
    "id": "claude",
@@ -243,7 +250,14 @@
      "source": ""
     }
    ],
-   "blurb": "长文写作和读代码条理清楚，改稿不容易跑偏"
+   "blurb": "长文写作和读代码条理清楚，改稿不容易跑偏",
+   "heat": 5,
+   "heatNote": "约 13.3 亿次/月（公开口径）",
+   "heatSrc": "Exploding Topics / 榜单公开数据",
+   "rank": 5,
+   "rankNo": 3,
+   "rankNote": "Similarweb AI 榜第 3（2026-11）",
+   "rankEst": false
   },
   {
    "id": "gemini",
@@ -350,7 +364,14 @@
      "source": ""
     }
    ],
-   "blurb": "和谷歌全家桶连着用，图片视频一起看一起改"
+   "blurb": "和谷歌全家桶连着用，图片视频一起看一起改",
+   "heat": 5,
+   "heatNote": "约 14.7 亿次/月（公开口径）",
+   "heatSrc": "Exploding Topics / 榜单公开数据",
+   "rank": 5,
+   "rankNo": 2,
+   "rankNote": "Similarweb AI 榜第 2（2026-11）",
+   "rankEst": false
   },
   {
    "id": "doubao",
@@ -457,7 +478,14 @@
      "source": ""
     }
    ],
-   "blurb": "手机上随时问、随手写、出图做视频，最省事"
+   "blurb": "手机上随时问、随手写、出图做视频，最省事",
+   "heat": 4,
+   "heatNote": "约 4.6 亿次/月（公开口径）",
+   "heatSrc": "Exploding Topics / 榜单公开数据",
+   "rank": 4,
+   "rankNo": 4,
+   "rankNote": "约第 4 位（按流量估算）",
+   "rankEst": true
   },
   {
    "id": "deepseek",
@@ -554,7 +582,14 @@
      "source": ""
     }
    ],
-   "blurb": "算难题便宜好使，写代码也顶得住"
+   "blurb": "算难题便宜好使，写代码也顶得住",
+   "heat": 3,
+   "heatNote": "约 1.4 亿次/月（公开口径）",
+   "heatSrc": "Exploding Topics / 榜单公开数据",
+   "rank": 4,
+   "rankNo": 4,
+   "rankNote": "Similarweb AI 榜第 4（2026-11）",
+   "rankEst": false
   },
   {
    "id": "qwen",
@@ -660,7 +695,14 @@
      "source": ""
     }
    ],
-   "blurb": "点餐打车订票查快递，说一句它真替你去办"
+   "blurb": "点餐打车订票查快递，说一句它真替你去办",
+   "heat": 3,
+   "heatNote": "约 1.5 亿次/月（公开口径）",
+   "heatSrc": "Exploding Topics / 榜单公开数据",
+   "rank": 4,
+   "rankNo": 9,
+   "rankNote": "约第 9 位（按流量估算）",
+   "rankEst": true
   },
   {
    "id": "perplexity",
@@ -744,7 +786,14 @@
      "source": "https://www.perplexity.ai/hub"
     }
    ],
-   "blurb": "查事实顺手，每个答案都带着来源可点"
+   "blurb": "查事实顺手，每个答案都带着来源可点",
+   "heat": 5,
+   "heatNote": "约 10.6 亿次/月（公开口径）",
+   "heatSrc": "Exploding Topics / 榜单公开数据",
+   "rank": 4,
+   "rankNo": 9,
+   "rankNote": "Similarweb AI 榜第 9（2026-11）",
+   "rankEst": false
   },
   {
    "id": "midjourney",
@@ -837,7 +886,14 @@
      "source": "https://www.midjourney.com/updates"
     }
    ],
-   "blurb": "出图好看，封面海报拿来就能用"
+   "blurb": "出图好看，封面海报拿来就能用",
+   "heat": 2,
+   "heatNote": "约 0.2 亿次/月（估算）",
+   "heatSrc": "无",
+   "rank": 3,
+   "rankNo": 11,
+   "rankNote": "约第 11 位（按流量估算）",
+   "rankEst": true
   },
   {
    "id": "jimeng",
@@ -945,7 +1001,14 @@
      "source": ""
     }
    ],
-   "blurb": "一句描述先出图，再顺手改成短视频"
+   "blurb": "一句描述先出图，再顺手改成短视频",
+   "heat": 2,
+   "heatNote": "约 0.1 亿次/月（公开口径）",
+   "heatSrc": "Exploding Topics / 榜单公开数据",
+   "rank": 3,
+   "rankNo": 13,
+   "rankNote": "约第 13 位（按流量估算）",
+   "rankEst": true
   },
   {
    "id": "kling",
@@ -1054,7 +1117,14 @@
      "source": ""
     }
    ],
-   "blurb": "做视频素材，长镜头稳、运镜不乱"
+   "blurb": "做视频素材，长镜头稳、运镜不乱",
+   "heat": 2,
+   "heatNote": "约 0.3 亿次/月（估算）",
+   "heatSrc": "按产品形态估算",
+   "rank": 3,
+   "rankNo": 11,
+   "rankNote": "约第 11 位（按流量估算）",
+   "rankEst": true
   },
   {
    "id": "runway",
@@ -1137,7 +1207,14 @@
      "source": "https://runwayml.com/blog"
     }
    ],
-   "blurb": "给视频加运镜和特效，后期改起来顺手"
+   "blurb": "给视频加运镜和特效，后期改起来顺手",
+   "heat": 2,
+   "heatNote": "约 0.2 亿次/月（估算）",
+   "heatSrc": "按产品形态估算",
+   "rank": 3,
+   "rankNo": 12,
+   "rankNote": "约第 12 位（按流量估算）",
+   "rankEst": true
   },
   {
    "id": "elevenlabs",
@@ -1230,7 +1307,14 @@
      "source": "https://elevenlabs.io/blog"
     }
    ],
-   "blurb": "把文字念成人声，配音听着像真人"
+   "blurb": "把文字念成人声，配音听着像真人",
+   "heat": 3,
+   "heatNote": "约 0.7 亿次/月（公开口径）",
+   "heatSrc": "Exploding Topics / 榜单公开数据",
+   "rank": 4,
+   "rankNo": 10,
+   "rankNote": "约第 10 位（按流量估算）",
+   "rankEst": true
   },
   {
    "id": "suno",
@@ -1314,7 +1398,14 @@
      "source": "https://suno.com/blog"
     }
    ],
-   "blurb": "写词配曲，一句话出整首歌"
+   "blurb": "写词配曲，一句话出整首歌",
+   "heat": 3,
+   "heatNote": "约 0.8 亿次/月（公开口径）",
+   "heatSrc": "Exploding Topics / 榜单公开数据",
+   "rank": 4,
+   "rankNo": 10,
+   "rankNote": "约第 10 位（按流量估算）",
+   "rankEst": true
   },
   {
    "id": "cursor",
@@ -1422,7 +1513,14 @@
      "source": ""
     }
    ],
-   "blurb": "写代码时它读整个项目，帮你一次改多处"
+   "blurb": "写代码时它读整个项目，帮你一次改多处",
+   "heat": 2,
+   "heatNote": "约 0.5 亿次/月（估算）",
+   "heatSrc": "按产品形态估算",
+   "rank": 3,
+   "rankNo": 11,
+   "rankNote": "约第 11 位（按流量估算）",
+   "rankEst": true
   },
   {
    "id": "claudecode",
@@ -1515,7 +1613,14 @@
      "source": "https://www.anthropic.com/news"
     }
    ],
-   "blurb": "在终端里干活，自己跑命令、改代码、提交"
+   "blurb": "在终端里干活，自己跑命令、改代码、提交",
+   "heat": 2,
+   "heatNote": "约 0.1 亿次/月（估算）",
+   "heatSrc": "按产品形态估算",
+   "rank": 3,
+   "rankNo": 13,
+   "rankNote": "约第 13 位（按流量估算）",
+   "rankEst": true
   },
   {
    "id": "copilotgh",
@@ -1609,7 +1714,14 @@
      "source": "https://github.blog"
     }
    ],
-   "blurb": "写代码自动补全，公司里最常见的那种"
+   "blurb": "写代码自动补全，公司里最常见的那种",
+   "heat": 2,
+   "heatNote": "约 0.3 亿次/月（估算）",
+   "heatSrc": "按产品形态估算",
+   "rank": 3,
+   "rankNo": 11,
+   "rankNote": "约第 11 位（按流量估算）",
+   "rankEst": true
   },
   {
    "id": "notionai",
@@ -1702,7 +1814,14 @@
      "source": "https://www.notion.com/releases"
     }
    ],
-   "blurb": "笔记里直接总结、翻译、追问，不用切工具"
+   "blurb": "笔记里直接总结、翻译、追问，不用切工具",
+   "heat": 2,
+   "heatNote": "约 0.2 亿次/月（估算）",
+   "heatSrc": "按产品形态估算",
+   "rank": 3,
+   "rankNo": 12,
+   "rankNote": "约第 12 位（按流量估算）",
+   "rankEst": true
   },
   {
    "id": "coze",
@@ -1795,7 +1914,14 @@
      "source": "https://www.coze.cn/docs"
     }
    ],
-   "blurb": "不写代码也能搭个会办事的机器人"
+   "blurb": "不写代码也能搭个会办事的机器人",
+   "heat": 2,
+   "heatNote": "约 0.1 亿次/月（估算）",
+   "heatSrc": "按产品形态估算",
+   "rank": 3,
+   "rankNo": 12,
+   "rankNote": "约第 12 位（按流量估算）",
+   "rankEst": true
   },
   {
    "id": "canva",
@@ -1880,7 +2006,14 @@
      "source": "https://www.canva.com/newsroom"
     }
    ],
-   "blurb": "套模板做海报做图，不会设计也能出片"
+   "blurb": "套模板做海报做图，不会设计也能出片",
+   "heat": 4,
+   "heatNote": "约 9.2 亿次/月（公开口径）",
+   "heatSrc": "Exploding Topics / 榜单公开数据",
+   "rank": 5,
+   "rankNo": 3,
+   "rankNote": "约第 3 位（按流量估算）",
+   "rankEst": true
   }
  ],
  "newProducts": [
@@ -1977,7 +2110,14 @@
      "source": "https://cn.chinadaily.com.cn/a/202608/19/WS6a856d6ea3105d3d7a27bd19.html"
     }
    ],
-   "blurb": "律所律师用的：查法规、审合同、起草文书"
+   "blurb": "律所律师用的：查法规、审合同、起草文书",
+   "heat": 1,
+   "heatNote": "约 500 万次/月（估算）",
+   "heatSrc": "Exploding Topics / 榜单公开数据",
+   "rank": 3,
+   "rankNo": 14,
+   "rankNote": "约第 14 位（按流量估算）",
+   "rankEst": true
   },
   {
    "id": "afudoctor",
@@ -2073,7 +2213,14 @@
      "source": "http://news.qq.com/rain/a/20260812A0A4GU00"
     }
    ],
-   "blurb": "给医生的：病历、随访、查文献放在一处"
+   "blurb": "给医生的：病历、随访、查文献放在一处",
+   "heat": 1,
+   "heatNote": "约 400 万次/月（估算）",
+   "heatSrc": "Exploding Topics / 榜单公开数据",
+   "rank": 3,
+   "rankNo": 15,
+   "rankNote": "约第 15 位（按流量估算）",
+   "rankEst": true
   },
   {
    "id": "pixverse",
@@ -2159,7 +2306,14 @@
      "source": "https://36kr.com/p/3914940463601029"
     }
    ],
-   "blurb": "商家做短视频，长镜头也能出到 1080P"
+   "blurb": "商家做短视频，长镜头也能出到 1080P",
+   "heat": 2,
+   "heatNote": "约 0.4 亿次/月（公开口径）",
+   "heatSrc": "Exploding Topics / 榜单公开数据",
+   "rank": 3,
+   "rankNo": 11,
+   "rankNote": "约第 11 位（按流量估算）",
+   "rankEst": true
   },
   {
    "id": "fishaudio",
@@ -2245,7 +2399,14 @@
      "source": "https://m.thepaper.cn/newsDetail_forward_34003065"
     }
    ],
-   "blurb": "五秒音频就能克隆一个声音，多语言都能念"
+   "blurb": "五秒音频就能克隆一个声音，多语言都能念",
+   "heat": 1,
+   "heatNote": "约 200 万次/月（估算）",
+   "heatSrc": "Exploding Topics / 榜单公开数据",
+   "rank": 3,
+   "rankNo": 16,
+   "rankNote": "约第 16 位（按流量估算）",
+   "rankEst": true
   },
   {
    "id": "manus",
@@ -2331,7 +2492,14 @@
      "source": "https://newmarketpitch.com/blogs/news/agentic-ai-top-startups"
     }
    ],
-   "blurb": "给个目标它自己拆步骤，最后把文件交给你"
+   "blurb": "给个目标它自己拆步骤，最后把文件交给你",
+   "heat": 4,
+   "heatNote": "约 5.0 亿次/月（公开口径）",
+   "heatSrc": "Exploding Topics / 榜单公开数据",
+   "rank": 4,
+   "rankNo": 4,
+   "rankNote": "约第 4 位（按流量估算）",
+   "rankEst": true
   },
   {
    "id": "harvey",
@@ -2417,7 +2585,14 @@
      "source": "https://newmarketpitch.com/blogs/news/agentic-ai-top-startups"
     }
    ],
-   "blurb": "律所和法务团队用的检索、尽调与文书平台"
+   "blurb": "律所和法务团队用的检索、尽调与文书平台",
+   "heat": 1,
+   "heatNote": "约 200 万次/月（估算）",
+   "heatSrc": "按产品形态估算",
+   "rank": 3,
+   "rankNo": 16,
+   "rankNote": "约第 16 位（按流量估算）",
+   "rankEst": true
   },
   {
    "id": "sierra",
@@ -2503,7 +2678,14 @@
      "source": "https://newmarketpitch.com/blogs/news/agentic-ai-top-startups"
     }
    ],
-   "blurb": "会办事的客服，能查单、改地址、直接退款"
+   "blurb": "会办事的客服，能查单、改地址、直接退款",
+   "heat": 1,
+   "heatNote": "约 100 万次/月（估算）",
+   "heatSrc": "按产品形态估算",
+   "rank": 3,
+   "rankNo": 17,
+   "rankNote": "约第 17 位（按流量估算）",
+   "rankEst": true
   },
   {
    "id": "cognition",
@@ -2589,7 +2771,14 @@
      "source": "https://newmarketpitch.com/blogs/news/agentic-ai-top-startups"
     }
    ],
-   "blurb": "云端自己开分支写代码、跑测试、提 PR"
+   "blurb": "云端自己开分支写代码、跑测试、提 PR",
+   "heat": 2,
+   "heatNote": "约 800 万次/月（估算）",
+   "heatSrc": "按产品形态估算",
+   "rank": 3,
+   "rankNo": 13,
+   "rankNote": "约第 13 位（按流量估算）",
+   "rankEst": true
   },
   {
    "id": "workbuddy",
@@ -2675,7 +2864,14 @@
      "source": "http://www.news.cn/tech/20260605/e410f96e4f594ec0b92a4054faed70de/c.html"
     }
    ],
-   "blurb": "桌面工作台，文档会议邮箱串成一条链"
+   "blurb": "桌面工作台，文档会议邮箱串成一条链",
+   "heat": 1,
+   "heatNote": "约 300 万次/月（估算）",
+   "heatSrc": "按产品形态估算",
+   "rank": 3,
+   "rankNo": 15,
+   "rankNote": "约第 15 位（按流量估算）",
+   "rankEst": true
   },
   {
    "id": "codebuddy",
@@ -2761,7 +2957,14 @@
      "source": "http://www.news.cn/tech/20260605/e410f96e4f594ec0b92a4054faed70de/c.html"
     }
    ],
-   "blurb": "写代码三种用法：补全、成片改多处、跑脚本"
+   "blurb": "写代码三种用法：补全、成片改多处、跑脚本",
+   "heat": 1,
+   "heatNote": "约 500 万次/月（估算）",
+   "heatSrc": "按产品形态估算",
+   "rank": 3,
+   "rankNo": 14,
+   "rankNote": "约第 14 位（按流量估算）",
+   "rankEst": true
   },
   {
    "id": "qwenapp",
@@ -2847,7 +3050,14 @@
      "source": "https://pdf.dfcfw.com/pdf/H3_AP202605261822869329_1.pdf?1779781832000.pdf"
     }
    ],
-   "blurb": "点餐打车订票查快递，一句话就办完"
+   "blurb": "点餐打车订票查快递，一句话就办完",
+   "heat": 2,
+   "heatNote": "约 0.2 亿次/月（估算）",
+   "heatSrc": "按产品形态估算",
+   "rank": 3,
+   "rankNo": 12,
+   "rankNote": "约第 12 位（按流量估算）",
+   "rankEst": true
   },
   {
    "id": "operaai",
@@ -2933,7 +3143,14 @@
      "source": "https://paper.cnstock.com/html/2026-08/20/content_2256690.htm"
     }
    ],
-   "blurb": "浏览器里直接问，边看网页边让 AI 干活"
+   "blurb": "浏览器里直接问，边看网页边让 AI 干活",
+   "heat": 1,
+   "heatNote": "约 500 万次/月（估算）",
+   "heatSrc": "Exploding Topics / 榜单公开数据",
+   "rank": 3,
+   "rankNo": 14,
+   "rankNote": "约第 14 位（按流量估算）",
+   "rankEst": true
   },
   {
    "id": "dramawave",
@@ -3019,7 +3236,14 @@
      "source": "https://paper.cnstock.com/html/2026-08/20/content_2256690.htm"
     }
    ],
-   "blurb": "用 AI 生产短剧，批量出片不靠拍摄"
+   "blurb": "用 AI 生产短剧，批量出片不靠拍摄",
+   "heat": 1,
+   "heatNote": "约 500 万次/月（估算）",
+   "heatSrc": "按产品形态估算",
+   "rank": 3,
+   "rankNo": 14,
+   "rankNote": "约第 14 位（按流量估算）",
+   "rankEst": true
   }
  ],
  "guides": [
