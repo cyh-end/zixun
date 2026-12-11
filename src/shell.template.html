@@ -253,6 +253,13 @@ body.mod-radar .bar{background:rgba(251,250,247,.94)}
 .rtab.on{color:var(--ink);border-bottom-color:var(--ink);font-weight:500}
 
 /*__RADAR_CSS__*/
+
+.read-fold{padding-top:22px}
+.read-fold-head{width:100%;display:flex;justify-content:space-between;align-items:center;background:none;
+  border:1px dashed var(--line);border-radius:10px;padding:11px 14px;font-family:inherit;font-size:12.5px;color:var(--ink-2);cursor:pointer}
+.read-fold-head:hover{background:var(--soft)}
+.read-fold:not(.open) .read-fold-body{display:none}
+.read-fold-body{padding-top:14px}
 </style>
 </head>
 <body>
@@ -308,6 +315,7 @@ function matchTrack(c, name){
 const WINDOW_DAYS = 7;
 
 let filter = "全部", trackFilter = "全部";
+let readOpen = false;
 const readKey = "intel_read_v5", briefKey = "intel_brief_closed";
 let readSet = (()=>{ try{ return new Set(JSON.parse(localStorage.getItem(readKey)||"[]")); }catch(e){ return new Set(); } })();
 const saveRead = ()=>{ try{ localStorage.setItem(readKey, JSON.stringify([...readSet])); }catch(e){} };
@@ -586,14 +594,20 @@ function render(){
     h += `<div class="grp"><span class="grp-t">未读</span><span class="grp-n">${unread.length} 条</span><span class="grp-line"></span></div>`;
     h += unread.length ? unread.map(cardHTML).join("") : `<div class="empty" style="padding:26px 0">都看完了</div>`;
     if(read.length){
-      h += `<div class="grp read-grp"><span class="grp-t">已读</span><span class="grp-n">${read.length} 条</span><span class="grp-line"></span></div>`;
-      h += read.map(cardHTML).join("");
+      h += `<div class="read-fold${readOpen ? " open" : ""}">
+        <button class="read-fold-head" id="readFoldBtn">
+          <span>已读 · ${read.length} 条</span><span class="read-fold-caret">${readOpen ? "收起" : "展开"}</span>
+        </button>
+        <div class="read-fold-body">${read.map(cardHTML).join("")}</div>
+      </div>`;
     }
   }
   if(filter==="制度" && trackFilter==="指标"){ h += indicatorTable(); h += questionModule(); }
   h += `<div class="tail">仅显示最近 ${WINDOW_DAYS} 天 · 更早的已归档</div>`;
 
   document.getElementById("list").innerHTML = h;
+  const foldBtn = document.getElementById("readFoldBtn");
+  if(foldBtn) foldBtn.onclick = ()=>{ readOpen = !readOpen; render(); };
   document.getElementById("syncTxt").textContent = "同步 " + DATA.updated.slice(5);
   renderBrief();
 

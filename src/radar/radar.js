@@ -51,6 +51,7 @@ let filters = {
   tech:     { domain:"all", status:"all" }
 };
 let collapsed = {};
+let readOpen = { products:false, guides:false, ideas:false, tech:false };
 
 /* =====================================================================
  * 排序 / 筛选
@@ -189,29 +190,30 @@ function group(label, options, current, key, extra) {
 function render() {
   renderFilterBar();
   const grid = document.getElementById("rGrid");
+  grid.dataset.view = currentView;
   const hint = document.getElementById("rSortHint");
 
   if (currentView === "products") {
     const nNew = state.products.filter(p => (p.tier || "hot") === "new").length;
     hint.textContent = `共 ${state.products.length} 款（热门精选 ${state.products.length - nNew} / 最新新锐 ${nNew}）。排序：置顶 → 有热议未读更新 → 未体验 → 已体验下沉。`;
     const list = sortProducts(filterProducts(state.products));
-    grid.innerHTML = list.length ? list.map(productCard).join("") : emptyHtml();
-    bindProductCards();
+    grid.innerHTML = list.length ? foldList("products", list, productCard) : emptyHtml();
+    bindFolds(); bindProductCards();
   } else if (currentView === "guides") {
     hint.textContent = "排序：喜欢 → 收藏 → 未读 → 公开免登录优先；已读下沉。";
     const list = sortGuides(filterGuides(state.guides));
-    grid.innerHTML = list.length ? list.map(guideCard).join("") : emptyHtml();
-    bindGuideCards();
+    grid.innerHTML = list.length ? foldList("guides", list, guideCard) : emptyHtml();
+    bindFolds(); bindGuideCards();
   } else if (currentView === "ideas") {
     hint.textContent = "排序：收藏 → 未读 → 已读下沉；每条都带多平台信源，点开看完整论证。";
     const list = sortIdeas(filterIdeas(state.ideas));
-    grid.innerHTML = list.length ? list.map(ideaCard).join("") : emptyHtml();
-    bindIdeaCards();
+    grid.innerHTML = list.length ? foldList("ideas", list, ideaCard) : emptyHtml();
+    bindFolds(); bindIdeaCards();
   } else if (currentView === "tech") {
     hint.textContent = "排序：置顶 → 收藏/喜欢 → 未读 → 已读下沉。每条都从日常在用的功能讲起，先讲现象，再讲原理，末尾附原文可点开。";
     const list = sortTech(filterTech(state.tech));
-    grid.innerHTML = list.length ? list.map(techCard).join("") : emptyHtml();
-    bindTechCards();
+    grid.innerHTML = list.length ? foldList("tech", list, techCard) : emptyHtml();
+    bindFolds(); bindTechCards();
   } else {
     hint.textContent = "聚合视图：仅展示你点过喜欢或收藏的条目。";
     const fp = state.products.filter(p => { const m = markOf(p.id); return m.like || m.star; });
@@ -232,6 +234,29 @@ function render() {
 }
 function emptyHtml() { return `<div class="empty">当前筛选下没有条目</div>`; }
 
+/* 未读在上，已读收进折叠块（默认收起，点标题展开） */
+function foldList(view, list, cardFn) {
+  const unread = list.filter(x => !markOf(x.id).read);
+  const read = list.filter(x => markOf(x.id).read);
+  let h = unread.length ? unread.map(cardFn).join("") : `<div class="empty" style="grid-column:1/-1;">没有未读条目</div>`;
+  if (read.length) {
+    h += `<div class="read-fold${readOpen[view] ? " open" : ""}">
+      <button class="read-fold-head" data-fold="${view}">
+        <span>已读 · ${read.length} 条</span>
+        <span class="read-fold-caret">${readOpen[view] ? "收起" : "展开"}</span>
+      </button>
+      <div class="read-fold-body">${read.map(cardFn).join("")}</div>
+    </div>`;
+  }
+  return h;
+}
+function bindFolds() {
+  document.querySelectorAll(".read-fold-head").forEach(btn => {
+    btn.onclick = () => { readOpen[btn.dataset.fold] = !readOpen[btn.dataset.fold]; render(); };
+  });
+}
+
+
 function logoHtml(p, cls) {
   const bg = p.bg ? ` style="background:${p.bg};color:#fff;"` : "";
   const img = p.bg ? "" : `<img src="assets/${p.id}.png" alt="${p.name}" loading="lazy" onerror="this.remove()">`;
@@ -247,14 +272,15 @@ function productCard(p) {
   <div class="card" data-id="${p.id}" data-type="product">
     ${m.pin ? `<span class="pin-flag">📌 置顶</span>` : ""}
     ${hasBadge ? `<span class="badge-dot" title="有未读热议更新"></span>` : ""}
+    ${m.read ? `<span class="tag lock read-badge" data-act="unread" title="点一下回到未读">已读</span>` : ""}
     <div class="card-top">
       ${logoHtml(p, "logo-box")}
-      <div>
+      <div class="card-head">
         <div class="card-title">${p.name}</div>
-        <div class="card-meta">${CATEGORY_LABEL[p.category]}${p.tier === "new" ? ' · <span style="color:#b45309;font-weight:600;">最新收录</span>' : ""}</div>
+        <div class="tag-cluster">${payTag}<span class="tag">${ACCESS_LABEL[p.access]}</span>${platforms ? `<span class="tag">${platforms}</span>` : ""}</div>
       </div>
     </div>
-    <div class="tag-row">${payTag}<span class="tag lock">${ACCESS_LABEL[p.access]}</span><span class="tag">${platforms}</span></div>
+    <div class="card-blurb prod-blurb">${p.blurb || CATEGORY_LABEL[p.category]}</div>
     <div class="actions">
       <button class="btn ${m.pin ? "on" : ""}" data-act="pin">置顶</button>
       <button class="btn ${m.like ? "on" : ""}" data-act="like">喜欢</button>
@@ -270,19 +296,18 @@ function guideCard(g) {
   const stTag = `<span class="tag ${g.sourceType === "public" ? "free" : g.sourceType === "restrict" ? "lock" : "paid"}">${SOURCE_TYPE_LABEL[g.sourceType]}</span>`;
   const cover = g.coverUrl
     ? `<div class="cover"><img src="${g.coverUrl}" alt="${g.title}" loading="lazy" onerror="this.parentNode.classList.add('cover-text');this.remove()"></div>`
-    : `<div class="cover cover-text"><span class="cover-kicker">${g.source} · ${SOURCE_TYPE_LABEL[g.sourceType]}</span><span class="cover-topic">${GUIDE_TOPIC_LABEL[g.topic]}</span><span class="cover-sub">${g.summary.slice(0, 26)}…</span><span class="cover-mark">AI</span></div>`;
+    : `<div class="cover cover-text"><span class="cover-topic">${GUIDE_TOPIC_LABEL[g.topic]}</span><span class="cover-mark">AI</span></div>`;
   return `
-  <div class="card" data-id="${g.id}">
-    ${m.read ? `<span class="tag lock" style="position:absolute;top:8px;right:8px;">已读</span>` : ""}
+  <div class="card guide-card" data-id="${g.id}">
+    ${m.read ? `<span class="tag lock read-badge" data-act="unread" title="点一下回到未读">已读</span>` : ""}
     ${cover}
     <div class="card-title">${g.title}</div>
-    ${g.coverBy ? `<div class="card-meta">封面：${g.coverBy}</div>` : ""}
+    <div class="card-blurb">${g.intro || g.summary}</div>
     <div class="tag-row"><span class="tag">${g.source}</span>${stTag}<span class="tag">${GUIDE_TOPIC_LABEL[g.topic]}</span></div>
     <div class="actions">
       <button class="btn ${m.like ? "on" : ""}" data-act="like">喜欢</button>
       <button class="btn ${m.star ? "on" : ""}" data-act="star">收藏</button>
-      <button class="btn" data-act="read">${m.read ? "已读" : "标记已读"}</button>
-      <a class="link-out guide-open" data-act="open" href="${g.link}" target="_blank" rel="noopener">打开链接 ↗</a>
+      <a class="link-out guide-open" data-act="open" href="${g.link}" target="_blank" rel="noopener">打开原文 ↗</a>
     </div>
   </div>`;
 }
@@ -293,8 +318,8 @@ function guideCard(g) {
 function bindProductCards() {
   document.querySelectorAll('.card[data-type="product"]').forEach(card => {
     const id = card.dataset.id;
-    card.onclick = (e) => { if (!e.target.closest("button")) goDetail(id); };
-    card.querySelectorAll("button").forEach(btn => {
+    card.onclick = (e) => { if (!e.target.closest("button") && !e.target.closest(".read-badge")) goDetail(id); };
+    card.querySelectorAll("button, .read-badge").forEach(btn => {
       btn.onclick = (e) => {
         e.stopPropagation();
         const act = btn.dataset.act;
@@ -303,43 +328,33 @@ function bindProductCards() {
         else if (act === "star") setMark(id, { star: !markOf(id).star });
         else if (act === "tried") setMark(id, { tried: !markOf(id).tried });
         else if (act === "detail") goDetail(id);
+        else if (act === "unread") setMark(id, { read: false });
       };
     });
   });
 }
 function bindGuideCards() {
   document.querySelectorAll('.card[data-id]').forEach(card => {
-    if (card.dataset.type === "product") return;
+    if (card.dataset.type === "product" || card.dataset.type === "idea" || card.dataset.type === "tech") return;
     const id = card.dataset.id;
-    card.querySelectorAll("button").forEach(btn => {
+    card.querySelectorAll("button, .read-badge").forEach(btn => {
       btn.onclick = (e) => {
         e.stopPropagation();
         const act = btn.dataset.act;
         if (act === "like") setMark(id, { like: !markOf(id).like });
         else if (act === "star") setMark(id, { star: !markOf(id).star });
-        else if (act === "read") setMark(id, { read: true });
+        else if (act === "unread") setMark(id, { read: false });
         else if (act === "open") { setMark(id, { read: true }); openGuide(id); }
       };
     });
     const link = card.querySelector(".guide-open");
     if (link) card.onclick = (e) => {
-      if (e.target.closest("button") || e.target.closest("a")) return;
-      setMark(id, { read: true });
-      window.open(link.href, "_blank", "noopener");
+      if (e.target.closest("button") || e.target.closest("a") || e.target.closest(".read-badge")) return;
+      openGuide(id);
     };
-    card.onmouseenter = (e) => showTooltip(e, guideTooltip(id));
-    card.onmousemove = (e) => moveTooltip(e);
-    card.onmouseleave = hideTooltip;
   });
 }
-function guideTooltip(id) {
-  const g = state.guides.find(x => x.id === id);
-  return `${g.title}\n${g.source} · ${SOURCE_TYPE_LABEL[g.sourceType]}\n${g.summary}`;
-}
-const tooltip = document.getElementById("rTooltip");
-function showTooltip(e, text) { tooltip.innerText = text; tooltip.style.display = "block"; moveTooltip(e); }
-function moveTooltip(e) { tooltip.style.left = Math.min(e.clientX + 12, window.innerWidth - 250) + "px"; tooltip.style.top = (e.clientY + 12) + "px"; }
-function hideTooltip() { tooltip.style.display = "none"; }
+/* 玩法卡不再用 hover 浮窗，简介直接写在卡里 */
 
 /* =====================================================================
  * 详情页
@@ -374,7 +389,7 @@ function ideaCard(x) {
   return `
   <div class="card idea-card" data-id="${x.id}" data-type="idea">
     ${m.pin ? `<span class="pin-flag">📌 置顶</span>` : ""}
-    ${m.read ? `<span class="tag lock" style="position:absolute;top:12px;right:12px;">已读</span>` : ""}
+    ${m.read ? `<span class="tag lock read-badge" data-act="unread" title="点一下回到未读">已读</span>` : ""}
     <div class="idea-title">${x.title}</div>
     <div class="idea-hook">${x.hook}</div>
     <div class="idea-brief">${x.heat} · ${x.stage}</div>
@@ -383,7 +398,6 @@ function ideaCard(x) {
       <button class="btn ${m.pin ? "on" : ""}" data-act="pin">置顶</button>
       <button class="btn ${m.like ? "on" : ""}" data-act="like">喜欢</button>
       <button class="btn ${m.star ? "on" : ""}" data-act="star">收藏</button>
-      <button class="btn" data-act="read">${m.read ? "已读" : "标记已读"}</button>
       <span class="card-more" data-act="detail">看想法详情 →</span>
     </div>
   </div>`;
@@ -391,8 +405,8 @@ function ideaCard(x) {
 function bindIdeaCards() {
   document.querySelectorAll('.card[data-type="idea"]').forEach(card => {
     const id = card.dataset.id;
-    card.onclick = (e) => { if (!e.target.closest("button")) goIdea(id); };
-    card.querySelectorAll("button").forEach(btn => {
+    card.onclick = (e) => { if (!e.target.closest("button") && !e.target.closest(".read-badge")) goIdea(id); };
+    card.querySelectorAll("button, .read-badge").forEach(btn => {
       btn.onclick = (e) => {
         e.stopPropagation();
         const act = btn.dataset.act;
@@ -405,7 +419,7 @@ function bindIdeaCards() {
     });
   });
 }
-function goIdea(id) { location.hash = "#/radar/i/" + id; }
+function goIdea(id) { setMark(id, { read: true }); location.hash = "#/radar/i/" + id; }
 
 function renderIdeaDetail(id) {
   const x = state.ideas.find(v => v.id === id);
@@ -465,7 +479,7 @@ function techCard(x) {
   return `
   <div class="card tech-card" data-id="${x.id}" data-type="tech">
     ${m.pin ? `<span class="pin-flag">📌 置顶</span>` : ""}
-    ${m.read ? `<span class="tag lock" style="position:absolute;top:12px;right:12px;">已读</span>` : ""}
+    ${m.read ? `<span class="tag lock read-badge" data-act="unread" title="点一下回到未读">已读</span>` : ""}
     <div class="tech-meta"><span class="dot-domain">${TECH_DOMAIN_LABEL[x.domain]}</span><span>${x.product}</span></div>
     <div class="tech-title">${x.title}</div>
     <div class="tech-hook">${x.hook}</div>
@@ -474,7 +488,6 @@ function techCard(x) {
       <button class="btn ${m.pin ? "on" : ""}" data-act="pin">置顶</button>
       <button class="btn ${m.like ? "on" : ""}" data-act="like">喜欢</button>
       <button class="btn ${m.star ? "on" : ""}" data-act="star">收藏</button>
-      <button class="btn" data-act="read">${m.read ? "已读" : "标记已读"}</button>
       <span class="card-more" data-act="detail">看原理 →</span>
     </div>
   </div>`;
@@ -482,21 +495,21 @@ function techCard(x) {
 function bindTechCards() {
   document.querySelectorAll('.card[data-type="tech"]').forEach(card => {
     const id = card.dataset.id;
-    card.onclick = (e) => { if (!e.target.closest("button")) goTech(id); };
-    card.querySelectorAll("button").forEach(btn => {
+    card.onclick = (e) => { if (!e.target.closest("button") && !e.target.closest(".read-badge")) goTech(id); };
+    card.querySelectorAll("button, .read-badge").forEach(btn => {
       btn.onclick = (e) => {
         e.stopPropagation();
         const act = btn.dataset.act;
         if (act === "pin") setMark(id, { pin: !markOf(id).pin });
         else if (act === "like") setMark(id, { like: !markOf(id).like });
         else if (act === "star") setMark(id, { star: !markOf(id).star });
-        else if (act === "read") setMark(id, { read: !markOf(id).read });
+        else if (act === "unread") setMark(id, { read: false });
         else if (act === "detail") goTech(id);
       };
     });
   });
 }
-function goTech(id) { location.hash = "#/radar/t/" + id; }
+function goTech(id) { setMark(id, { read: true }); location.hash = "#/radar/t/" + id; }
 
 function renderTechDetail(id) {
   const x = state.tech.find(v => v.id === id);
@@ -551,7 +564,7 @@ function renderTechDetail(id) {
   if (note) note.oninput = () => setNote(id, note.value);
 }
 
-function goDetail(id) { location.hash = "#/radar/p/" + id; }
+function goDetail(id) { setMark(id, { read: true }); location.hash = "#/radar/p/" + id; }
 function lastGrowthLabel(p) {
   const labs = (p.growth || []).map(g => g.label).filter(l => l && l !== "—");
   return labs.length ? labs[labs.length - 1] : "无公开数据";
@@ -739,7 +752,6 @@ document.addEventListener("keydown", e => { if (e.key === "Escape") mask.classLi
  * 路由
  * ===================================================================== */
 function route() {
-  hideTooltip();
   const hash = (location.hash||"").replace(/^#\/radar\/?/, "") || "products";
   const listPage = document.getElementById("rListPage");
   const detailPage = document.getElementById("rDetailPage");

@@ -21,17 +21,42 @@
   #radarApp .logo-box{ position: relative; width: 48px; height: 48px; background: var(--soft); border-radius: 13px; display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 700; color: #374151; flex-shrink: 0; overflow: hidden; }
   #radarApp .logo-box img{ position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; }
   #radarApp .logo-box span{ z-index: 0; }
-  #radarApp .card-top{ display: flex; gap: 12px; align-items: center; }
+  #radarApp .card-top{ display: flex; gap: 10px; align-items: flex-start; }
+  #radarApp .card-head{ flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 5px; }
+  #radarApp .card-blurb{ font-size: 12.5px; color: var(--ink-2); line-height: 1.55; margin-top: 3px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  /* 标签右聚：付费 / 可达性 / 平台集中在标题右侧，字更小 */
+  #radarApp .tag-cluster{ display: flex; flex-wrap: wrap; gap: 4px; justify-content: flex-end; max-width: 100%; padding-right: 12px; }
+  #radarApp .tag-cluster .tag{ font-size: 9.5px; padding: 1.5px 6px; border-radius: 5px; }
+  /* 已读角标：默认收起，点一下回到未读 */
+  #radarApp .read-badge{ position: absolute; top: 10px; right: 10px; z-index: 4; cursor: pointer; }
+  #radarApp .read-badge:hover{ background: #e5e7eb; }
+  #radarApp .card .badge-dot{ right: 14px; }
+  /* 已读折叠块 */
+  #radarApp .read-fold{ grid-column: 1/-1; margin-top: 4px; border-top: 1px dashed var(--line); padding-top: 14px; }
+  #radarApp .read-fold-head{ width: 100%; display: flex; justify-content: space-between; align-items: center; background: none;
+    border: 1px dashed var(--line); border-radius: 10px; padding: 10px 14px; font-family: inherit; font-size: 12.5px;
+    color: var(--ink-2); cursor: pointer; }
+  #radarApp .read-fold-head:hover{ background: var(--soft); }
+  #radarApp .read-fold:not(.open) .read-fold-body{ display: none; }
+  #radarApp .read-fold-body{ display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; margin-top: 14px; }
+  /* 玩法卡：封面压小、卡片收窄，简介直接写在卡里 */
+  #radarApp .grid[data-view="guides"]{ grid-template-columns: repeat(auto-fill, minmax(205px, 1fr)); }
+  #radarApp .grid[data-view="products"]{ grid-template-columns: repeat(auto-fill, minmax(268px, 1fr)); }
+  #radarApp .prod-blurb{ margin-top: 8px; -webkit-line-clamp: 2; }
+  #radarApp .guide-card .cover{ height: 104px; padding: 12px; }
+  #radarApp .guide-card .cover-topic{ font-size: 20px; }
   #radarApp .card-title{ font-size: 15px; font-weight: 700; line-height: 1.3; }
+  #radarApp .card .card-title{ display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  #radarApp .grid[data-view="products"] .card-title{ font-size: 14.5px; }
   #radarApp .card-meta{ font-size: 12px; color: var(--ink-3); margin-top: 2px; }
   #radarApp .tag-row{ display: flex; flex-wrap: wrap; gap: 6px; }
-  #radarApp .tag{ font-size: 11px; padding: 3px 9px; background: var(--soft); color: var(--ink-2); border-radius: 8px; font-weight: 500; }
+  #radarApp .tag{ font-size: 10px; padding: 2px 7px; background: var(--soft); color: var(--ink-2); border-radius: 6px; font-weight: 500; line-height: 1.5; }
   #radarApp .tag.hot{ background: #fee2e2; color: #b91c1c; }
   #radarApp .tag.free{ background: #dcfce7; color: #166534; }
   #radarApp .tag.paid{ background: #fef3c7; color: #92400e; }
   #radarApp .tag.lock{ background: #f3f4f6; color: #6b7280; }
 
-  #radarApp .cover{ width: 100%; height: 140px; background: linear-gradient(135deg,#eef0f7,#e6e9f2); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: var(--ink-3); font-size: 15px; font-weight: 700; overflow: hidden; }
+  #radarApp .cover{ width: 100%; height: 118px; background: linear-gradient(135deg,#eef0f7,#e6e9f2); border-radius: 12px; display: flex; align-items: center; justify-content: center; color: var(--ink-3); font-size: 15px; font-weight: 700; overflow: hidden; }
   #radarApp .cover img{ width: 100%; height: 100%; object-fit: cover; object-position: top center; }
 
   #radarApp .actions{ display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
@@ -153,7 +178,7 @@
   }
 
   /* 玩法封面（图片 / 文字两种） */
-  #radarApp .cover{ height: 132px; align-items: flex-start; justify-content: flex-start; }
+  #radarApp .cover{ height: 108px; align-items: flex-start; justify-content: flex-start; }
   #radarApp .cover img{ object-fit: cover; }
   #radarApp .cover-text{ background: linear-gradient(135deg,#eef2ff,#e0e7ff 45%,#f5f3ff); color: var(--ink); display: flex; flex-direction: column; justify-content: space-between; padding: 14px; }
   #radarApp .cover-text{ position: relative; overflow: hidden; }

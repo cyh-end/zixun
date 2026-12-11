@@ -133,7 +133,8 @@
      "compare": "横向对比：与 Claude Code 的企业级 Agent 定位正面竞争，OpenAI 胜在岗位模板与生态，Claude 胜在代码质量口碑。",
      "source": ""
     }
-   ]
+   ],
+   "blurb": "问问题、写材料、看长文档，不满意就接着追问"
   },
   {
    "id": "claude",
@@ -241,7 +242,8 @@
      "compare": "横向对比：与 OpenAI 的 Terra 半价档形成正面价格战；在同等成本下 Claude 的代码质量仍略优。",
      "source": ""
     }
-   ]
+   ],
+   "blurb": "长文写作和读代码条理清楚，改稿不容易跑偏"
   },
   {
    "id": "gemini",
@@ -347,7 +349,8 @@
      "compare": "横向对比：多模态理解仍强于国内模型，但纯文本长文写作不如 Claude。",
      "source": ""
     }
-   ]
+   ],
+   "blurb": "和谷歌全家桶连着用，图片视频一起看一起改"
   },
   {
    "id": "doubao",
@@ -453,7 +456,8 @@
      "compare": "横向对比：免费额度在三家国内助手里最宽松，属于拉新策略。",
      "source": ""
     }
-   ]
+   ],
+   "blurb": "手机上随时问、随手写、出图做视频，最省事"
   },
   {
    "id": "deepseek",
@@ -549,7 +553,8 @@
      "compare": "横向对比：推理能力接近国际头部，产品化与多模态仍是短板。",
      "source": ""
     }
-   ]
+   ],
+   "blurb": "算难题便宜好使，写代码也顶得住"
   },
   {
    "id": "qwen",
@@ -654,7 +659,8 @@
      "compare": "横向对比：表格能力与豆包、Kimi 接近，弱于 ChatGPT 代码解释器。",
      "source": ""
     }
-   ]
+   ],
+   "blurb": "点餐打车订票查快递，说一句它真替你去办"
   },
   {
    "id": "perplexity",
@@ -737,7 +743,8 @@
      "compare": "横向对比：引用质量优于 ChatGPT / Gemini 的联网模式，检索深度第一梯队；但报告写作不如 Claude。属行业头部（检索细分）。",
      "source": "https://www.perplexity.ai/hub"
     }
-   ]
+   ],
+   "blurb": "查事实顺手，每个答案都带着来源可点"
   },
   {
    "id": "midjourney",
@@ -829,7 +836,8 @@
      "compare": "横向对比：一致性与 Flux、Seedream（即梦）差距在缩小，审美仍最好；在可控性维度已被反超。属行业头部（审美维度）。",
      "source": "https://www.midjourney.com/updates"
     }
-   ]
+   ],
+   "blurb": "出图好看，封面海报拿来就能用"
   },
   {
    "id": "jimeng",
@@ -936,7 +944,8 @@
      "compare": "横向对比：与可灵同代，长镜头稳定略逊。",
      "source": ""
     }
-   ]
+   ],
+   "blurb": "一句描述先出图，再顺手改成短视频"
   },
   {
    "id": "kling",
@@ -1044,7 +1053,8 @@
      "compare": "横向对比：快速档对标 Veo 的低价档，生成速度接近。",
      "source": ""
     }
-   ]
+   ],
+   "blurb": "做视频素材，长镜头稳、运镜不乱"
   },
   {
    "id": "runway",
@@ -1126,7 +1136,8 @@
      "compare": "横向对比：镜头控制自由度仍是最好的；画质真实感已被 Veo 3.1 与可灵 4.0 追平。属细分头部，非综合第一。",
      "source": "https://runwayml.com/blog"
     }
-   ]
+   ],
+   "blurb": "给视频加运镜和特效，后期改起来顺手"
   },
   {
    "id": "elevenlabs",
@@ -1218,7 +1229,8 @@
      "compare": "横向对比：语音 Agent 与国内豆包/阶跃的实时通话能力正面竞争，英文场景领先，中文不及国内。综合属全球头部。",
      "source": "https://elevenlabs.io/blog"
     }
-   ]
+   ],
+   "blurb": "把文字念成人声，配音听着像真人"
   },
   {
    "id": "suno",
@@ -1301,7 +1313,8 @@
      "compare": "横向对比：竞品 Udio、国内海绵音乐在细分风格各有胜负，Suno 综合质量仍第一。属行业头部。",
      "source": "https://suno.com/blog"
     }
-   ]
+   ],
+   "blurb": "写词配曲，一句话出整首歌"
   },
   {
    "id": "cursor",
@@ -1408,7 +1421,8 @@
      "compare": "横向对比：索引深度优于 Copilot，与 Windsurf 同级；大仓索引耗时仍是短板。",
      "source": ""
     }
-   ]
+   ],
+   "blurb": "写代码时它读整个项目，帮你一次改多处"
   },
   {
    "id": "claudecode",
@@ -1500,7 +1514,8 @@
      "compare": "横向对比：在 Terminal-Bench 类基准上 Claude 系被 Kimi K3.1 Pro 反超（61.6% vs 68.2%），工程体验仍最佳之一。属头部梯队。",
      "source": "https://www.anthropic.com/news"
     }
-   ]
+   ],
+   "blurb": "在终端里干活，自己跑命令、改代码、提交"
   },
   {
    "id": "copilotgh",
@@ -1593,7 +1608,8 @@
      "compare": "横向对比：自主度落后 Cursor 一档；在企业采购、合规与 IDE 覆盖率上仍第一。整体属头部梯队、非最前沿。",
      "source": "https://github.blog"
     }
-   ]
+   ],
+   "blurb": "写代码自动补全，公司里最常见的那种"
   },
   {
    "id": "notionai",
@@ -1685,7 +1701,8 @@
      "compare": "横向对比：企业知识问答落后于 Glean 等专业产品；在轻量个人知识库场景优于通用助手。细分头部。",
      "source": "https://www.notion.com/releases"
     }
-   ]
+   ],
+   "blurb": "笔记里直接总结、翻译、追问，不用切工具"
   },
   {
    "id": "coze",
@@ -1777,7 +1794,8 @@
      "compare": "横向对比：易用性优于 Dify、n8n，复杂编排与自部署能力落后；国内属头部平台之一，非企业级首选。",
      "source": "https://www.coze.cn/docs"
     }
-   ]
+   ],
+   "blurb": "不写代码也能搭个会办事的机器人"
   },
   {
    "id": "canva",
@@ -1861,7 +1879,8 @@
      "compare": "横向对比：与 Adobe Firefly、Figma AI 正面竞争，Canva 胜在易用与模板量，输在专业精度。属行业头部（模板设计维度）。",
      "source": "https://www.canva.com/newsroom"
     }
-   ]
+   ],
+   "blurb": "套模板做海报做图，不会设计也能出片"
   }
  ],
  "newProducts": [
@@ -1957,7 +1976,8 @@
      "compare": "横向对比：对比 Harvey（海外，ARR 约 4 亿美元、覆盖 80% Am Law 100 律所），智合在中文法条与国内判例上更贴合，但国际化与规模化收入差距明显；国内维度属头部。",
      "source": "https://cn.chinadaily.com.cn/a/202608/19/WS6a856d6ea3105d3d7a27bd19.html"
     }
-   ]
+   ],
+   "blurb": "律所律师用的：查法规、审合同、起草文书"
   },
   {
    "id": "afudoctor",
@@ -2052,7 +2072,8 @@
      "compare": "横向对比：对比讯飞智医助理（偏基层辅助诊断、累计 11 亿次）与医渡智循（40 余家三甲落地），阿福胜在 C 端入口与随访闭环，输在临床决策深度与医院内系统集成。属国内头部。",
      "source": "http://news.qq.com/rain/a/20260812A0A4GU00"
     }
-   ]
+   ],
+   "blurb": "给医生的：病历、随访、查文献放在一处"
   },
   {
    "id": "pixverse",
@@ -2137,7 +2158,8 @@
      "compare": "横向对比：可灵 4.0 在人物一致性与商用成熟度上更强，Runway 在专业后期链路上更完整；PixVerse 只在「实时交互」这一项领先。综合属全球第二梯队头部、国内第一梯队。",
      "source": "https://36kr.com/p/3914940463601029"
     }
-   ]
+   ],
+   "blurb": "商家做短视频，长镜头也能出到 1080P"
   },
   {
    "id": "fishaudio",
@@ -2222,7 +2244,8 @@
      "compare": "横向对比：ElevenLabs 在情感表现与生态上仍领先，Cartesia 主打低延迟实时；Fish 靠价格与人效取胜，属全球语音合成第二梯队头部。",
      "source": "https://m.thepaper.cn/newsDetail_forward_34003065"
     }
-   ]
+   ],
+   "blurb": "五秒音频就能克隆一个声音，多语言都能念"
   },
   {
    "id": "manus",
@@ -2307,7 +2330,8 @@
      "compare": "横向对比：OpenAI Agent 与 Genspark 在生态与渠道上更强，Manus 在「一次交付完整成品」上仍有优势；商业规模属通用 Agent 第一梯队。",
      "source": "https://newmarketpitch.com/blogs/news/agentic-ai-top-startups"
     }
-   ]
+   ],
+   "blurb": "给个目标它自己拆步骤，最后把文件交给你"
   },
   {
    "id": "harvey",
@@ -2392,7 +2416,8 @@
      "compare": "横向对比：Litera 走「AI 免费送进既有产品」路线，三个月月活涨 10 倍；Harvey 走高端机构路线。综合属全球绝对头部。",
      "source": "https://newmarketpitch.com/blogs/news/agentic-ai-top-startups"
     }
-   ]
+   ],
+   "blurb": "律所和法务团队用的检索、尽调与文书平台"
   },
   {
    "id": "sierra",
@@ -2477,7 +2502,8 @@
      "compare": "横向对比：Intercom Fin 靠既有客服系统存量客户，Decagon 主打产品化交付；Sierra 在品牌与计费创新上领先，属全球第一梯队。",
      "source": "https://newmarketpitch.com/blogs/news/agentic-ai-top-startups"
     }
-   ]
+   ],
+   "blurb": "会办事的客服，能查单、改地址、直接退款"
   },
   {
    "id": "cognition",
@@ -2562,7 +2588,8 @@
      "compare": "横向对比：Cursor 在交互效率上仍是开发者首选，Claude Code 在长任务稳定性口碑更好，Copilot 靠存量生态；Cognition 在「完全托管」这一档领先，属全球头部。",
      "source": "https://newmarketpitch.com/blogs/news/agentic-ai-top-startups"
     }
-   ]
+   ],
+   "blurb": "云端自己开分支写代码、跑测试、提 PR"
   },
   {
    "id": "workbuddy",
@@ -2647,7 +2674,8 @@
      "compare": "横向对比：飞书智能伙伴在多维表格与审批链路上更深，钉钉 AI 在组织管理上更全；WorkBuddy 胜在文档协作体验，属国内第一梯队。",
      "source": "http://www.news.cn/tech/20260605/e410f96e4f594ec0b92a4054faed70de/c.html"
     }
-   ]
+   ],
+   "blurb": "桌面工作台，文档会议邮箱串成一条链"
   },
   {
    "id": "codebuddy",
@@ -2732,7 +2760,8 @@
      "compare": "横向对比：Cursor 与 Claude Code 在代码理解深度上领先，通义灵码在国内插件生态更成熟；CodeBuddy 以合规部署取胜，属国内头部、全球第二梯队。",
      "source": "http://www.news.cn/tech/20260605/e410f96e4f594ec0b92a4054faed70de/c.html"
     }
-   ]
+   ],
+   "blurb": "写代码三种用法：补全、成片改多处、跑脚本"
   },
   {
    "id": "qwenapp",
@@ -2817,7 +2846,8 @@
      "compare": "横向对比：豆包在内容与陪伴上更强，美团 AI 在外卖场景更专；千问在「跨业务代办」上独一档，属国内头部。",
      "source": "https://pdf.dfcfw.com/pdf/H3_AP202605261822869329_1.pdf?1779781832000.pdf"
     }
-   ]
+   ],
+   "blurb": "点餐打车订票查快递，一句话就办完"
   },
   {
    "id": "operaai",
@@ -2902,7 +2932,8 @@
      "compare": "横向对比：Chrome 靠 Gemini 深度集成，Arc 主打体验创新；Opera 胜在存量用户变现，属全球浏览器 AI 化第一梯队。",
      "source": "https://paper.cnstock.com/html/2026-08/20/content_2256690.htm"
     }
-   ]
+   ],
+   "blurb": "浏览器里直接问，边看网页边让 AI 干活"
   },
   {
    "id": "dramawave",
@@ -2987,7 +3018,8 @@
      "compare": "横向对比：可灵、PixVerse 提供的是「工具」，DramaWave 卖的是「成品内容」；在 AI 内容变现上它跑得最前，属全球细分第一。",
      "source": "https://paper.cnstock.com/html/2026-08/20/content_2256690.htm"
     }
-   ]
+   ],
+   "blurb": "用 AI 生产短剧，批量出片不靠拍摄"
   }
  ],
  "guides": [
@@ -3000,7 +3032,8 @@
    "source": "抖音",
    "sourceType": "public",
    "link": "https://school.jinritemai.com/doudian/web/article/aJjFcXhjd1zB",
-   "summary": "去口水词 → 自动字幕 → 配乐卡点 → 成片导出的完整链路；配图来自抖音电商官方《5 分钟玩转 AIGC》教程。"
+   "summary": "去口水词 → 自动字幕 → 配乐卡点 → 成片导出的完整链路；配图来自抖音电商官方《5 分钟玩转 AIGC》教程。",
+   "intro": "从素材到成片一条线走完，剪视频不用来回换软件。"
   },
   {
    "id": "g2",
@@ -3011,7 +3044,8 @@
    "source": "小红书",
    "sourceType": "login",
    "link": "https://www.xiaohongshu.com/explore",
-   "summary": "主体 + 风格 + 光影 + 构图 + 负面词的模板写法，提升出图稳定性（需登录）。"
+   "summary": "主体 + 风格 + 光影 + 构图 + 负面词的模板写法，提升出图稳定性（需登录）。",
+   "intro": "一份提示词模板，出图不再靠运气。"
   },
   {
    "id": "g3",
@@ -3022,7 +3056,8 @@
    "source": "知乎",
    "sourceType": "login",
    "link": "https://www.zhihu.com/topic/2866062/hot",
-   "summary": "表格读取 → 指标解读 → 结论生成 → 文档排版的自动化搭法（部分回答需登录）。"
+   "summary": "表格读取 → 指标解读 → 结论生成 → 文档排版的自动化搭法（部分回答需登录）。",
+   "intro": "表格和文档交给 Agent，周报和报表自己长出来。"
   },
   {
    "id": "g4",
@@ -3033,7 +3068,8 @@
    "source": "B 站",
    "sourceType": "public",
    "link": "https://search.bilibili.com/all?keyword=AI%E9%85%8D%E9%9F%B3",
-   "summary": "口播旁白、角色配音的音色选择、语速停顿与降噪处理经验。"
+   "summary": "口播旁白、角色配音的音色选择、语速停顿与降噪处理经验。",
+   "intro": "挑对音色和停顿，配音才不像机器念稿。"
   },
   {
    "id": "g5",
@@ -3044,7 +3080,8 @@
    "source": "微信公众号",
    "sourceType": "public",
    "link": "https://mp.weixin.qq.com",
-   "summary": "资料收集、切片入库、问答检索与定期复盘的知识库工作流。"
+   "summary": "资料收集、切片入库、问答检索与定期复盘的知识库工作流。",
+   "intro": "把散在各处的资料收进一个能提问的知识库。"
   },
   {
    "id": "g6",
@@ -3055,7 +3092,8 @@
    "source": "微博",
    "sourceType": "restrict",
    "link": "https://s.weibo.com/weibo?q=AI%E6%96%87%E6%A1%88",
-   "summary": "卖点 → 痛点 → 多版本标题产出与 A/B 测试思路（部分内容受限）。"
+   "summary": "卖点 → 痛点 → 多版本标题产出与 A/B 测试思路（部分内容受限）。",
+   "intro": "从卖点到标题一次出十几版，挑着用。"
   },
   {
    "id": "g7",
@@ -3066,7 +3104,8 @@
    "source": "CapCut 官网",
    "sourceType": "public",
    "link": "https://www.capcut.com/resource/how-to-make-an-ai-video-for-free",
-   "summary": "以 Seedance 2.5 草稿起步、逐档升分辨率到 1080p 再导出的完整参数表（免登录可看）。"
+   "summary": "以 Seedance 2.5 草稿起步、逐档升分辨率到 1080p 再导出的完整参数表（免登录可看）。",
+   "intro": "参数照抄，图生视频导出不糊、不卡帧。"
   },
   {
    "id": "g8",
@@ -3077,7 +3116,8 @@
    "source": "小红书",
    "sourceType": "login",
    "link": "https://www.xiaohongshu.com/explore",
-   "summary": "大纲生成 → 排版套用 → 数据页与结论页人工核对的标准动作（需登录）。"
+   "summary": "大纲生成 → 排版套用 → 数据页与结论页人工核对的标准动作（需登录）。",
+   "intro": "大纲让机器出，结论页和数据页还得自己核。"
   },
   {
    "id": "g9",
@@ -3088,7 +3128,8 @@
    "source": "量子位",
    "sourceType": "public",
    "link": "https://www.eet-china.com/mp/a501846.html",
-   "summary": "用全景图谱按赛道归类、按商业化节点筛选，建立自己的 AI 产品跟踪表（免登录可读）。"
+   "summary": "用全景图谱按赛道归类、按商业化节点筛选，建立自己的 AI 产品跟踪表（免登录可读）。",
+   "intro": "按赛道跟踪新工具，不用每天刷榜也知道漏了什么。"
   }
  ],
  "ideas": [
