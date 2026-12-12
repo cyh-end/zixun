@@ -1,0 +1,281 @@
+[
+ {
+  "id": "20261213-01",
+  "date": "2026-12-10",
+  "track": "软件",
+  "domain": "投资",
+  "task": "投资_软件",
+  "title": "投行那层 AI，八个月估值涨了近一倍",
+  "stand": "ARR 过亿，客户是全球前八大投行里的七家",
+  "body": [
+   "投行里干活的那层 AI，被资本市场重新标了一次价。12-10 Rogo 宣布 4 亿美元的 E 轮，投后 37.5 亿美元，距离上一轮只隔了八个月，上一轮是 1.6 亿美元、20 亿美元估值。",
+   "带钱的是 Bessemer 与 General Catalyst，Sapphire、Pershing Square、红杉、Khosla、Thrive、Kleiner Perkins、摩根大通成长基金都在这轮里。同一家公司八个月涨近一倍，说明估值是按收入曲线给的，不是按故事给的。",
+   "收入确实换了挡。ARR 在这轮跨过 1 亿美元，前 1000 万美元花了将近四年，后面 9000 万只用了十四个月；从 1 月到现在，ARR 涨了近六倍。创始人特意强调这是签下来的 ARR，不是年化流水。",
+   "客户结构更能说明问题：500 多家机构，全球前八大投行占了七家，约六万名从业者每天在里面查约 20 万次，平台上还有 4.7 万个客户自建的 agent 在跑。",
+   "这条在投资线上值得记，是因为它给「卖给人用的 AI」打了个样：消费级收订阅，单价低、留存看新鲜感；卖进投行的按席位收，续费和合规、流程绑定。慢行业也能收到真钱。",
+   "风险同样清楚：客户集中在少数大行，投行本身是强周期生意；估值按 ARR 倍数给，一旦招聘与并购活动收缩，席位增长会先停。"
+  ],
+  "source": "TechCrunch / Rogo 官方博客 / Bessemer",
+  "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+  "repo": "",
+  "notes": [],
+  "refs": [
+   {
+    "t": "TechCrunch，AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise（2026-12-10）",
+    "u": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+   },
+   {
+    "t": "Rogo 官方博客，Series E，$100M ARR，AI for finance",
+    "u": "https://rogo.com/blog/rogo-series-e-100m-arr-ai-for-finance"
+   },
+   {
+    "t": "Bessemer，Rogo：the AI-powered OS for finance",
+    "u": "https://www.bvp.com/news/rogo-the-ai-powered-os-for-finance"
+   }
+  ],
+  "tags": [
+   "AI金融",
+   "融资",
+   "ARR"
+  ],
+  "audio": ""
+ },
+ {
+  "id": "20261213-02",
+  "date": "2026-12-11",
+  "track": "硬件",
+  "domain": "投资",
+  "task": "投资_硬件",
+  "title": "手里 1000 亿合同，只有 64 亿算在建",
+  "stand": "算力供给的纸面数字，和并网的数字差着一截",
+  "body": [
+   "算力扩张第一次出现了「合同签了、工地不开」的版本：Nscale 把西弗吉尼亚 8GW 的 Monarch 园区按下暂停，IPO 也推到 2027 年。",
+   "它手里的长期合同总额超过 1000 亿美元，但真正被记为在建、能落进交付表的只有 64 亿美元。剩下的部分是意向、是框架，是还没到手的电和变压器。",
+   "这条为什么值得放进投资线：如果只看发布会，2025 到 2027 的算力供给是一条陡峭的曲线；看融资和并网进度，同样的曲线会往右移。供给晚一个季度，推理价格往下走也晚一个季度。",
+   "传导到软件侧是一条反向链：算力紧，租价就硬，模型厂不敢降价，应用层的毛利被两头挤。前两天两家「一句话生成应用」的公司关门，和这条是同一件事的两端。",
+   "判断标准可以很朴素：不看 GW 数字，看三件事是否同时成立——电有没有并网许可、设备有没有下单、客户合同里有没有最低采购量。三件缺一件，那条产能就只是 PPT。",
+   "观察点两个：Monarch 何时复工、有没有新买家接手；2027 的 IPO 窗口会不会再往后挪。"
+  ],
+  "source": "CNBC The Tech Download",
+  "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+  "repo": "",
+  "notes": [],
+  "refs": [
+   {
+    "t": "CNBC，The Tech Download：Nscale 融资与 8GW Monarch 项目暂停（2026-12-11）",
+    "u": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"
+   }
+  ],
+  "tags": [
+   "算力",
+   "数据中心",
+   "融资"
+  ],
+  "audio": ""
+ },
+ {
+  "id": "20261213-03",
+  "date": "2026-12-11",
+  "track": "上市",
+  "domain": "投资",
+  "task": "投资_上市",
+  "title": "12-15 第一批解禁，3 亿股等着卖",
+  "stand": "被动买盘和内部卖盘撞在同一周",
+  "body": [
+   "Anthropic 上市满四周后，第一个真正的价格考验来了：12-15 是首个解禁日，最多 3.03 亿股可以卖，1.74 亿 A 类、1.29 亿 N 类。",
+   "它 11-19 以 83 美元挂牌，12-11 收在 121.64 美元，比发行价高 47%；12-21 会被纳入纳斯达克 100。指数基金的被动买盘，和员工的卖盘，撞在同一周。",
+   "锁定期是拆成 23 个日期慢慢放开的：1-05 再放开 3.03 亿股，Q1 2027 财报后一次性最多 30 亿股，创始人手里约 80 亿股要等到 Q3 2027。供给不是一次到齐，是分批滴水。",
+   "基本面给的是另一套数字：前九个月收入 332 亿美元，10 月底年化 810 亿，经营亏损 12.6 亿；同时披露到 2045 年的算力与租赁承诺 9009 亿美元，其中 12 个月内到期 707 亿。",
+   "于是定价逻辑分裂成两套：多头按收入倍数给，空头按那张承诺付款表给。短期价格更可能由解禁日历决定，而不是模型路线图。",
+   "同类公司看这一条能得到什么：上市不再是终点，锁定期表就是一张未来两年的供给日历，做估值模型时它和收入预测同等重要。"
+  ],
+  "source": "AInvest / AltcoinGordon / Anthropic 8-K",
+  "url": "https://www.ainvest.com/news/anthropic-raised-119-point-5-billion-it-has-already-committed-900-billion-2612/",
+  "repo": "",
+  "notes": [],
+  "refs": [
+   {
+    "t": "AInvest，Anthropic Raised $119.5 Billion. It Has Already Committed $900 Billion.（锁定期 23 个日期、9M 收入与承诺）",
+    "u": "https://www.ainvest.com/news/anthropic-raised-119-point-5-billion-it-has-already-committed-900-billion-2612/"
+   },
+   {
+    "t": "AltcoinGordon，Anthropic Stock Lock-Up：12-15 unlock 与完整时间表",
+    "u": "https://altcoingordon.com/anthropic-stock-lockup/"
+   },
+   {
+    "t": "SEC Free Writing Prospectus（Anthropic PBC，2026-11-11）",
+    "u": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0002130357/eb11f186-c68e-4faa-8cab-a39bfe61632a.pdf"
+   }
+  ],
+  "tags": [
+   "IPO",
+   "解禁",
+   "Anthropic"
+  ],
+  "audio": ""
+ },
+ {
+  "id": "20261213-04",
+  "date": "2026-12-12",
+  "track": "软件",
+  "domain": "商业",
+  "task": "商业_软件",
+  "title": "两周倒两家，卖别人模型的应用厂先死",
+  "stand": "不是没人用，是中间那层没有定价权",
+  "body": [
+   "两周里两家做「说一句话生成应用」的公司关门。倒下的理由不是没人用，是中间那层没有定价权。",
+   "Anything 在 12-11 关掉编辑器，托管 1-04 停，没导出的项目 3-04 删除。它去年拿过 1100 万美元融资、估值 1 亿美元，上线两周就报出 200 万美元年化，还花 200 万美元买下域名。",
+   "Rocket 月底关停，累计融资 2520 万美元。它向投资人报的年化收入约 6000 万美元，尽调方给的数字是个位数百万；融资黄了，账上只够几个月。两家的说法不同，结局一样。",
+   "共同点是上游：给它们供模型的实验室，同时在自己卖成品编程工具。一个月两百美元的订阅，就把「包一层界面」的价差抹平了。",
+   "Hack VC 的说法更直接：没有自己的数据、没有分发、没有独占能力，先被清掉。这句话可以当成应用层的准入线。",
+   "值得记的不是这两家，而是它划出的时间表：靠转售 token 挣差价的时代结束得比预想快；能活下来的是握着流程、数据和客户关系的那一层。"
+  ],
+  "source": "Fortune / TechCrunch / Anything 官方公告",
+  "url": "https://fortune.com/2026/12/12/anything-rocket-ai-app-builders-shut-down/",
+  "repo": "",
+  "notes": [],
+  "refs": [
+   {
+    "t": "Fortune，'The easy money is gone'：Two AI app builders shut down in two weeks as labs sell coding tools（2026-12-12）",
+    "u": "https://fortune.com/2026/12/12/anything-rocket-ai-app-builders-shut-down/"
+   },
+   {
+    "t": "TechCrunch，Vibe-coding startup Anything shuts down its AI app builder（2026-12-06）",
+    "u": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+   },
+   {
+    "t": "Anything 官方，Anything is closing（时间表与导出要求）",
+    "u": "https://www.anything.com/docs/closure"
+   }
+  ],
+  "tags": [
+   "vibe coding",
+   "关停",
+   "应用层"
+  ],
+  "audio": ""
+ },
+ {
+  "id": "20261213-05",
+  "date": "2026-12-08",
+  "track": "硬件",
+  "domain": "商业",
+  "task": "商业_硬件",
+  "title": "内存一年贵三倍，2027 产能已经卖光",
+  "stand": "涨价会晚一两个季度进到推理报价里",
+  "body": [
+   "内存这门生意，一年把过去好几年的降价全涨回去了。三星四季度 DRAM 合约价再涨约 20%，连续第四个季度上调。",
+   "一到四季度分别是 100%、30%、20%、20%，按复利算，现在的价格约为 2025 年四季度的 3.7 倍；HBM 与服务器 DRAM 涨得更凶，部分产品单季涨幅超过 20%。",
+   "颗粒端更直观：DDR5 16Gb 合约价从 2025 年 10 月的 8.7 美元涨到 2026 年 9 月的约 48 美元；不走长约的现货还要再加价三到五成。",
+   "供给端基本锁死：三星、SK 海力士、美光通过长约把 2027 年产能卖完，散单客户拿着钱也排不上；模组厂的说法是要到 2028 下半年才可能缓解。",
+   "Deloitte 的估算是 AI 服务器 DRAM 合约价到 2026 年四季度约为 2025 年一季度的六倍，并预计 2027 年内存会占超大规模云厂商资本开支的一半以上。这意味着算力的成本结构里，内存的权重在往上走。",
+   "对做生意的人是两件事：云厂商的单机成本抬高，涨价会晚一两个季度进到推理报价；模组与整机厂在长约里锁量，先拿到货的才有交付能力。观察点是 HBM 均价超过普通 DRAM 之后，谁的毛利先被挤。"
+  ],
+  "source": "TrendForce / 财联社 / SemiMedia",
+  "url": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
+  "repo": "",
+  "notes": [],
+  "refs": [
+   {
+    "t": "TrendForce，3Q26 全球 DRAM 营收环比 +24.5%，4Q 合约价预估（2026-12-01）",
+    "u": "https://www.trendforce.com/presscenter/news/20261201-13333.html"
+   },
+   {
+    "t": "财联社/新浪，三星 DRAM 四季度再涨 20%（2026-12-08）",
+    "u": "https://cj.sina.cn/articles/view/2868676035/aafc85c3019020dh8"
+   },
+   {
+    "t": "SemiMedia，Samsung reportedly raises Q4 DRAM contract prices by 20%（含 Deloitte、KB 预测）",
+    "u": "https://www.semimedia.cc/samsung-reportedly-raises-q4-dram-contract-prices-by-20/"
+   }
+  ],
+  "tags": [
+   "DRAM",
+   "HBM",
+   "涨价"
+  ],
+  "audio": ""
+ },
+ {
+  "id": "20261213-06",
+  "date": "2026-12-10",
+  "track": "软硬结合",
+  "domain": "商业",
+  "task": "商业_软硬结合",
+  "title": "395 美元的眼镜开卖，Gemini 有了随身入口",
+  "stand": "买断硬件、不卖订阅，难的是买回去有没有场景",
+  "body": [
+   "Gemini 终于有了一个不用掏手机的入口。12-10 谷歌与三星合作的智能眼镜在美国和韩国开卖，Warby Parker 系列 395 美元起，Gentle Monster 系列 449 到 489 美元。",
+   "30 款设计，无屏，整机 40 克左右，1200 万像素摄像头、3K 短视频，单次续航 9 小时，充电盒还能补 7 次；高通 AR1 芯片、Android XR；实时翻译支持 70 多种语言。",
+   "Engadget 的评测结论是「Gemini 目前最好的载体」，短板也具体：扬声器偏弱、第三方应用少、导航没调好、会误收周围对话。iPhone 要 6GB 内存、iOS 26.6 以上才能连。",
+   "卖法是硬件买断、没有订阅，渠道放在眼镜店与潮牌联名，试戴本身就是转化环节。这跟 Meta 靠 Ray-Ban 铺门店是同一条路，差别在于谷歌把助手做进了系统层。",
+   "这条值得记的是「软件被用了多少」这个老问题换了个壳。行业里线上渠道的退货率能到三成，说明主要失败方式不是买不起，而是买回去发现没有稳定场景。",
+   "观察点：翻译与视觉问答的日活占比，以及第二代会不会把显示加回来。无屏这一代解决的是重量和续航，不是信息密度。"
+  ],
+  "source": "Google 官方博客 / Engadget 评测 / IT之家",
+  "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/",
+  "repo": "",
+  "notes": [],
+  "refs": [
+   {
+    "t": "Google 官方博客，Intelligent eyewear collections with Gemini（开售日 12-10、款式与价格）",
+    "u": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/"
+   },
+   {
+    "t": "Google 产品页，Intelligent Eyewear 规格（12MP、9 小时、IPX4、兼容机型）",
+    "u": "https://glasses.google/"
+   },
+   {
+    "t": "IT之家/腾讯新闻，谷歌、三星合作智能眼镜登陆美韩市场：395 美元起（2026-12-10）",
+    "u": "http://news.qq.com/rain/a/20261210A0FRBV00"
+   }
+  ],
+  "tags": [
+   "AI眼镜",
+   "Gemini",
+   "硬件"
+  ],
+  "audio": ""
+ },
+ {
+  "id": "20261213-07",
+  "date": "2026-12-09",
+  "track": "事件",
+  "domain": "制度",
+  "task": "制度",
+  "title": "读新闻的 AI，要在法国交 3%",
+  "stand": "按收入抽成补给媒体，不是对利润征税",
+  "body": [
+   "AI 和媒体之间的分钱，法国先动了一刀。12-09 参议院以 188 对 123 通过 2027 年预算的一读版本，里面带着对「用新闻的 AI」征 3% 的修正案。",
+   "范围是搜索、社交、视频、通讯与通用 AI 服务在法国赚的钱，集团年收入超过 2500 万欧元才适用；AI 这类的税基包括广告、订阅、授权和 API 收费，付给媒体的钱可以扣掉。",
+   "从 2027 年 1 月 1 日起的收款算起，钱进国家预算，不直接分给报社。政府明确反对，理由是会和现有数字服务税叠加，且可能先伤到法国自己的公司。",
+   "程序上还没完：国民议会此前已否决预算，参议院这版要过两院联席会，随后大概率动用 49.3。这一条能不能留下来，取决于政府愿意保哪几条。",
+   "值得记的是思路变了。过去讨论的是对 AI 利润征税、给全民发钱，桑德斯那版 50% 股权税还停在提案，没有表决；这一条是按住收入抽成、定向补给内容生产方。",
+   "两条分配路径的差别很实在：一个按存量财富切，一次拿一半股权；一个按流量切，每笔收入抽一点。前者赌估值，后者赌规模。"
+  ],
+  "source": "Public Sénat / Sénat 文本 / PPC Land",
+  "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-senat-adopte-le-projet-de-loi-de-finances-apres-une-serie-de-modifications",
+  "repo": "",
+  "notes": [],
+  "refs": [
+   {
+    "t": "Public Sénat，Budget 2027：le Sénat adopte le PLF（188 对 123，2026-12-09）",
+    "u": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-senat-adopte-le-projet-de-loi-de-finances-apres-une-serie-de-modifications"
+   },
+   {
+    "t": "Sénat，Texte n°40 adopté le 9 décembre 2026（预算一读文本）",
+    "u": "https://www.senat.fr/leg/tas26-040.html"
+   },
+   {
+    "t": "PPC Land，3% tax on search, social and AI firms using news wins French Senate vote（修正案 I-3054 细节）",
+    "u": "https://ppc.land/3-tax-on-search-social-and-ai-firms-using-news-wins-french-senate-vote/"
+   }
+  ],
+  "tags": [
+   "AI税",
+   "媒体",
+   "法国"
+  ],
+  "audio": ""
+ }
+]

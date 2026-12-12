@@ -1,0 +1,182 @@
+[
+ {
+  "id": "20261213-08",
+  "date": "2026-12-11",
+  "track": "",
+  "domain": "大模型",
+  "task": "大模型",
+  "title": "26B 的开源小模型，靠循环层换深度",
+  "stand": "开源、可微调，是补齐不是独家",
+  "body": [
+   "开源小模型这条线又补上一个位置：Thinking Machines 放出 Inkling 2 Mini Base，约 264 亿参数，looped MoE 结构，Apache 2.0 许可。",
+   "做法不是把层数堆高，而是让同一批专家层循环复用多次：参数量不变，计算量按循环次数加。权重和推理代码都放到了 Hugging Face，微调走 Tinker，可以做 LoRA。",
+   "回答「只有它能做还是补齐」：是补齐。同尺寸的开源模型并不缺，它补的是「参数不算大、能自己微调、商用没有附加条款」这一档，没有任何一项能力是别家做不出来的。",
+   "它值得看的地方在路线而不是分数：循环结构把「深度」从参数预算里解耦出来，代价是训练更不稳、循环多了会失真。这给「小模型要不要靠层数换能力」提供了一个可复现的样本。",
+   "使用上的边界也很硬：26B 级别在单卡上只能量化跑，长上下文与批量推理仍要专业卡；Apache 2.0 是它相对同类最大的优势，拿去商用不用谈授权。"
+  ],
+  "source": "Hugging Face / Thinking Machines",
+  "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+  "repo": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+  "notes": [],
+  "refs": [
+   {
+    "t": "Hugging Face 模型卡：thinkingmachines/Inkling-2-Mini-Base（权重、许可、结构）",
+    "u": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base"
+   }
+  ],
+  "tags": [
+   "开源模型",
+   "MoE",
+   "微调"
+  ],
+  "audio": ""
+ },
+ {
+  "id": "20261213-09",
+  "date": "2026-12-11",
+  "track": "",
+  "domain": "大模型",
+  "task": "大模型",
+  "title": "开源实时数字人，一张图能播一整天",
+  "stand": "能跑 24 小时，但记不住前情",
+  "body": [
+   "数字人这条线第一次把「实时」和「开源」放在一起：商汤 12-11 开源 SenseNova Realita，权重与推理代码都放了出来。",
+   "做法是流式自回归：一张参考图加一段提示，模型按 17 帧一个块往外吐音视频，24fps 下每块约 0.7 秒，所以新的动作指令最快每 0.7 秒生效一次。",
+   "实测用 8 张 5090 在 768p 跑到约 25fps，4 张卡 544p 跑到 27.77fps，都过了实时线；单次初始化能连续生成超过 24 小时，官方称画面未漂移。",
+   "回答「只有它能做还是补齐」：是补齐，而且位置靠前。此前实时数字人基本是闭源商业方案，开源的多是离线渲染；它把实时交互框架也一起开了，企业侧另有实时视频交互 API。",
+   "最脆的环节是记忆。每个块只看参考图和最近几个块，这既是能跑一天的原因，也是它的上限：长期一致性靠「不漂移」维持，不是「记得住」。要做长剧情，得在外面自己管状态。",
+   "使用门槛：24fps 的代价是消费级多卡，不是单机；国产算力已适配昇腾、寒武纪等平台，这条对国内部署更实际。"
+  ],
+  "source": "商汤官方 / 机器之心",
+  "url": "https://www.sensetime.com/cn/news/sensenova-realita-open-source-api-20261211-1238",
+  "repo": "https://github.com/OpenSenseNova/SenseNova-Realita",
+  "notes": [],
+  "refs": [
+   {
+    "t": "商汤官方，SenseNova Realita 开源发布：边生成边换动作，单次生成可达 24 小时（含 5090 实测帧率）",
+    "u": "https://www.sensetime.com/cn/news/sensenova-realita-open-source-api-20261211-1238"
+   },
+   {
+    "t": "机器之心，商汤开源流式实时可交互数字人模型（17 帧块、0.7 秒换指令）",
+    "u": "https://jigou.jiqizhixin.com/articles/2026-12-11-15"
+   }
+  ],
+  "tags": [
+   "数字人",
+   "开源",
+   "实时生成"
+  ],
+  "audio": ""
+ },
+ {
+  "id": "20261213-10",
+  "date": "2026-12-10",
+  "track": "AI产品",
+  "domain": "AI产品",
+  "task": "AI产品",
+  "title": "转写降到两毛一小时，Google 又砍一刀",
+  "stand": "8 小时 Audio、93 种语言，免费层拿隐私换",
+  "body": [
+   "Google 12-10 发布 Gemini Transcribe 1 和 Transcribe Live 1，两个都是上一代的直接替换型号，动作只有一个：降价。",
+   "做什么：单次最多 8 小时音频，93 种语言，词级时间戳；15 分钟以内的录音能分出最多 8 个说话人；每次请求可带 1000 个自定义词，用来纠专有名词。入口是 Gemini API，也可以走 Gemini 应用。",
+   "收费：批量版每百万音频输入 token 1.25 美元、文本输出 7.5 美元，官方折算约 0.19 美元一小时，比上一代低约 37%；实时版约 0.38 美元一小时，低约 29%。免费层可用，但内容会被用于改进产品。",
+   "竞品是 Whisper 系自建和按分钟计费的云转写服务。优势是长音频一次吃完、价格低；劣势是刚上线没有 Batch、Flex 这类更便宜的慢速档，批量归档暂时没有更省的通道。",
+   "需求侧判断很直接：一小时两毛之后，「哪些录音值得转」这个问题基本消失，钱从转写转到存储、检索和人工校对。真正要比较的是错误率与校对成本，不是单价。",
+   "一个容易忽略的取舍：免费层便宜，代价是数据进训练。客户通话、医疗问诊这类内容，付费层那条「不用于改进产品」才是决策依据。"
+  ],
+  "source": "Google Gemini API 定价页 / OpenTools",
+  "url": "https://ai.google.dev/gemini-api/docs/pricing",
+  "repo": "",
+  "notes": [],
+  "refs": [
+   {
+    "t": "Google，Gemini API 价格页（Transcribe 1 / Transcribe Live 1 单价与折算）",
+    "u": "https://ai.google.dev/gemini-api/docs/pricing"
+   },
+   {
+    "t": "OpenTools，Google ships Gemini Transcribe 1 and Transcribe Live 1（8 小时、93 语言、迁移说明）",
+    "u": "https://opentools.ai/news/gemini-transcribe-1-live-1-pricing-limits-api-migration-guide"
+   }
+  ],
+  "tags": [
+   "语音转写",
+   "API",
+   "定价"
+  ],
+  "audio": ""
+ },
+ {
+  "id": "20261213-11",
+  "date": "2026-12-04",
+  "track": "",
+  "domain": "科技",
+  "task": "科技",
+  "title": "三星把光引擎压进 4nm 封装，224Gbps",
+  "stand": "3.85 pJ/bit，竞赛对手已经量产",
+  "body": [
+   "三星 12-04 演示了第一个把光和电装进同一个封装的光引擎：4nm FinFET 的电芯片，300mm 硅光的光芯片，用热压键合压在一起，7 个通道各 32Gbps，合计 224Gbps，能效 3.85 pJ/bit。12-14 在 IEDM 正式宣读。",
+   "跟之前比，变化在「光走多近」。现在 AI 机柜里，芯片的电信号要先走铜线到板边，再进可插拔光模块；速率上去后铜线衰减，只能加均衡和放大器，功耗与热量都涨。CPO 把光引擎搬到芯片旁边，这段铜线基本被删掉。",
+   "为什么算重大，要给判断基准：一看能不能量产，二看 pJ/bit。台积电的 COUPE 已经量产，长电的 3.2T 光引擎已向三家客户出货、6.4T 在联合开发。这说明赛道已经在工程化，三星这次是把自己补进竞争者名单，不是开新赛道。",
+   "对行业的影响分两层：交换机与加速器的封装，会变成光引擎厂的生意，可插拔模块的份额被长期挤压；对云厂商，能效每降一点，单机柜能塞的卡就多一点。",
+   "产业链传导是往上下游各走一步：上游是 300mm 硅光晶圆、热压/混合键合设备、外置激光器；下游是 2027 年推出、2028 年上混合铜键合提密度、2029 年做 turnkey 供应。",
+   "真正的门槛不在演示：良率、长期可靠性、以及能不能进客户的系统集成。演示到量产还隔着两代工艺，这条要等 2027 的产品出来才算数。"
+  ],
+  "source": "Advanced Packaging News / SamMobile",
+  "url": "https://www.advancedpackaging.news/article/126045/Samsung_demonstrates_4nm_optical_engine",
+  "repo": "",
+  "notes": [],
+  "refs": [
+   {
+    "t": "Advanced Packaging News，Samsung demonstrates 4nm optical engine（224Gbps、3.85pJ/bit、IEDM 12-14）",
+    "u": "https://www.advancedpackaging.news/article/126045/Samsung_demonstrates_4nm_optical_engine"
+   },
+   {
+    "t": "SamMobile，Samsung develops 4nm optical engine（EIC/PIC/键合三段结构与路线图）",
+    "u": "https://www.sammobile.com/news/samsung-develops-4nm-optical-engine-ai-data-centers-faster-efficient/"
+   },
+   {
+    "t": "Cloud News，JCET XDIPE 3.2T 光引擎已出货三家客户、6.4T 联合开发（对照基准）",
+    "u": "https://cloudnews.tech/jcet-xdipe-cpo-optical-engines-3-2t-tsmc-coupe/"
+   }
+  ],
+  "tags": [
+   "CPO",
+   "硅光",
+   "封装"
+  ],
+  "audio": ""
+ },
+ {
+  "id": "20261213-12",
+  "date": "2026-12-04",
+  "track": "",
+  "domain": "广告",
+  "task": "广告情报",
+  "title": "关键词广告进了 AI 答案页，还看不到数据",
+  "stand": "自动参与、不能单开关，报表仍是糊涂账",
+  "body": [
+   "12-04 起，Google 确认 exact 与 phrase 匹配的关键词可以投进 AI Overviews 和 AI Mode。广告出现在答案页里，不再是搜索结果的专利。",
+   "范围有限：只对「明确商业意图」的查询放开，先做英文的 12 个市场；现有广告系列自动参与，广告主不能单独开关，也拿不到这块流量的单独报表。",
+   "这意味着匹配的对象从「页面」变成「答案」：同一个关键词的展示位置多了几个，但归因更难——点击可能来自生成式答案旁边的位置，报表里仍算在同一个 campaign 里。",
+   "能做的动作是隔离而不是猜：把品牌词与高商业意图词单独分组，按位置观察转化差异；如果 CPA 突然变了，先怀疑流量结构，再怀疑出价。",
+   "为什么值得单独记：这是搜索广告十年里第一次出现「新增库存不进报表」的情况。预算不会因此变多，但分配会变。",
+   "观察点两个：Google 什么时候给这块单独的报表维度；「自动参与」会不会变成事实上的强制投放。"
+  ],
+  "source": "RunwayFive / Google Ads 帮助",
+  "url": "https://runwayfive.com/digital-ads-news/google-ads-exact-phrase-match-ai-overviews/",
+  "repo": "",
+  "notes": [],
+  "refs": [
+   {
+    "t": "RunwayFive，Google Ads：exact / phrase match 关键词进入 AI Overviews 与 AI Mode（12-04 生效）",
+    "u": "https://runwayfive.com/digital-ads-news/google-ads-exact-phrase-match-ai-overviews/"
+   }
+  ],
+  "tags": [
+   "Google Ads",
+   "AI Overviews",
+   "投放"
+  ],
+  "audio": ""
+ }
+]
