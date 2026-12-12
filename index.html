@@ -516,6 +516,8 @@ body.mod-radar .bar{background:rgba(251,250,247,.94)}
 .read-fold-head:hover{background:var(--soft)}
 .read-fold:not(.open) .read-fold-body{display:none}
 .read-fold-body{padding-top:14px}
+#storeNote{padding:7px 18px;font-size:12px;color:var(--ink-3);background:#FBF8F1;border-bottom:1px solid var(--line);text-align:center}
+#storeNote a{color:var(--unread);text-decoration:none;margin-left:6px}
 </style>
 </head>
 <body>
@@ -596,8 +598,30 @@ const WINDOW_DAYS = 7;
 let filter = "全部", trackFilter = "全部";
 let readOpen = false;
 const readKey = "intel_read_v5", briefKey = "intel_brief_closed";
-let readSet = (()=>{ try{ return new Set(JSON.parse(localStorage.getItem(readKey)||"[]")); }catch(e){ return new Set(); } })();
-const saveRead = ()=>{ try{ localStorage.setItem(readKey, JSON.stringify([...readSet])); }catch(e){} };
+/* 已读：localStorage 为主，cookie 兜底；两处取并集读取，任何一路都不会覆盖已有的已读 */
+function readLoad(){
+  let out = [];
+  const add = s => { try{ if(s){ const a = JSON.parse(s); if(Array.isArray(a)) out = out.concat(a); } }catch(e){} };
+  try{ add(localStorage.getItem(readKey)); }catch(e){}
+  try{ const m = document.cookie.match(new RegExp("(?:^|; )" + readKey + "=([^;]*)")); add(m ? decodeURIComponent(m[1]) : null); }catch(e){}
+  return new Set(out);
+}
+let readSet = readLoad();
+let storeOK = (()=>{ try{ localStorage.setItem("__probe","1"); localStorage.removeItem("__probe"); return true; }catch(e){ return false; } })();
+const saveRead = ()=>{
+  const v = JSON.stringify([...readSet]);
+  try{ localStorage.setItem(readKey, v); }catch(e){ storeOK = false; }
+  try{ document.cookie = readKey + "=" + encodeURIComponent(v) + ";path=/;max-age=31536000;SameSite=Lax"; }catch(e){}
+  noteStore();
+};
+/* 存储不可用或本地文件打开时，顶部一行细提示，不打断阅读 */
+function noteStore(){
+  if(storeOK || document.getElementById("storeNote")) return;
+  const d = document.createElement("div");
+  d.id = "storeNote";
+  d.innerHTML = '当前浏览器不允许保存已读记录　<a href="https://cyh-end.github.io/zixun/">改用线上版打开 →</a>';
+  document.body.insertBefore(d, document.body.firstChild);
+}
 let briefClosed = (()=>{ try{ return localStorage.getItem(briefKey)==="1"; }catch(e){ return false; } })();
 let openSet = new Set();
 
@@ -755,11 +779,13 @@ function cardHTML(c){
   </article>`;
 }
 
-function markRead(el){
-  if(readSet.has(el.dataset.id)) return;
-  readSet.add(el.dataset.id); saveRead();
-  el.classList.add("is-read");
+function markReadId(id){
+  if(!id || readSet.has(id)) return;
+  readSet.add(id); saveRead();
+  const el = document.querySelector('.story[data-id="' + id + '"]');
+  if(el) el.classList.add("is-read");
 }
+function markRead(el){ markReadId(el.dataset.id); }
 
 /* ---------- 播放 ---------- */
 function startFrom(id){
@@ -780,7 +806,7 @@ function playAt(i){
   const item = queue[i];
   player.src = item.src;
   player.play().catch(()=>{});
-  if(item.t === "card") curId = item.id;
+  if(item.t === "card"){ curId = item.id; markReadId(item.id); }
   syncPlayState();
   player.onended = ()=> playAt(qi + 1);
 }
@@ -922,6 +948,7 @@ function render(){
   });
 }
 
+noteStore();
 player.addEventListener("pause", ()=>{ if(curId) syncPlayState(); });
 player.addEventListener("play", ()=>{ syncPlayState(); });
 
