@@ -24,6 +24,19 @@ def run(desc, cmd):
         raise SystemExit(f"✗ {desc} 失败（exit {r.returncode}）")
 
 
+def ensure_watch():
+    """每天第一次入库前自动跑一次论文观察池；失败只提示，不阻断流程。"""
+    import datetime, os.path
+    today = datetime.date.today().strftime("%Y%m%d")
+    pool = os.path.join(ROOT, "data", "watch", f"{today}_papers.json")
+    if os.path.exists(pool):
+        return
+    print("\n▶ 论文观察池（当日首次）")
+    r = subprocess.run([PY, "tools/paper_watch.py"], cwd=ROOT)
+    if r.returncode != 0:
+        print("⚠ 论文观察池抓取失败，已跳过（不影响出稿）")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--file", required=True, help="任务产出的 JSON（数组或 {cards:[]}）")
@@ -31,6 +44,7 @@ def main():
     ap.add_argument("--skip-audio", action="store_true", help="跳过音频生成（调试用）")
     a = ap.parse_args()
 
+    ensure_watch()
     if not os.path.exists(a.file):
         raise SystemExit(f"✗ 找不到 {a.file}")
 
