@@ -66,14 +66,20 @@ def normalize(raw, task):
             raise ValueError(f'{raw["id"]} 制度条目 track 必须是 事件/指标')
     elif track:
         raise ValueError(f'{raw["id"]} 只有投资/商业/制度条目能带 track，当前 domain={raw["domain"]}')
+    title = raw["title"].strip()
+    stand = raw.get("stand", "").strip()
+    if len(title) > 24:
+        print(f'⚠ {raw["id"]} 标题 {len(title)} 字，超过 24 字上限（规范见 02_写作规范 §1）')
+    if len(stand) > 300:
+        print(f'⚠ {raw["id"]} 摘要 {len(stand)} 字，超过 300 字上限（规范见 02_写作规范 §2）')
     return {
         "id": raw["id"],
         "date": raw["date"],
         "track": track,
         "domain": raw["domain"],
         "task": task or raw.get("task", ""),
-        "title": raw["title"].strip(),
-        "stand": raw.get("stand", "").strip(),
+        "title": title,
+        "stand": stand,
         "body": [p.strip() for p in raw["body"] if p.strip()],
         "source": raw.get("source", ""),
         "url": raw.get("url", ""),

@@ -122,6 +122,14 @@ body{background:var(--paper);color:var(--ink);
 .body p:last-child{margin-bottom:0}
 .story:not(.open) .body{display:none}
 .story.open .body{display:block;mask-image:none;-webkit-mask-image:none}
+.srcs{margin-top:20px;border-top:1px dashed var(--rule);padding-top:12px}
+.srcs-h{background:none;border:none;padding:0;display:flex;gap:8px;align-items:baseline;cursor:pointer;
+  font-family:inherit;font-size:11px;color:var(--ink-4);letter-spacing:.08em}
+.srcs-c{font-size:10.5px;color:var(--ink-3);border-bottom:1px solid var(--rule)}
+.srcs-body{display:none;margin:9px 0 0;padding:0;list-style:none}
+.srcs.open .srcs-body{display:block}
+.srcs-body li{font-size:12px;line-height:1.9}
+.srcs-body a{color:var(--ink-3);text-decoration:none;border-bottom:1px solid var(--rule)}
 .ntab{margin-top:18px;padding-top:13px;border-top:1px dashed var(--rule);display:none}
 .story.open .ntab{display:block}
 .notes{margin-bottom:2px}
@@ -478,6 +486,19 @@ function notesHTML(c){
   return `<div class="ntab">${n}${r}</div>`;
 }
 
+/* 来源默认折叠在正文末尾，展开才看见链接 */
+function refsHTML(c){
+  const items=[];
+  if(c.url) items.push({t:"原文", u:c.url});
+  (c.refs||[]).forEach(r=>{ if(r && r.u && r.u!==c.url) items.push({t:r.t||"参考", u:r.u}); });
+  (c.notes||[]).forEach(n=>{ if(n && n.url && !items.some(i=>i.u===n.url)) items.push({t:n.k?("注释 "+n.k):"数据", u:n.url}); });
+  if(!items.length) return "";
+  return `<div class="srcs">
+    <button class="srcs-h" type="button">依据与来源 · ${items.length} 条<span class="srcs-c">展开</span></button>
+    <ul class="srcs-body">${items.map(i=>`<li><a href="${esc(i.u)}" target="_blank" rel="noopener">${esc(i.t)} →</a></li>`).join("")}</ul>
+  </div>`;
+}
+
 function cardHTML(c){
   const read = readSet.has(c.id);
   const playing = curId === c.id && !player.paused;
@@ -492,7 +513,7 @@ function cardHTML(c){
     </div>
     <h2 class="t-title">${esc(c.title)}</h2>
     <p class="stand">${esc(c.stand)}</p>
-    <div class="body">${bodyHTML(c)}</div>
+    <div class="body">${bodyHTML(c)}${refsHTML(c)}</div>
     ${notesHTML(c)}
     <div class="foot">
       ${(c.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}
@@ -665,6 +686,15 @@ function render(){
       } else {
         openSet.add(id); el.classList.add("open");
       }
+    });
+  });
+
+  document.querySelectorAll(".srcs-h").forEach(btn=>{
+    btn.addEventListener("click", e=>{
+      e.stopPropagation(); e.preventDefault();
+      const box = btn.closest(".srcs");
+      const on = box.classList.toggle("open");
+      btn.querySelector(".srcs-c").textContent = on ? "收起" : "展开";
     });
   });
 
