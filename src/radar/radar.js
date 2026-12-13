@@ -38,7 +38,23 @@ try {
   state.marks = raw.marks || {};
   state.note = raw.note || {};
 } catch (e) {}
-function saveState() { localStorage.setItem(STORE_KEY, JSON.stringify({ marks: state.marks, note: state.note })); }
+
+/* 已读：localStorage 为主、cookie 兜底，读取取并集；写入只动单个 id，不清表 */
+const READ_CK = "radar_read_v1";
+function cookieReadIds() {
+  try {
+    const m = document.cookie.match(new RegExp("(?:^|; )" + READ_CK + "=([^;]*)"));
+    return m ? (JSON.parse(decodeURIComponent(m[1])) || []) : [];
+  } catch (e) { return []; }
+}
+function saveCookieRead() {
+  try {
+    const ids = Object.keys(state.marks).filter(k => state.marks[k].read);
+    document.cookie = READ_CK + "=" + encodeURIComponent(JSON.stringify(ids)) + ";path=/;max-age=31536000;SameSite=Lax";
+  } catch (e) {}
+}
+cookieReadIds().forEach(id => { state.marks[id] = Object.assign({}, state.marks[id] || {}, { read: true }); });
+function saveState() { localStorage.setItem(STORE_KEY, JSON.stringify({ marks: state.marks, note: state.note })); saveCookieRead(); }
 function markOf(id) { return state.marks[id] || {}; }
 function setMark(id, patch) { state.marks[id] = Object.assign({}, markOf(id), patch); saveState(); render(); }
 function setNote(id, text) { state.note[id] = text; saveState(); }
@@ -187,6 +203,20 @@ function group(label, options, current, key, extra) {
 /* =====================================================================
  * 渲染：列表
  * ===================================================================== */
+/* 列表头部：未读/共 + 全部标为已读（作用于当前筛选可见的条目） */
+let markAllIds = [];
+function setReadHint(hint, base, list) {
+  const unread = list.filter(x => !markOf(x.id).read).length;
+  markAllIds = list.map(x => x.id);
+  hint.innerHTML = `${base}<span class="read-count">未读 ${unread} / 共 ${list.length}</span><button class="read-all" id="markAllBtn">全部标为已读</button>`;
+  const btn = document.getElementById("markAllBtn");
+  if (btn) btn.onclick = () => {
+    if (!confirm(`把当前 ${markAllIds.length} 条全部标为已读？`)) return;
+    markAllIds.forEach(id => { state.marks[id] = Object.assign({}, state.marks[id] || {}, { read: true }); });
+    saveState(); render();
+  };
+}
+
 function render() {
   renderFilterBar();
   const grid = document.getElementById("rGrid");
@@ -195,27 +225,32 @@ function render() {
 
   if (currentView === "products") {
     const nNew = state.products.filter(p => (p.tier || "hot") === "new").length;
-    hint.textContent = `共 ${state.products.length} 款（热门精选 ${state.products.length - nNew} / 最新新锐 ${nNew}）。排序：置顶 → 有热议未读更新 → 未体验 → 已体验下沉。`;
+    const base = `共 ${state.products.length} 款（热门精选 ${state.products.length - nNew} / 最新新锐 ${nNew}）。排序：置顶 → 有热议未读更新 → 未体验 → 已体验下沉。`;
     const list = sortProducts(filterProducts(state.products));
+    setReadHint(hint, base, list);
     grid.innerHTML = list.length ? foldList("products", list, productCard) : emptyHtml();
     bindFolds(); bindProductCards();
   } else if (currentView === "guides") {
-    hint.textContent = "排序：喜欢 → 收藏 → 未读 → 公开免登录优先；已读下沉。";
+    const base = "排序：喜欢 → 收藏 → 未读 → 公开免登录优先；已读下沉。";
     const list = sortGuides(filterGuides(state.guides));
+    setReadHint(hint, base, list);
     grid.innerHTML = list.length ? foldList("guides", list, guideCard) : emptyHtml();
     bindFolds(); bindGuideCards();
   } else if (currentView === "ideas") {
-    hint.textContent = "排序：收藏 → 未读 → 已读下沉；每条都带多平台信源，点开看完整论证。";
+    const base = "排序：收藏 → 未读 → 已读下沉；每条都带多平台信源，点开看完整论证。";
     const list = sortIdeas(filterIdeas(state.ideas));
+    setReadHint(hint, base, list);
     grid.innerHTML = list.length ? foldList("ideas", list, ideaCard) : emptyHtml();
     bindFolds(); bindIdeaCards();
   } else if (currentView === "tech") {
-    hint.textContent = "排序：置顶 → 收藏/喜欢 → 未读 → 已读下沉。每条都从日常在用的功能讲起，先讲现象，再讲原理，末尾附原文可点开。";
+    const base = "排序：置顶 → 收藏/喜欢 → 未读 → 已读下沉。每条都从日常在用的功能讲起，先讲现象，再讲原理，末尾附原文可点开。";
     const list = sortTech(filterTech(state.tech));
+    setReadHint(hint, base, list);
     grid.innerHTML = list.length ? foldList("tech", list, techCard) : emptyHtml();
     bindFolds(); bindTechCards();
   } else {
     hint.textContent = "聚合视图：仅展示你点过喜欢或收藏的条目。";
+    markAllIds = [];
     const fp = state.products.filter(p => { const m = markOf(p.id); return m.like || m.star; });
     const fg = state.guides.filter(g => { const m = markOf(g.id); return m.like || m.star; });
     const fi = state.ideas.filter(x => { const m = markOf(x.id); return m.like || m.star; });
@@ -276,6 +311,12 @@ function meterRow(p){
     </div>`;
 }
 
+/* 卡片右上角的阅读状态：未读可一键标已读，已读点一下退回未读 */
+function readChip(m, cls) {
+  return m.read
+    ? `<span class="tag lock read-badge${cls || ""}" data-act="unread" title="点一下回到未读">已读</span>`
+    : `<span class="tag read-tog${cls || ""}" data-act="read" title="标为已读">未读</span>`;
+}
 function productCard(p) {
   const m = markOf(p.id);
   const hasBadge = p.updates.some(u => u.hot && !m.readUpdate && String(u.time) >= "2026-09");
@@ -288,7 +329,7 @@ function productCard(p) {
     <div class="card-topline">
       ${hasBadge ? `<span class="badge-dot rb-static" title="有未读热议更新"></span>` : ""}
       ${meterRow(p)}
-      ${m.read ? `<span class="tag lock read-badge rb-static" data-act="unread" title="点一下回到未读">已读</span>` : ""}
+      ${readChip(m, " rb-static")}
     </div>
     <div class="card-top">
       ${logoHtml(p, "logo-box")}
@@ -316,7 +357,7 @@ function guideCard(g) {
     : `<div class="cover cover-text"><span class="cover-topic">${GUIDE_TOPIC_LABEL[g.topic]}</span><span class="cover-mark">AI</span></div>`;
   return `
   <div class="card guide-card" data-id="${g.id}">
-    ${m.read ? `<span class="tag lock read-badge" data-act="unread" title="点一下回到未读">已读</span>` : ""}
+    ${readChip(m)}
     ${cover}
     <div class="card-title">${g.title}</div>
     <div class="card-blurb">${g.intro || g.summary}</div>
@@ -335,8 +376,8 @@ function guideCard(g) {
 function bindProductCards() {
   document.querySelectorAll('.card[data-type="product"]').forEach(card => {
     const id = card.dataset.id;
-    card.onclick = (e) => { if (!e.target.closest("button") && !e.target.closest(".read-badge")) goDetail(id); };
-    card.querySelectorAll("button, .read-badge").forEach(btn => {
+    card.onclick = (e) => { if (!e.target.closest("button") && !e.target.closest(".read-badge") && !e.target.closest(".read-tog")) goDetail(id); };
+    card.querySelectorAll("button, .read-badge, .read-tog").forEach(btn => {
       btn.onclick = (e) => {
         e.stopPropagation();
         const act = btn.dataset.act;
@@ -346,6 +387,7 @@ function bindProductCards() {
         else if (act === "tried") setMark(id, { tried: !markOf(id).tried });
         else if (act === "detail") goDetail(id);
         else if (act === "unread") setMark(id, { read: false });
+        else if (act === "read") setMark(id, { read: true });
       };
     });
   });
@@ -354,19 +396,20 @@ function bindGuideCards() {
   document.querySelectorAll('.card[data-id]').forEach(card => {
     if (card.dataset.type === "product" || card.dataset.type === "idea" || card.dataset.type === "tech") return;
     const id = card.dataset.id;
-    card.querySelectorAll("button, .read-badge").forEach(btn => {
+    card.querySelectorAll("button, .read-badge, .read-tog").forEach(btn => {
       btn.onclick = (e) => {
         e.stopPropagation();
         const act = btn.dataset.act;
         if (act === "like") setMark(id, { like: !markOf(id).like });
         else if (act === "star") setMark(id, { star: !markOf(id).star });
         else if (act === "unread") setMark(id, { read: false });
+        else if (act === "read") setMark(id, { read: true });
         else if (act === "open") { setMark(id, { read: true }); openGuide(id); }
       };
     });
     const link = card.querySelector(".guide-open");
     if (link) card.onclick = (e) => {
-      if (e.target.closest("button") || e.target.closest("a") || e.target.closest(".read-badge")) return;
+      if (e.target.closest("button") || e.target.closest("a") || e.target.closest(".read-badge") || e.target.closest(".read-tog")) return;
       openGuide(id);
     };
   });
@@ -406,7 +449,7 @@ function ideaCard(x) {
   return `
   <div class="card idea-card" data-id="${x.id}" data-type="idea">
     ${m.pin ? `<span class="pin-flag">📌 置顶</span>` : ""}
-    ${m.read ? `<span class="tag lock read-badge" data-act="unread" title="点一下回到未读">已读</span>` : ""}
+    ${readChip(m)}
     <div class="idea-title">${x.title}</div>
     <div class="idea-hook">${x.hook}</div>
     <div class="idea-brief">${x.heat} · ${x.stage}</div>
@@ -422,8 +465,8 @@ function ideaCard(x) {
 function bindIdeaCards() {
   document.querySelectorAll('.card[data-type="idea"]').forEach(card => {
     const id = card.dataset.id;
-    card.onclick = (e) => { if (!e.target.closest("button") && !e.target.closest(".read-badge")) goIdea(id); };
-    card.querySelectorAll("button, .read-badge").forEach(btn => {
+    card.onclick = (e) => { if (!e.target.closest("button") && !e.target.closest(".read-badge") && !e.target.closest(".read-tog")) goIdea(id); };
+    card.querySelectorAll("button, .read-badge, .read-tog").forEach(btn => {
       btn.onclick = (e) => {
         e.stopPropagation();
         const act = btn.dataset.act;
@@ -496,7 +539,7 @@ function techCard(x) {
   return `
   <div class="card tech-card" data-id="${x.id}" data-type="tech">
     ${m.pin ? `<span class="pin-flag">📌 置顶</span>` : ""}
-    ${m.read ? `<span class="tag lock read-badge" data-act="unread" title="点一下回到未读">已读</span>` : ""}
+    ${readChip(m)}
     <div class="tech-meta"><span class="dot-domain">${TECH_DOMAIN_LABEL[x.domain]}</span><span>${x.product}</span></div>
     <div class="tech-title">${x.title}</div>
     <div class="tech-hook">${x.hook}</div>
@@ -512,8 +555,8 @@ function techCard(x) {
 function bindTechCards() {
   document.querySelectorAll('.card[data-type="tech"]').forEach(card => {
     const id = card.dataset.id;
-    card.onclick = (e) => { if (!e.target.closest("button") && !e.target.closest(".read-badge")) goTech(id); };
-    card.querySelectorAll("button, .read-badge").forEach(btn => {
+    card.onclick = (e) => { if (!e.target.closest("button") && !e.target.closest(".read-badge") && !e.target.closest(".read-tog")) goTech(id); };
+    card.querySelectorAll("button, .read-badge, .read-tog").forEach(btn => {
       btn.onclick = (e) => {
         e.stopPropagation();
         const act = btn.dataset.act;
@@ -521,6 +564,7 @@ function bindTechCards() {
         else if (act === "like") setMark(id, { like: !markOf(id).like });
         else if (act === "star") setMark(id, { star: !markOf(id).star });
         else if (act === "unread") setMark(id, { read: false });
+        else if (act === "read") setMark(id, { read: true });
         else if (act === "detail") goTech(id);
       };
     });

@@ -28,6 +28,16 @@
   #radarApp .tag-cluster{ display: flex; flex-wrap: wrap; gap: 4px; justify-content: flex-end; max-width: 100%; padding-right: 12px; }
   #radarApp .tag-cluster .tag{ font-size: 9.5px; padding: 1.5px 6px; border-radius: 5px; }
   /* 已读角标：默认收起，点一下回到未读 */
+
+  /* 手动标注已读：未读可点标已读，已读可点退回 */
+  #radarApp .read-tog{ position: absolute; top: 10px; right: 10px; z-index: 4; cursor: pointer;
+    border: 1px solid var(--line); background: #fff; color: var(--ink-3); font-weight: 500; }
+  #radarApp .read-tog:hover{ color: var(--ink-1); border-color: var(--ink-4); }
+  #radarApp .read-tog.rb-static{ position: static; }
+  #radarApp .read-count{ margin-left: 10px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+  #radarApp .read-all{ margin-left: 8px; font-size: 11px; padding: 2px 8px; border-radius: 5px;
+    border: 1px solid var(--line); background: #fff; color: var(--ink-2); cursor: pointer; font-family: inherit; }
+  #radarApp .read-all:hover{ background: var(--soft); }
   #radarApp .read-badge{ position: absolute; top: 10px; right: 10px; z-index: 4; cursor: pointer; }
   #radarApp .read-badge:hover{ background: #e5e7eb; }
   #radarApp .card .badge-dot{ right: 14px; }
