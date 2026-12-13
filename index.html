@@ -101,6 +101,17 @@ body{background:var(--paper);color:var(--ink);
 .grp-line{flex:1;height:1px;background:var(--rule);transform:translateY(-3px)}
 .grp.read-grp{padding-top:34px}
 .grp.read-grp .grp-t{color:var(--ink-4)}
+/* 手动已读切换：未读带描边（可点），已读浅底（状态） */
+.rd-tog{margin-left:auto;flex:none;font-family:inherit;font-size:10px;line-height:1.6;
+  padding:1.5px 7px;border-radius:6px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-3);cursor:pointer;transition:color .15s,border-color .15s,background .15s}
+.rd-tog:hover{color:var(--ink);border-color:var(--ink-4)}
+.rd-tog.on{background:var(--soft);border-color:transparent;color:var(--ink-4)}
+.rd-tog.on:hover{color:var(--ink-2)}
+.grp-all{font-family:inherit;font-size:10px;padding:1.5px 8px;border-radius:6px;cursor:pointer;
+  border:1px solid var(--line);background:#fff;color:var(--ink-3);transform:translateY(-1px)}
+.grp-all:hover{color:var(--ink);border-color:var(--ink-4)}
+
 
 /* 资讯条 */
 .story{padding:22px 0 20px;border-bottom:1px solid var(--rule);cursor:pointer;
@@ -816,6 +827,7 @@ function cardHTML(c){
       <span class="k-sep"></span>
       <span class="k-meta">${md(pk(c))}　${esc(c.source)}</span>
       ${(c.domain==="大模型"||c.domain==="科技") && srcBadge(c) ? `<a class="k-badge ${srcBadge(c).s}" href="${esc(srcBadge(c).u)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${srcBadge(c).l}</a>` : ""}
+      <button class="rd-tog${read?" on":""}" type="button" data-rd="${c.id}" title="${read?"点一下标为未读":"点一下标为已读"}">${read?"已读":"未读"}</button>
     </div>
     <h2 class="t-title">${esc(c.title)}</h2>
     <p class="stand">${esc(c.stand)}</p>
@@ -836,6 +848,12 @@ function markReadId(id){
   if(el) el.classList.add("is-read");
 }
 function markRead(el){ markReadId(el.dataset.id); }
+/* 手动切换已读：改完立刻重排（点已读 -> 直接落进已读折叠块） */
+function toggleRead(id, val){
+  if(!id) return;
+  if(val) readSet.add(id); else readSet.delete(id);
+  saveRead(); render();
+}
 
 /* ---------- 播放 ---------- */
 function startFrom(id){
@@ -961,7 +979,7 @@ function render(){
   if(!pool.length){
     h += `<div class="empty">最近 7 天这个分类还没有内容</div>`;
   } else {
-    h += `<div class="grp"><span class="grp-t">未读</span><span class="grp-n">${unread.length} 条</span><span class="grp-line"></span></div>`;
+    h += `<div class="grp"><span class="grp-t">未读</span><span class="grp-n">${unread.length} 条</span><span class="grp-line"></span>${unread.length?`<button class="grp-all" id="markAllRead" type="button">全部标为已读</button>`:""}</div>`;
     h += unread.length ? byDay(unread) : `<div class="empty" style="padding:26px 0">都看完了</div>`;
     if(read.length){
       h += `<div class="read-fold${readOpen ? " open" : ""}">
@@ -978,12 +996,26 @@ function render(){
   document.getElementById("list").innerHTML = h;
   const foldBtn = document.getElementById("readFoldBtn");
   if(foldBtn) foldBtn.onclick = ()=>{ readOpen = !readOpen; render(); };
+  const allBtn = document.getElementById("markAllRead");
+  if(allBtn) allBtn.onclick = ()=>{
+    if(!unread.length) return;
+    if(!confirm(`把当前 ${unread.length} 条未读全部标为已读？`)) return;
+    unread.forEach(c=>readSet.add(c.id));
+    saveRead(); render();
+  };
+  document.querySelectorAll(".rd-tog").forEach(btn=>{
+    btn.addEventListener("click", e=>{
+      e.stopPropagation(); e.preventDefault();
+      const id = btn.dataset.rd;
+      toggleRead(id, !readSet.has(id));
+    });
+  });
   document.getElementById("syncTxt").textContent = "同步 " + DATA.updated.slice(5);
   renderBrief();
 
   document.querySelectorAll(".story").forEach(el=>{
     el.addEventListener("click", e=>{
-      if(e.target.closest(".play") || e.target.closest("a")) return;
+      if(e.target.closest(".play") || e.target.closest("a") || e.target.closest(".rd-tog")) return;
       const id = el.dataset.id;
       markRead(el);
       if(openSet.has(id)){
