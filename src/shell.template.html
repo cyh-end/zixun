@@ -92,6 +92,9 @@ body{background:var(--paper);color:var(--ink);
 .audio-note{font-size:10.5px;color:var(--ink-4);letter-spacing:.04em}
 
 /* ===== 分组 ===== */
+.daybar{display:flex;align-items:center;gap:10px;margin:20px 0 2px}
+.daybar-t{font-size:10.5px;letter-spacing:.13em;color:var(--ink-3);white-space:nowrap}
+.daybar-line{flex:1;height:1px;background:var(--rule)}
 .grp{display:flex;align-items:baseline;gap:9px;padding:26px 0 2px}
 .grp-t{font-size:11px;letter-spacing:.16em;color:var(--ink-3);font-weight:500}
 .grp-n{font-size:10.5px;color:var(--ink-4)}
@@ -353,11 +356,13 @@ let queue = [], qi = -1, curId = null;
 function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
 const md = d => d.slice(5);
 
+/* 排序与窗口一律按更新日期 pdate（入库那天），不看正文事件日期 */
+const pk = c => c.pdate || (c.created||"").slice(0,10) || c.date;
 function inWindow(){
-  const pool = DATA.cards.slice().sort((a,b)=> a.date < b.date ? 1 : -1);
-  const base = new Date(pool[0].date + "T00:00:00");
+  const pool = DATA.cards.slice().sort((a,b)=> pk(a) < pk(b) ? 1 : pk(a) > pk(b) ? -1 : (a.id<b.id?-1:1));
+  const base = new Date(pk(pool[0]) + "T00:00:00");
   return pool.filter(c=>{
-    const t = new Date(c.date + "T00:00:00");
+    const t = new Date(pk(c) + "T00:00:00");
     return Math.round((base - t)/86400000) < WINDOW_DAYS;
   });
 }
@@ -367,8 +372,7 @@ function currentPool(){
   let pool = inWindow().filter(c=> filter==="全部" || c.domain===filter);
   if(TRACKED.includes(filter)){
     if(trackFilter!=="全部") pool = pool.filter(c=> matchTrack(c, trackFilter));
-    pool = pool.slice().sort((a,b)=>(TORDER[a.track]??9)-(TORDER[b.track]??9)
-      || (a.date<b.date?1:a.date>b.date?-1:0));
+    pool = pool.slice().sort((a,b)=> pk(a)<pk(b)?1:pk(a)>pk(b)?-1:(a.id<b.id?-1:1));
   }
   return pool;
 }
@@ -486,7 +490,7 @@ function cardHTML(c){
     <div class="kicker">
       <span class="k-domain">${esc(c.domain)}${c.track?` · ${esc(c.track)}`:""}</span>
       <span class="k-sep"></span>
-      <span class="k-meta">${md(c.date)}　${esc(c.source)}</span>
+      <span class="k-meta">${md(pk(c))}　${esc(c.source)}</span>
     </div>
     <h2 class="t-title">${esc(c.title)}</h2>
     <p class="stand">${esc(c.stand)}</p>
@@ -606,6 +610,21 @@ function questionModule(){
   </section>`;
 }
 
+/* 同一天用一条分隔线隔开，写明几月几日周几与当天条数 */
+function daybar(d,n){
+  const t=new Date(d+"T00:00:00"), wd="日一二三四五六"[t.getDay()];
+  return `<div class="daybar"><span class="daybar-t">${+d.slice(5,7)} 月 ${+d.slice(8,10)} 日 周${wd} · 当天 ${n} 条</span><span class="daybar-line"></span></div>`;
+}
+function byDay(list){
+  let out="", last=null;
+  list.forEach(c=>{
+    const d=pk(c);
+    if(d!==last){ last=d; out+=daybar(d, list.filter(x=>pk(x)===d).length); }
+    out+=cardHTML(c);
+  });
+  return out;
+}
+
 function render(){
   renderTabs();
 
@@ -618,13 +637,13 @@ function render(){
     h += `<div class="empty">最近 7 天这个分类还没有内容</div>`;
   } else {
     h += `<div class="grp"><span class="grp-t">未读</span><span class="grp-n">${unread.length} 条</span><span class="grp-line"></span></div>`;
-    h += unread.length ? unread.map(cardHTML).join("") : `<div class="empty" style="padding:26px 0">都看完了</div>`;
+    h += unread.length ? byDay(unread) : `<div class="empty" style="padding:26px 0">都看完了</div>`;
     if(read.length){
       h += `<div class="read-fold${readOpen ? " open" : ""}">
         <button class="read-fold-head" id="readFoldBtn">
           <span>已读 · ${read.length} 条</span><span class="read-fold-caret">${readOpen ? "收起" : "展开"}</span>
         </button>
-        <div class="read-fold-body">${read.map(cardHTML).join("")}</div>
+        <div class="read-fold-body">${byDay(read)}</div>
       </div>`;
     }
   }
