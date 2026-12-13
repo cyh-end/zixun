@@ -1,0 +1,29 @@
+[
+ {
+  "id": "20261214-01",
+  "date": "2026-12-07",
+  "domain": "投资",
+  "track": "软件",
+  "title": "DatologyAI 融 1 亿，卖省算力的数据",
+  "stand": "成立两年的数据公司 DatologyAI 以 10 亿美元估值拿到 1 亿美元 B 轮，Bain Capital Ventures 与 NEA 联合领投。它卖的不是模型，是把企业自有数据清洗成可训练的数据，客户在自家云里跑。公司称能把训练算力压到原来的百分之一，CEO 给的范围是 10 到 150 倍；客户 Thomson Reuters 用它筛数据训法律模型，单次训练 GPU 成本不到 45 万美元。意味着模型越贵，替企业省算力这门生意越好卖，但它目前经常性收入不到 300 万美元，估值先跑在收入前面。",
+  "body": [
+   "DatologyAI 在 12 月 7 日宣布完成 1 亿美元 B 轮，投后估值 10 亿美元。Bain Capital Ventures 和 New Enterprise Associates 联合领投，Battery Ventures、HRT Ventures 新进，Amplify、Felicis、Radical 继续跟投。公司只有约 75 人，计划到 2027 年底把团队扩到近两倍。",
+   "它解决的是训练里最不体面的一环：数据太脏、太散、太贵。Curation Studio 跑在客户自己的云或本地机房，把专有数据筛一遍再喂给模型，公司称最多能把训练算力压到百分之一，CEO 对路透给的口径是 10 到 150 倍，具体看场景。Thomson Reuters 用它筛出训练数据，训 Thomson-1 法律模型的 GPU 成本不到 45 万美元。",
+   "这笔钱说明一级市场开始给数据层单独定价。过去一年钱主要流向算力和推理，数据被当成模型的附属品；现在企业想训自己的模型，又不愿把数据交给外部，清洗与筛选就成了必须买的一环。它的客户名单里有两家美股七巨头成员，合同禁止点名，收入占比不算小但远不到一半。",
+   "壁垒在切换成本：数据进了它的格式与流程，换供应商要重跑一遍清洗。风险同样清楚，经常性收入在 2026 年初还不到 300 万美元，10 亿美元估值买的是未来渗透率；如果大厂把数据管线打包进模型服务，这家公司的独立空间会被压窄。"
+  ],
+  "source": "TechRepublic",
+  "url": "https://www.techrepublic.com/article/news-datologyai-series-b-ai-training-data/",
+  "refs": [
+   {
+    "t": "Reuters/CNA：Datology 以 10 亿美元估值融资 1 亿美元",
+    "u": "http://www.shturl.cc/a42828143c4ddfac78f226ff0ac17678"
+   }
+  ],
+  "tags": [
+   "训练数据",
+   "算力成本",
+   "企业自训"
+  ]
+ }
+]

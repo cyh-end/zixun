@@ -1,0 +1,28 @@
+[
+ {
+  "id": "20261214-10",
+  "date": "2026-12-11",
+  "domain": "AI产品",
+  "title": "AI 助理 Instinct 自建 App",
+  "stand": "Meta 从 12 月 14 日起限制第三方通用 AI 助理使用 WhatsApp，Instinct 赶在生效前上线 iOS/Android 独立 App，并接入 RCS、Telegram 与 Signal。它是邀请制，已有数百万用户，9 月估值 100 亿美元，团队 30 人；对用户免费，靠旅游等交易抽成，最高 30%，旅游占平台支出近一半。意味着寄生于别人消息入口的助理必须自己拿分发；成本每三个月降 10 倍是 CEO 说法，迁移能否留住人要看记忆与任务是否真的跟着走。",
+  "body": [
+   "Instinct 的入口原本是 iMessage，像通讯录里的一个联系人，发消息就能让它订行程、写邮件、下单。Meta 收紧 WhatsApp 对通用 AI 助理的限制后，它把入口摊开：安卓与 iOS 独立 App、美国区 RCS、Telegram、Signal 同时可用，记忆、已连接账户与进行中的任务跟着账号迁移。",
+   "需求侧它切的是\"不想再装一个 App\"。用户原来要在聊天软件、订票网站、邮件客户端之间切换，现在把诉求说给一个联系人。收费不向用户收，靠交易抽成，旅游类最高 30%，这也是它把旅游做成第一大支出的原因。",
+   "同类是 OpenAI 的 Dots 与 Meta 的 Muse，前者已在测代打电话，后者进了 CarPlay。Instinct 的差异是分发轻、进入门槛低；劣势同样明显，它长期依赖别人的消息通道，通道一关就得自己重建用户习惯。",
+   "卡点在两处。独立 App 要与原生聊天争夺同一块注意力；抽成模式要求它把交易闭环做在体内，一旦用户跳去品牌官网下单，收入就断了。它说服务成本每三个月降 10 倍，如果成立，免费策略还能撑，但这仍是一句没有审计的口径。"
+  ],
+  "source": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+  "refs": [
+   {
+    "t": "MacRumors：Instinct 估值 100 亿美元、用户数百万",
+    "u": "https://www.macrumors.com/2026/12/11/ai-assistant-instinct-expand-imessage-own-app/"
+   }
+  ],
+  "tags": [
+   "AI助理",
+   "分发",
+   "抽成"
+  ]
+ }
+]
