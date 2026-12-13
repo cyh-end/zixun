@@ -110,6 +110,11 @@ body{background:var(--paper);color:var(--ink);
 .kicker{display:flex;align-items:center;gap:8px;margin-bottom:9px;font-size:11px;letter-spacing:.06em}
 .k-domain{color:var(--c);font-weight:500;letter-spacing:.1em}
 .k-sep{width:14px;height:1px;background:var(--rule)}
+.k-badge{font-size:9.5px;letter-spacing:.1em;text-decoration:none;padding:1px 5px;border:1px solid var(--rule);
+  border-radius:2px;color:var(--ink-3);white-space:nowrap}
+.k-badge.paper{color:#5B4B2A;border-color:#C9B98F}
+.k-badge.off{color:#3F5B6B;border-color:#A9BDC9}
+.k-badge.rep{color:var(--ink-4)}
 .k-meta{color:var(--ink-4);letter-spacing:.02em}
 .t-title{font-family:"Noto Serif SC",serif;font-size:21px;font-weight:600;line-height:1.46;
   letter-spacing:-.01em;color:var(--ink);
@@ -499,6 +504,17 @@ function refsHTML(c){
   </div>`;
 }
 
+/* 来源角标：论文 / 官方 / 报道，取 refs 与 url 里级别最高的一条 */
+const PAPER_RE=/arxiv\.org|openreview\.net|proceedings\.(neurips|mlr)|aclanthology\.org|ieeexplore\.ieee\.org|dl\.acm\.org|nature\.com|science\.org|ieee-iedm\.org|hotchips\.org/i;
+const OFF_RE=/huggingface\.co|github\.com|openai\.com|anthropic\.com|deepmind\.google|blog\.google|ai\.google|qwenlm\.github\.io|sensetime\.com|samsung\.com|nvidia\.com|apple\.com|meta\.com|microsoft\.com|bytedance\.com/i;
+function srcBadge(c){
+  const urls=[c.url||""].concat((c.refs||[]).map(r=>r&&r.u||""));
+  const pick=re=>urls.find(u=>u&&re.test(u));
+  const p=pick(PAPER_RE); if(p) return {l:"论文", u:p, s:"paper"};
+  const o=pick(OFF_RE); if(o) return {l:"官方", u:o, s:"off"};
+  return c.url ? {l:"报道", u:c.url, s:"rep"} : null;
+}
+
 function cardHTML(c){
   const read = readSet.has(c.id);
   const playing = curId === c.id && !player.paused;
@@ -510,6 +526,7 @@ function cardHTML(c){
       <span class="k-domain">${esc(c.domain)}${c.track?` · ${esc(c.track)}`:""}</span>
       <span class="k-sep"></span>
       <span class="k-meta">${md(pk(c))}　${esc(c.source)}</span>
+      ${(c.domain==="大模型"||c.domain==="科技") && srcBadge(c) ? `<a class="k-badge ${srcBadge(c).s}" href="${esc(srcBadge(c).u)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${srcBadge(c).l}</a>` : ""}
     </div>
     <h2 class="t-title">${esc(c.title)}</h2>
     <p class="stand">${esc(c.stand)}</p>

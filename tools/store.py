@@ -45,6 +45,35 @@ def save(rows):
     os.replace(tmp, RECORDS)   # 原子替换，写坏了也不会清空旧表
 
 
+
+PAPER_HOSTS = ("arxiv.org", "openreview.net", "proceedings.neurips.cc", "proceedings.mlr.press",
+               "aclanthology.org", "ieeexplore.ieee.org", "dl.acm.org", "nature.com",
+               "science.org", "ieee-iedm.org", "hotchips.org")
+OFFICIAL_HOSTS = ("huggingface.co", "github.com", "openai.com", "anthropic.com", "deepmind.google",
+                  "blog.google", "ai.google", "qwenlm.github.io", "moonshot.ai", "sensetime.com",
+                  "samsung.com", "nvidia.com", "apple.com", "meta.com", "microsoft.com",
+                  "bytedance.com", "seed.bytedance.com")
+
+
+def _src_level(url):
+    if not url:
+        return 0
+    u = url.lower()
+    if any(h in u for h in PAPER_HOSTS):
+        return 2
+    if any(h in u for h in OFFICIAL_HOSTS):
+        return 1
+    return 0
+
+
+def check_firsthand(raw):
+    urls = [raw.get("url", "")] + [r.get("u", "") for r in raw.get("refs", []) if isinstance(r, dict)]
+    best = max((_src_level(u) for u in urls), default=0)
+    if raw["domain"] == "大模型" and best == 0:
+        raise ValueError(f'{raw["id"]} 大模型条目没有论文或官方一手源（见 01_规则/02a_一手源清单.md）')
+    if raw["domain"] == "科技" and best == 0:
+        print(f'⚠ {raw["id"]} 科技条目没有论文/官方一手源，只能算报道级')
+
 def normalize(raw, task):
     errs = [k for k in REQUIRED if not raw.get(k)]
     if errs:
@@ -68,6 +97,7 @@ def normalize(raw, task):
         raise ValueError(f'{raw["id"]} 只有投资/商业/制度条目能带 track，当前 domain={raw["domain"]}')
     title = raw["title"].strip()
     stand = raw.get("stand", "").strip()
+    check_firsthand(raw)
     if len(title) > 24:
         print(f'⚠ {raw["id"]} 标题 {len(title)} 字，超过 24 字上限（规范见 02_写作规范 §1）')
     if len(stand) > 300:
