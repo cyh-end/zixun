@@ -662,7 +662,7 @@ let openSet = new Set();
 
 /* 播放：队列里夹「转场提示」，只在自动接续时出现 */
 const player = document.getElementById("player");
-let queue = [], qi = -1, curId = null;
+let queue = [], qi = -1, curId = null, advLock = 0, watchdog = null, errCount = 0;
 
 function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
 const md = d => d.slice(5);
@@ -869,17 +869,59 @@ function startFrom(id){
 }
 
 function playAt(i){
-  if(i < 0 || i >= queue.length){ stopPlay(); return; }
-  qi = i;
-  const item = queue[i];
+  clearTimeout(watchdog); watchdog = null;
+  let k = i;
+  while(k >= 0 && k < queue.length && !queue[k].src) k++;
+  if(k < 0 || k >= queue.length){ qi = queue.length; stopPlay(); return; }
+  qi = k; errCount = 0;
+  const item = queue[k];
+  if(item.t === "card") curId = item.id;
+  player.loop = false;
   player.src = item.src;
-  player.play().catch(()=>{});
-  if(item.t === "card"){ curId = item.id; }
+  try{ player.load(); }catch(e){}
+  const pr = player.play(); if(pr && pr.catch) pr.catch(()=>{});
   syncPlayState();
-  player.onended = ()=> playAt(qi + 1);
+  startWatchdog();
+}
+
+/* 播完一段：先把读完这条标已读（即时落进已读折叠块），再接下一条 */
+function onEnd(){
+  const now = Date.now();
+  if(now - advLock < 700) return;
+  advLock = now;
+  clearTimeout(watchdog); watchdog = null;
+  const done = queue[qi];
+  if(done && done.t === "card") markPlayed(done.id);
+  if(qi + 1 >= queue.length){ stopPlay(); return; }
+  playAt(qi + 1);
+}
+
+function markPlayed(id){
+  if(!id) return;
+  if(!readSet.has(id)){ readSet.add(id); saveRead(); }
+  render();
+  syncPlayState();
+}
+
+/* 流式地址有时不触发 ended，用游标兜底，免得停在原地 */
+function startWatchdog(){
+  clearTimeout(watchdog); watchdog = null;
+  const tick = ()=>{
+    watchdog = null;
+    if(player.paused || qi >= queue.length) return;
+    const d = player.duration;
+    if(isFinite(d) && d > 0){
+      if(player.currentTime >= d - 0.3){ onEnd(); return; }
+      watchdog = setTimeout(tick, 700);
+    } else {
+      watchdog = setTimeout(tick, 1500);
+    }
+  };
+  watchdog = setTimeout(tick, 700);
 }
 
 function stopPlay(){
+  clearTimeout(watchdog); watchdog = null; advLock = 0;
   player.pause(); curId = null;
   document.querySelectorAll(".story").forEach(el=> el.classList.remove("playing"));
   document.querySelectorAll(".play").forEach(b=> b.classList.remove("on"));
@@ -1055,8 +1097,17 @@ function render(){
 }
 
 noteStore();
-player.addEventListener("pause", ()=>{ if(curId) syncPlayState(); });
-player.addEventListener("play", ()=>{ syncPlayState(); });
+player.addEventListener("pause", ()=>{ clearTimeout(watchdog); watchdog=null; if(curId) syncPlayState(); });
+player.addEventListener("play", ()=>{ if(curId) startWatchdog(); syncPlayState(); });
+player.addEventListener("ended", onEnd);
+player.addEventListener("error", ()=>{
+  if(!curId && qi >= queue.length) return;
+  errCount++;
+  if(errCount <= 1){ player.play().catch(()=>{}); return; }
+  errCount = 0;
+  if(qi + 1 >= queue.length){ stopPlay(); return; }
+  playAt(qi + 1);
+});
 
 window.NewsApp = { render: render, renderTabs: renderTabs };
 })();
