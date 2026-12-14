@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-14 07:33",
+ "updated": "2026-12-15 07:40",
  "transition": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JsiubIhHhoYsN3x8UxjcYaUWn0c",
- "lede": "今天两件事在给 AI 定价：芯片能拼多大，权重能开多松。",
+ "lede": "今天钱在给「会干活的东西」重新定价：Agent 单独收钱，芯片继续涨价，量子计算开始能算。",
  "points": [
-  "英特尔把封装推到 9 倍光罩，AI 芯片的瓶颈从制程挪到能装多少 HBM",
-  "Mistral 放出万亿参数、千问开源 35B，开源阵营同月补上多模态与长上下文",
-  "美国把数据中心电费单独立账，成本从芯片一路传到电价"
+  "Salesforce 把席位费改成按 Agent 动作计费，超出部分一美分到十美分一次；BCG 调研里超高增长 SaaS 已有 57% 换成混合计价。",
+  "三星 DRAM 四季度再涨 20%，三家用长约把 2027 年产能卖完；HBM 吃掉的晶圆是普通 DDR5 的三倍。",
+  "祖冲之 3.2 号在 107 比特上跑通全套逻辑门，保真度 0.84 到 0.91，纠错从能存推到能算。"
  ]
 }

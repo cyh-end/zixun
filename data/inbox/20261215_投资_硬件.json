@@ -1,0 +1,58 @@
+[
+ {
+  "id": "20261215-03",
+  "date": "2026-12-04",
+  "track": "硬件",
+  "domain": "投资",
+  "task": "投资_硬件",
+  "title": "Nuvacore 融 2 亿美元",
+  "stand": "Coatue 领投，投后估值超过 22 亿美元，Arm 计划战略投资。它做的是 AI 数据中心里的 CPU，这笔钱押的是 GPU 集群里那颗一直没人重做的配角。",
+  "body": [
+   "Nuvacore 12 月初完成 2 亿美元融资，Coatue 领投，Arm 计划以战略投资方身份进入，公司投后估值超过 22 亿美元。它做的是面向 AI 数据中心的下一代 CPU，不是加速卡。",
+   "GPU 集群里，CPU 负责调度、数据搬运和网络协议栈。现在的服务器仍按通用计算时代的核数与主频配比，一块 GPU 配一颗高功耗 CPU，机柜功率被这颗配角吃掉一截，而它的利用率长期很低。",
+   "这意味着硬件成本曲线可能在配比上松动。若单颗 CPU 能带更多加速卡、并把功耗压下来，同等电力能上更多 GPU，云厂商的每卡租金和推理单价都会被往下推。这条变化最终会进到模型厂商的推理成本。",
+   "卡点在生态。CPU 拼的是软件兼容、虚拟化与云厂商的验证周期，客户不会为省的这点电更换整个机架。Arm 的战略投资能带来指令集与生态背书，但第一批量产客户是谁、何时上量，公司尚未公布。"
+  ],
+  "source": "Crunchbase News",
+  "url": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/",
+  "tags": [
+   "CPU",
+   "数据中心",
+   "融资"
+  ],
+  "refs": [
+   {
+    "t": "Crunchbase：本周最大融资（Nuvacore 2 亿美元）",
+    "u": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/"
+   }
+  ]
+ },
+ {
+  "id": "20261215-04",
+  "date": "2026-12-11",
+  "track": "硬件",
+  "domain": "投资",
+  "task": "投资_硬件",
+  "title": "Giga 融 4.65 亿，机房做成模块",
+  "stand": "CIV 领投，GigaBase 把供电、冷却与计算做成八个工厂预制模块，交付最快九个月，手里 14 个已获电力的地块、管道超过 7GW。",
+  "body": [
+   "休斯敦的 Giga Energy 12 月宣布 4.65 亿美元融资，CIV 领投，资金用于扩大机房开发与制造能力。公司称已在全美取得 14 个通过电力审批的地块，到 2030 年的潜在管道超过 7GW。",
+   "它赌的是时间而不是电价。传统数据中心从拿地、并网到上架常要数年，GigaBase 把电力、冷却和计算做成八个工厂模块，现场拼装，官方给出的交付周期最短九个月。",
+   "对成本传导来说，这意味着供给节奏可能提前，稀缺溢价被削。上架快一天，GPU 就早一天产生租金；反过来，若模块化交付规模上来，云厂商的扩产周期从按年算变成按季度算，短期租价会被压。",
+   "卡点在于电。地块拿到审批不等于拿到长期供电合同，7GW 管道要逐个落地；同时客户签约多在交付前才谈定，若融资成本上行、租户推迟上架，前期买地与制造的钱会先沉在账上。"
+  ],
+  "source": "Data Center Frontier",
+  "url": "https://www.datacenterfrontier.com/press-releases/news/55424605/dcf-signal-capital-meets-reality-december-711-2026",
+  "tags": [
+   "数据中心",
+   "模块化",
+   "融资"
+  ],
+  "refs": [
+   {
+    "t": "DCF Signal：Giga Energy 4.65 亿美元融资",
+    "u": "https://www.datacenterfrontier.com/press-releases/news/55424605/dcf-signal-capital-meets-reality-december-711-2026"
+   }
+  ]
+ }
+]

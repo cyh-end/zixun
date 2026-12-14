@@ -1,0 +1,66 @@
+[
+ {
+  "id": "20261215-14",
+  "date": "2026-12-10",
+  "track": "AI产品",
+  "domain": "AI产品",
+  "task": "AI产品",
+  "title": "Claude Duet 向 153 国开放",
+  "stand": "不再排队，Pro、Max、Ultra、Team 订阅不加价就能用。它在云端有自己的电脑和浏览器，每天早上推一份简报，正式版把审批请求减了约三分之一。",
+  "body": [
+   "Anthropic 12 月 10 日把 Claude Duet 从研究预览转正式，取消等候名单，覆盖 153 个国家和地区，入口是 iOS、Android、Mac 与网页，订阅用户不加价，用量计入原有周限额。欧洲经济区、英国与瑞士仍未开放。",
+   "它要解决的是「人不在电脑前，活也得往前走」。Duet 默认跑 Opus 5.5，在云端有一台独立电脑与浏览器，会主动查已连的邮箱、日历与 Slack，识别待办、起草回复、做简报与网页原型，用户关机它也继续跑。",
+   "对比同类，竞品是 Meta 的 Muse 与 ChatGPT 的 Agent 模式，差别在收费方式：Duet 把它塞进现有订阅，Muse 用免费额度加 20 美元与 100 美元两档。前者降低尝试成本，后者用免费换覆盖。",
+   "优劣都明显。优势是跨应用主动推进、敏感操作前会问、云上环境可接管；劣势是后台检查会吃周限额，重度用户容易在月中撞墙，欧洲区缺席也限制了它在合规敏感行业的可用性。"
+  ],
+  "source": "Anthropic 官方",
+  "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+  "tags": [
+   "Agent",
+   "订阅",
+   "Anthropic"
+  ],
+  "refs": [
+   {
+    "t": "Anthropic：Claude Duet 取消等候名单",
+    "u": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+   },
+   {
+    "t": "Duet 定价与覆盖国家核对",
+    "u": "https://www.betterclaw.io/blog/claude-duet"
+   }
+  ]
+ },
+ {
+  "id": "20261215-15",
+  "date": "2026-12-07",
+  "track": "AI产品",
+  "domain": "AI产品",
+  "task": "AI产品",
+  "title": "Meta Muse 进欧洲，免费加订阅",
+  "stand": "欧盟 18 岁以上可用，入口是 App、网页和 WhatsApp。免费额度之外，Power 档 20 美元每周 5 亿 token，Max 档 100 美元 30 亿 token。",
+  "body": [
+   "Meta 12 月 7 日在欧盟全境上线个人 Agent Muse，18 岁以上可用，iOS、Android、muse.ai 与 WhatsApp 四个入口，基础使用免费，超额部分走订阅。这周它还进了新西兰，明年将进 Meta 的 AI 眼镜。",
+   "需求抓的是「把琐事交出去」。Muse 由 Meta 超智能实验室的首个模型 Muse Spark 驱动，能在连通的应用与网站里做计划、订行程、比价下单；每个 Muse 在云端有独立虚拟机，登录信息存在那台机器里，不混进 Meta 其他服务。",
+   "收费结构是免费加两档订阅，Power 20 美元给每周 5 亿 token，Max 100 美元给 30 亿，另外用邀请码双方各得 10 亿 token。和 Claude Duet 的「含在订阅里」相比，它用免费层换规模，再向重度用户收钱。",
+   "优劣分明。优势是 WhatsApp 这个现成入口和 Facebook、Instagram 的数据，让它上手就知道你是谁；劣势是动作范围受连接器限制，敏感操作要逐次确认，欧盟的数据合规审查也会拖慢新连接器的上线。"
+  ],
+  "source": "Meta 官方",
+  "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+  "tags": [
+   "Agent",
+   "订阅",
+   "Meta"
+  ],
+  "refs": [
+   {
+    "t": "Meta：Muse 在欧洲上线",
+    "u": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/amp/"
+   },
+   {
+    "t": "订阅档位与每周 token 额度",
+    "u": "https://pasqualepillitteri.it/en/news/40615/meta-launches-muse-in-the-eu-a-free-ai"
+   }
+  ]
+ }
+]

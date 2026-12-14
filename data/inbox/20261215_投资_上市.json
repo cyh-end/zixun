@@ -1,0 +1,34 @@
+[
+ {
+  "id": "20261215-06",
+  "date": "2026-12-10",
+  "track": "上市",
+  "domain": "投资",
+  "task": "投资_上市",
+  "title": "DeepSeek 拟 2500 亿美元赴沪上市",
+  "stand": "目标 2 月 6 日前后递表，明年中上科创板。10 月那轮融资后估值约 900 亿美元，两个月要抬近两倍，而公司财务并未公开。",
+  "body": [
+   "路透 12 月 10 日引述知情人士称，DeepSeek 计划以约 2500 亿美元估值在上海科创板上市，目标在明年 2 月 6 日、春节假期开始前递交材料，预计 2027 年年中挂牌。",
+   "定价依据是稀缺，不是利润。它是国产大模型里少数同时具备开源权重、海量调用与国产芯片适配能力的公司，10 月完成超 1000 亿元融资后估值约 900 亿美元，6 月首轮外部融资时只有 351 亿元。",
+   "对定价逻辑来说，这意味着科创板给的不是收入倍数，而是「入口资产」溢价：谁掌握国产算力上的模型底座，谁就拿到定价权。承销与审核若走快速通道，询价区间会直接检验这套溢价。",
+   "变量在三处。公司未披露收入与毛利，外部无法核对 2500 亿对应多少倍收入；解禁节奏与国资股东占比会决定上市后流通盘；国产芯片供给若继续受限，训练成本的上升会先压到毛利上。"
+  ],
+  "source": "Reuters / CNBC TV18",
+  "url": "https://www.cnbctv18.com/business/companies/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-artificial-intelligence-ai-nvidia-chips-lunar-new-year-20052202.htm/amp",
+  "tags": [
+   "IPO",
+   "DeepSeek",
+   "科创板"
+  ],
+  "refs": [
+   {
+    "t": "Reuters 报道（CNBC TV18 转载）",
+    "u": "https://www.cnbctv18.com/business/companies/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-artificial-intelligence-ai-nvidia-chips-lunar-new-year-20052202.htm/amp"
+   },
+   {
+    "t": "CNA 版本：目标估值与递表时间",
+    "u": "http://www.shturl.cc/5d845bf498e3f1ea18472e2c343c8f8a"
+   }
+  ]
+ }
+]

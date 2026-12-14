@@ -1,0 +1,34 @@
+[
+ {
+  "id": "20261215-10",
+  "date": "2026-12-10",
+  "track": "软硬结合",
+  "domain": "商业",
+  "task": "商业_软硬结合",
+  "title": "三星 AI 眼镜开卖，交货排到 3 月",
+  "stand": "美国 395 到 489 美元，只在 Warby Parker 与 Gentle Monster 的店里卖。两轮预售售罄，第二批买家要等到 2027 年 3 月中。",
+  "body": [
+   "三星与谷歌合作的 Intelligent Eyewear 12 月 10 日在韩国与美国开卖，不带显示屏，12MP 摄像头加 Gemini 助手，跑 Android XR。美国售价 395 到 489 美元，韩国约 65 万到 70 万韩元。",
+   "卖法换了渠道。它不进三星门店，只放在眼镜零售商 Warby Parker 与 Gentle Monster 的线上线下店里，用现成的验光与配镜流程解决佩戴问题，三星负责硬件与系统。",
+   "对产品形态来说，这意味着 AI 眼镜的入口正在从手机店转到眼镜店：买的人先挑镜框，再接受 AI 功能，而不是反过来。这个顺序决定了退货率与复购，也决定了谁能拿到线下流量。",
+   "卡点在产能与份额。前两轮预售很快售罄，第二批交付推到明年 3 月中，说明镜头与整机良率仍在爬坡；Meta 占全球 AI 眼镜出货八成以上，三星要抢的是同一批用户，价格只低了不到一半。"
+  ],
+  "source": "Yonhap / iHolyShit",
+  "url": "https://www.iholyshit.com/en/samsung-intelligent-eyewear-gemini-on-sale-395-20261210",
+  "tags": [
+   "AI眼镜",
+   "渠道",
+   "三星"
+  ],
+  "refs": [
+   {
+    "t": "iHolyShit：三星眼镜开卖与交付推迟",
+    "u": "https://www.iholyshit.com/en/samsung-intelligent-eyewear-gemini-on-sale-395-20261210"
+   },
+   {
+    "t": "PassionateGeekz：美国与韩国售价",
+    "u": "https://passionategeekz.com/samsung-google-gemini-ai-glasses-launch-sale-south-korea-demand-december-2026/"
+   }
+  ]
+ }
+]

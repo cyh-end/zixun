@@ -1,0 +1,62 @@
+[
+ {
+  "id": "20261215-07",
+  "date": "2026-12-02",
+  "track": "软件",
+  "domain": "商业",
+  "task": "商业_软件",
+  "title": "Salesforce 按 Agent 动作收费",
+  "stand": "每个付费席位每月送 200 到 12500 次 Agent 动作，超出部分按标准动作 0.01 美元、高级动作 0.1 美元计费。席位费没取消，但计量对象换成了机器干的活。",
+  "body": [
+   "Salesforce 12 月 2 日公布 Agent 计价细则：Starter 与 Pro 每席位每月 200 次动作，Enterprise 500 次，Core 5000 次，Max 12500 次，全公司共用一池、每月清零，超出按 Flex Credits 结算。",
+   "它靠的是把「人坐在这里」换成「活干完了」。代表公司行事的 Agent 从第一次动作起就计费，标准动作 1 美分、高级动作 10 美分；员工自己的助手型 Agent 在小额度内不计费。公司称在 1000 家最活跃的 MCP 测试客户里，典型用户每月不到 200 次动作。",
+   "对产品形态来说，这意味着按动作计费要求产品先把执行过程变得可观测、可核算。写不清「一次动作」边界的产品，没法这样卖，只能继续按席位打包。",
+   "卡点在账单可预测性。IDC 的调查里，六成多企业买家偏好按用量付费，同时九成担心费用失控；Salesforce 给出的解法是额度池加提前 30 天通知，但这套机制能不能被财务部门接受，要看第一个完整计费季度的实际账单。"
+  ],
+  "source": "MarketSplash",
+  "url": "https://marketsplash.com/crm-will-bill-agents-before-cutting-seats/",
+  "tags": [
+   "按动作计费",
+   "Agentforce",
+   "CRM"
+  ],
+  "refs": [
+   {
+    "t": "MarketSplash：Salesforce Agent 计价细则",
+    "u": "https://marketsplash.com/crm-will-bill-agents-before-cutting-seats/"
+   }
+  ]
+ },
+ {
+  "id": "20261215-08",
+  "date": "2026-12-04",
+  "track": "软件",
+  "domain": "商业",
+  "task": "商业_软件",
+  "title": "BCG：57% 高增长 SaaS 改混合计价",
+  "stand": "超高增长的 SaaS 公司里，57% 已经把纯席位费换成「底费加用量或结果」；纯席位模式的同比增速只有 34%，混合与结果计费分别到 40% 和 65%。",
+  "body": [
+   "BCG 与 Stripe 合作的调研显示，高增长 SaaS 企业里 49% 采用混合计价，超高增长的那一档是 57%。另一组样本里，80 家 Agent 公司有 95% 用混合计价，九成以上按用量计量收费。",
+   "原因很直接：当软件自己干活，按人头收钱就和成本脱钩。Agent 每次调用都烧推理算力，用户数不再代表工作量；厂商要么把成本转成用量，要么把风险自己扛成结果计费。",
+   "对产品形态来说，这意味着定价团队要先把「一个单位」定义清楚，再决定谁来承担波动。结果计费增长最快，因为它把预算审批从「买软件」变成「买交付」，但也要求厂商能证明结果由自己促成。",
+   "卡点在选择计价单位。按 token 卖会把模型降价的好处让给客户，按结果卖要在失败时免单，按席位卖则越来越难解释。三种方式对应三种毛利曲线，选错一次要用一两年修正。"
+  ],
+  "source": "XtraSaaS（引 BCG 报告）",
+  "url": "https://xtrasaas.com/news/bcg-hybrid-saas-pricing-seat-licence-dying/",
+  "tags": [
+   "定价",
+   "SaaS",
+   "Agent"
+  ],
+  "refs": [
+   {
+    "t": "XtraSaaS：BCG 混合计价调研",
+    "u": "https://xtrasaas.com/news/bcg-hybrid-saas-pricing-seat-licence-dying/"
+   },
+   {
+    "t": "Paid.ai：30 位创始人的计价讨论",
+    "u": "https://blog.paid.ai/blog/ai-monetization/the-shift-from-seats-to-credits-what-30-founders-told-us-last-week"
+   }
+  ]
+ }
+]

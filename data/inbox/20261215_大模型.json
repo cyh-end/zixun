@@ -1,0 +1,67 @@
+[
+ {
+  "id": "20261215-12",
+  "date": "2026-12-11",
+  "track": "",
+  "domain": "大模型",
+  "task": "大模型",
+  "title": "GPT-6.3 能连跑 24 小时",
+  "stand": "闭源，只在 ChatGPT、Codex 与 API 提供。persistent 模式单题最多给 24 小时，数学研究题从 67.3% 提到 78.5%，还首次原生读音频与视频。",
+  "body": [
+   "OpenAI 12 月 11 日发布 GPT-6.3 Astra，105 万 token 上下文、12.8 万 token 输出，API 每百万 token 输入 8 美元、缓存输入 0.4 美元、输出 40 美元，与上一代同价。",
+   "核心不是分数，是时间。persistent 模式允许它对单个请求连续工作数小时甚至超过一天，反复质疑假设。给定最多 24 小时，它在一组原本未解决的数学研究题上从 67.3% 提到 78.5%。",
+   "判断独家性要看对照组。长时运行的 Agent 已有多家在做，Gemini 4 Neon 在通用能力指数上还高一点；但「单题 24 小时 + 原生音视频输入 + 百万上下文」这套组合目前只有它一次给全，属于补齐之后略领先，而不是别人做不了。",
+   "门槛与代价都在安全与成本。系统卡给的红线是「关键级」漏洞利用，Astra 在浏览器沙箱里达到九成成功率，上一代是六成；按 24 小时持续运行，一次任务的 token 消耗会到百万级，长任务的账单要按小时而不是按次估。"
+  ],
+  "source": "OpenAI 官方",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+  "tags": [
+   "闭源",
+   "长时推理",
+   "多模态"
+  ],
+  "refs": [
+   {
+    "t": "OpenAI：Introducing GPT-6.3 Astra",
+    "u": "https://openai.com/index/introducing-gpt-6-3-astra/"
+   },
+   {
+    "t": "OpenAI 系统卡（GPT-6.3）",
+    "u": "https://openai.com/index/gpt-6-3-astra-system-card/"
+   }
+  ]
+ },
+ {
+  "id": "20261215-13",
+  "date": "2026-12-14",
+  "track": "",
+  "domain": "大模型",
+  "task": "大模型",
+  "title": "Qwen-Image-2.1 只 7B 出透明图",
+  "stand": "开源权重，许可为研究用途、商用要另谈。生成组件只有 7B，支持 10 张参考图、RGBA 透明层与圈选局部改图，论文与仓库同日放出。",
+  "body": [
+   "阿里通义千问 12 月 14 日发布 Qwen-Image-2.1，生成部分只有 70 亿参数、32 层单流 DiT，论文编号 arXiv 2612.18943，权重在 Hugging Face，仓库在 GitHub。许可为 Qwen Research License。",
+   "它补的是设计工作流里最烦的一段：透明底。模型能直接生成 RGBA 图像、编辑透明图层、从实拍照片里把主体连蒙版一起抠出来，还能同时读最多 10 张参考图，用圈选或涂改指定局部编辑，人物与商品的身份保持得较好。",
+   "独家性上，这是一次补齐偏领先。FLUX 与 Seedream 都能编辑，但透明通道与十张参考图的组合在开源模型里少见；对做电商详情页、贴纸与素材复用的人，省掉的是抠图与二次合成的工序。",
+   "门槛在许可与显存。研究许可意味着公司拿它做商用产品要单独谈授权，个人与小团队做非商用没有障碍；7B 的体量能在单张消费级显卡上跑 1024 分辨率，2048 输出则要更大显存，推理步数与首帧延迟仍是瓶颈。"
+  ],
+  "source": "Hugging Face / arXiv",
+  "url": "https://huggingface.co/Qwen/Qwen-Image-2.1",
+  "tags": [
+   "开源",
+   "图像生成",
+   "RGBA"
+  ],
+  "repo": "https://github.com/QwenLM/Qwen-Image-2.1",
+  "refs": [
+   {
+    "t": "模型卡与许可",
+    "u": "https://huggingface.co/Qwen/Qwen-Image-2.1"
+   },
+   {
+    "t": "论文 arXiv 2612.18943",
+    "u": "https://arxiv.org/abs/2612.18943"
+   }
+  ]
+ }
+]
