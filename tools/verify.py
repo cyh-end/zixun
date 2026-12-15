@@ -59,13 +59,18 @@ for rel in ("data/brief.json", "data/indicators.json"):
     except Exception as e:
         check(f"{rel} 可解析", False, str(e))
 
-# 5. 有音频的记录，本地 mp3 副本是否在（audio 字段存的是远端地址，本地固定命名 <id>.mp3）
-miss_audio = [
-    r.get("id")
-    for r in records
-    if r.get("audio") and not os.path.exists(os.path.join(ROOT, "audio", f"{r['id']}.mp3"))
-]
-check("音频本地副本齐全", not miss_audio, f"缺音频: {miss_audio[:3]}")
+# 5. 有音频的记录，本地 mp3 副本是否在
+#    本机是部分检出（audio/ 被 sparse-checkout 排除，音频只在远端与线上），此时跳过
+audio_dir = os.path.join(ROOT, "audio")
+if os.path.isdir(audio_dir) and any(f.endswith(".mp3") for f in os.listdir(audio_dir)):
+    miss_audio = [
+        r.get("id")
+        for r in records
+        if r.get("audio") and not os.path.exists(os.path.join(audio_dir, f"{r['id']}.mp3"))
+    ]
+    check("音频本地副本齐全", not miss_audio, f"缺音频: {miss_audio[:3]}")
+else:
+    ok.append(("音频本地副本齐全", "跳过：本机为部分检出，音频不在本地"))
 
 # 6. index.html 存在，且不比数据旧（说明跑过 build）
 idx = os.path.join(ROOT, "index.html")
