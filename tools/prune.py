@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""只留最近 7 天：裁 records.jsonl，删对应音频。
+"""只留最近 3 天：裁 records.jsonl，删对应音频。
 
-口径（2026-12-10 确认）：资讯与音频都只保留最近 7 天，超期硬删，不做归档。
+口径（2026-12-15 改）：资讯与音频都只保留最近 3 天，超期硬删，不做归档。
 唯一例外是 data/indicators.json（指标基线），本脚本不碰。
 """
 import json, os, datetime
@@ -9,7 +9,7 @@ import json, os, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RECORDS = os.path.join(ROOT, "data", "records.jsonl")
 AUDIO = os.path.join(ROOT, "audio")
-WINDOW_DAYS = 7
+WINDOW_DAYS = 3
 
 
 def main():

@@ -23,7 +23,7 @@ BRIEF = os.path.join(ROOT, "data", "brief.json")
 IND = os.path.join(ROOT, "data", "indicators.json")
 QUES = os.path.join(ROOT, "data", "questions.json")
 OUTP = os.path.join(ROOT, "index.html")
-WINDOW_DAYS = 7
+WINDOW_DAYS = 3
 
 
 def read(p):
