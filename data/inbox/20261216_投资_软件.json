@@ -1,0 +1,61 @@
+[
+ {
+  "id": "20261216-01",
+  "date": "2026-12-15",
+  "domain": "投资",
+  "track": "软件",
+  "task": "投资_软件",
+  "title": "Irregular 融 2 亿，估值涨两倍",
+  "stand": "12 月 15 日，以色列 AI 安全公司 Irregular 完成 2 亿美元 B 轮，投后 15 亿美元，是上一轮的三倍；Greenoaks 领投，Thrive 参投。意味着模型安全测试被单独定价了，买单方是 OpenAI、Anthropic、Google、Meta 这些要过审的厂商。",
+  "body": [
+   "Irregular 做的事是替模型公司做对抗测试：给对方的模型找漏洞、找越狱路径，再交报告。客户名单里有 OpenAI、Anthropic、Alphabet 和 Meta，等于把「谁能把模型攻破」变成可以外包的服务。",
+   "估值半年涨两倍，原因是需求从自愿变成必须。各国陆续要求发布前留下第三方安全评估记录，厂商自建团队成本高、人手少，外包更划算。",
+   "这条钱的流向值得注意：它不从终端用户收，而是从模型厂商的合规预算里出。意味着模型越大、发布越频繁，测试支出越像固定成本，而不是一次性项目费。",
+   "风险在口径。报告的说服力取决于方法是否公开、结论能否复现；一旦监管给出统一标准，溢价会转向有资质、有历史样本的机构，而不是单纯团队规模大的公司。"
+  ],
+  "source": "新浪财经",
+  "url": "https://finance.sina.com.cn/stock/estate/integration/2026-12-15/doc-inkefsxh7328647.shtml",
+  "tags": [
+   "AI安全",
+   "B轮"
+  ],
+  "refs": [
+   {
+    "t": "新浪财经：Irregular 完成 2 亿美元 B 轮",
+    "u": "https://finance.sina.com.cn/stock/estate/integration/2026-12-15/doc-inkefsxh7328647.shtml"
+   },
+   {
+    "t": "观点网原文",
+    "u": "https://www.guandian.cn/"
+   }
+  ]
+ },
+ {
+  "id": "20261216-02",
+  "date": "2026-12-15",
+  "domain": "投资",
+  "track": "软件",
+  "task": "投资_软件",
+  "title": "Sibill 融 2560 万欧元，客户翻倍",
+  "stand": "12 月 15 日，米兰 AI 记账平台 Sibill 完成 2560 万欧元 B 轮，CDP Venture 与 Kfund 联合领投，累计 4430 万欧元；客户从 2600 家增到 6000 家以上。估值与 ARR 都没披露，只能凭客户数判断增长。",
+  "body": [
+   "产品面向意大利中小企业和会计师事务所，做记账、行政与财务管理的自动化，面向事务所的版本今年 9 月才上线。上一轮 1200 万欧元在 2025 年 6 月完成，这一轮规模翻倍。",
+   "增长的证据是客户与人头：18 个月里客户从 2600 家到 6000 家以上，团队从 50 人扩到 150 人，ARR 称同比翻倍以上但没有绝对值。",
+   "意味着欧洲本地合规型 AI 工具正在走自己的估值路径：不靠通用能力，靠税制、发票格式、社保申报这些别人不愿意重做的本地规则。",
+   "空白在毛利。记账自动化的边际成本主要是模型调用与人工复核，客户翻倍不等于单位经济变好；2027 年要补的资产负债表功能会拉长交付链，是下一个验证点。"
+  ],
+  "source": "Pomegra",
+  "url": "https://pomegra.io/startups/sibill-raises-25-6m-series-b-for-ai-accounting-in-2026-2026-12-16",
+  "tags": [
+   "AI记账",
+   "欧洲",
+   "B轮"
+  ],
+  "refs": [
+   {
+    "t": "Pomegra：Sibill €25.6M Series B",
+    "u": "https://pomegra.io/startups/sibill-raises-25-6m-series-b-for-ai-accounting-in-2026-2026-12-16"
+   }
+  ]
+ }
+]

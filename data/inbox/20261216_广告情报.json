@@ -1,0 +1,30 @@
+[
+ {
+  "id": "20261216-16",
+  "date": "2026-12-11",
+  "domain": "广告",
+  "track": "",
+  "task": "广告情报",
+  "title": "Google 让二级转化参与出价",
+  "stand": "Google Ads 上线 Search Journey Awareness：Smart Bidding 现在会用你标记为「次级」的转化动作做预测，搜索广告与 Performance Max 的搜索位都覆盖，没有开关，也不用自己开启。",
+  "body": [
+   "过去的规则很清楚：主要转化驱动出价，次级转化只用于观察。新机制把观察数据也喂进模型，让它从注册、打电话、加购这些前置动作里推断哪些搜索最后会成交。",
+   "适配的出价策略是目标 CPA、目标 ROAS、最大化转化或最大化转化价值。Google 说明次级信号不套用常规的量级门槛，模型会自行判断哪些信号没用。",
+   "对投放方的成本意味着两件事。数据干净，长决策链的账户能更早拿到有效线索；数据脏，一个放错位置的弱动作会污染预测，而你没有开关可以关掉它。",
+   "要做的动作是把次级转化清单当成出价资产来审：删无效动作、给关键前置动作设对价值，再对比开启前后的 CPA。归因口径本来就在收紧，这一层噪音会被放大。"
+  ],
+  "source": "DEV Community",
+  "url": "https://dev.to/nomadnahid/google-ads-search-journey-awareness-smart-bidding-now-learns-from-your-secondary-conversions-c34",
+  "tags": [
+   "出价",
+   "次级转化",
+   "Google Ads"
+  ],
+  "refs": [
+   {
+    "t": "DEV：Search Journey Awareness 解读",
+    "u": "https://dev.to/nomadnahid/google-ads-search-journey-awareness-smart-bidding-now-learns-from-your-secondary-conversions-c34"
+   }
+  ]
+ }
+]

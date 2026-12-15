@@ -1,0 +1,66 @@
+[
+ {
+  "id": "20261216-10",
+  "date": "2026-12-15",
+  "domain": "制度",
+  "track": "事件",
+  "task": "制度",
+  "title": "韩国全民 AI 上线，年投 2500 亿韩元",
+  "stand": "12 月 15 日上午十点，韩国「全民 AI」向约 5200 万国民免费开放，SK 电讯、KT、Kakao 各出一款智能体，电话、短信、KakaoTalk、电视都能用。2027 年预算约 2500 亿韩元，其中 1700 亿买 GPU。",
+  "body": [
+   "三种入口对应三类人：A.ll 打 1532-1000 或发短信就能用，不用装应用；Dr.TalkTalk 直接嵌在 KakaoTalk 里；EeumCube 走电话、应用与 Genie TV，覆盖房产、金融、教育、福利等七个领域。",
+   "能做的事超出聊天：代办 79 种政府证明、订 KTX 车票、查福利资格、代打电话预约。上线首日出现约半小时报错与部分回答错误，政府把 12 月 15 到 30 日当作公开测试期。",
+   "钱从财政来，到企业手里。2500 亿韩元里大头是算力，参与企业同时拿到 GPU 配套；通用聊天与公共服务承诺长期免费且不限量，专业服务未来可能收费。",
+   "意味着 AI 被当成公共基础设施而不是商品：先由国家买单把使用习惯铺开，再让企业自己找收入模型。可持续性取决于两件事，2030 年之后财政是否继续出钱，以及模型质量能不能追上付费产品。"
+  ],
+  "source": "财联社",
+  "url": "https://www.cls.cn/detail/2561662",
+  "tags": [
+   "韩国",
+   "公共AI",
+   "分配"
+  ],
+  "refs": [
+   {
+    "t": "财联社：韩国推出「全民 AI」",
+    "u": "https://www.cls.cn/detail/2561662"
+   },
+   {
+    "t": "ZDNet：政府称聊天与公共服务不会收费",
+    "u": "https://zdnet.co.kr/view/?no=20261214172158"
+   },
+   {
+    "t": "华尔街见闻：财政投入与算力占比",
+    "u": "http://m.toutiao.com/group/7719449952832848410/"
+   }
+  ]
+ },
+ {
+  "id": "20261216-11",
+  "date": "2026-12-15",
+  "domain": "制度",
+  "track": "事件",
+  "task": "制度",
+  "title": "Warren 提法案，按用电量收 AI 税",
+  "stand": "12 月 15 日，Warren、Blunt Rochester 与 Schneider 在国会提出《Tax AI Data Centers Act》：20 兆瓦以上数据中心每度电收 0.1 美元，500 兆瓦以上收 0.2 美元。支持方测算十年可收 4400 亿美元。",
+  "body": [
+   "税基是耗电，不是利润。20 兆瓦约等于 2 万户家庭的峰值用电，500 兆瓦约等于 50 万户；高校、联邦实验室、各级政府与部落自建自营的数据中心豁免，税额按通胀逐年调整。",
+   "配套要求电网公司向财政部申报大型数据中心的总用电与峰值用电，等于把电力数据变成征税凭证。支持方名单里有教师工会、Public Citizen、Americans for Tax Fairness 等。",
+   "意味着 AI 的公共成本开始被单独计价：过去数据中心用电摊进电价由所有用户分担，这个方案把钱直接收到运营方，再用于工人与家庭。",
+   "卡点很清楚，法案要过两院，且电力成本会通过租金传导到算力价格。真正要看的是有没有人愿意把它和联邦算力补贴放在一起谈，单独立法在会期内走完的概率不高。"
+  ],
+  "source": "国会议员办公室",
+  "url": "https://schneider.house.gov/media/press-releases/senators-warren-blunt-rochester-and-schneider-introduce-bill-tax-ai-data",
+  "tags": [
+   "AI税",
+   "数据中心",
+   "美国"
+  ],
+  "refs": [
+   {
+    "t": "Rep. Schneider：Tax AI Data Centers Act 发布稿",
+    "u": "https://schneider.house.gov/media/press-releases/senators-warren-blunt-rochester-and-schneider-introduce-bill-tax-ai-data"
+   }
+  ]
+ }
+]

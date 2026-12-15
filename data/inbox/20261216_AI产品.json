@@ -1,0 +1,30 @@
+[
+ {
+  "id": "20261216-14",
+  "date": "2026-12-15",
+  "domain": "AI产品",
+  "track": "",
+  "task": "AI产品",
+  "title": "ServiceAgent 免费送 CRM，按干活收钱",
+  "stand": "12 月 15 日 ServiceAgent 在美国上线，把 CRM、预约、网站聊天、开票做成免费，只对 AI 实际干的活收费：付费档年付每月 39 美元起，月付 49 美元。",
+  "body": [
+   "入口是网页加电话。免费档给三个用户、不限联系人和在线预约；24 小时语音 Agent 接电话、筛线索、直接改日历，AI 办公室主任 Emma 可被指派回访与催款，不可逆动作先要人批准。",
+   "它瞄准暖通、管道、电工、屋顶、园林、清洁这些个体户与小队，这些人现在要买四五套工具还得自己盯。官方口径是这个市场接近 7000 亿美元。",
+   "收费逻辑与传统 CRM 相反：软件免费，人工替代收费。意味着收入跟 AI 接了多少电话、催回多少款绑在一起，客户起步不花钱、跑起来才付费，对留存要求更高。",
+   "竞品是 Jobber、ServiceTitan 这类垂直工具，以及按坐席卖的通用 CRM。优势在价格与一体化，劣势在迁移成本与本地服务商信任；免费档能不能撑住语音分钟成本，是这门模式第一道考题。"
+  ],
+  "source": "Business Wire",
+  "url": "https://www.businesswire.com/news/home/20261214129735/en/ServiceAgent-Launches-Free-AI-CRM-with-a-247-AI-Manager-For-Home-Service-Businesses",
+  "tags": [
+   "免费CRM",
+   "AI办公室",
+   "按结果"
+  ],
+  "refs": [
+   {
+    "t": "Business Wire：ServiceAgent 上线与定价",
+    "u": "https://www.businesswire.com/news/home/20261214129735/en/ServiceAgent-Launches-Free-AI-CRM-with-a-247-AI-Manager-For-Home-Service-Businesses"
+   }
+  ]
+ }
+]

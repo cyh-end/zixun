@@ -1,0 +1,29 @@
+[
+ {
+  "id": "20261216-04",
+  "date": "2026-12-11",
+  "domain": "投资",
+  "track": "软硬结合",
+  "task": "投资_软硬结合",
+  "title": "Noble 开卖人形机器人，日企跟投",
+  "stand": "12 月 15 日，加州 Noble Machines 开放下一代 Moby 人形机器人预订，2027 年二季度开始商业交付，松下、理光、清水建设与 SDF 追加投资。规格与价格都没公布，客户只能凭交付承诺下注。",
+  "body": [
+   "Moby 面向制造、建筑与物流，交付时间定在 2027 年二季度，付订金即可排期。它此前给一家未具名的大型工业客户供过早期设备，Moby 是第一个公开销售的平台。",
+   "三家日本产业方的钱进来，但都只说要评估制造、建筑、物流的机会，没有给出具体部署项目或采购承诺。理光提到的结合点是数字孪生，把机器人动作接进已有的设备模型。",
+   "意味着具身智能的融资正从模型叙事转向渠道与场景方：产业投资人买的是试点入口，不是纯财务回报。反过来，没有场景方背书的整机公司，估值会先掉。",
+   "卡点在交付。规格与价格不公开，说明量产成本还没定；2027 年二季度这个时点与优必选、智元、特斯拉的量产节奏撞在一起，订单会用履约能力排序。"
+  ],
+  "source": "Industrial News",
+  "url": "https://industrialnews.co.uk/noble-machines-opens-industrial-humanoid-robot-orders/",
+  "tags": [
+   "人形机器人",
+   "产业投资"
+  ],
+  "refs": [
+   {
+    "t": "Industrial News：Noble Machines 开放预订",
+    "u": "https://industrialnews.co.uk/noble-machines-opens-industrial-humanoid-robot-orders/"
+   }
+  ]
+ }
+]

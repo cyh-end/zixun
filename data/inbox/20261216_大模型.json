@@ -1,0 +1,67 @@
+[
+ {
+  "id": "20261216-12",
+  "date": "2026-12-15",
+  "domain": "大模型",
+  "track": "",
+  "task": "大模型",
+  "title": "Gemini Decision 2 一次算完所有题",
+  "stand": "12 月 15 日 Google 发布 Gemini Decision 2，闭源，只走 Decisions API 与 Gemini for business。决策指数从 66 升到 79、并列第一，端到端延迟 120 到 170 毫秒，每百万输入 token 收 0.10 美元、输出免费。",
+  "body": [
+   "它不是生成模型。给它一段文本、图像、音频、视频或 PDF，再加一组固定问题，它在一次前向计算里直接给出每个选项的概率分数，可以同时对同一份输入问几百个是/否、单选或评分标准问题。",
+   "解决的是批量判断的成本：共享输入只计费一次，输出 token 不收费，也没有思考 token 的可变账单。上线一个月，内部团队与外部开发者通过接口完成了超过 300 亿次决策。",
+   "独家性要说清。评分标准打分、检索重排、质检分流这类判断，Claude、GPT 都能用生成方式做，代价是逐字输出与延迟；把「只出分数、不出文字」做成专门产品线的目前主要是 Google，属于补齐之后换了一条更便宜的路，不是别人做不了。",
+   "门槛在使用方式。它只能回答你预设的问题，问题设计好坏直接决定结果；需要解释理由的场合仍要回到生成模型。真正的成本优势出现在上百个问题共享一份长文档的场景，比如合同审查与客服质检。"
+  ],
+  "source": "Google 官方",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+  "tags": [
+   "闭源",
+   "决策模型",
+   "多模态"
+  ],
+  "refs": [
+   {
+    "t": "Google：Gemini Decision 2",
+    "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+   },
+   {
+    "t": "MLQ：基准与竞争模型对照",
+    "u": "https://mlq.ai/news/google-deepmind-releases-gemini-decision-2-at-120-170ms-latency-scoring-79-on-artificial-analysis-index/"
+   }
+  ]
+ },
+ {
+  "id": "20261216-13",
+  "date": "2026-12-14",
+  "domain": "大模型",
+  "track": "",
+  "task": "大模型",
+  "title": "HiDream 视频模型 VBench 拿第一",
+  "stand": "12 月 14 日 HiDream.ai 在 arXiv 发布 HiDream Video 报告：O1 支持 5 到 20 秒、1080p 音视频同步生成，VBench 总分 89.74 排第一。权重未公开，闭源；开源的是评测环境与基准。",
+  "body": [
+   "报告把视频生成拆成两条路。O1 走事件连贯：结构、分布、偏好三层因果绑定，文本、视频、音频一起监督，再用多模态奖励做扩散强化学习。",
+   "A1 走可编程世界：编码 Agent 搭出可执行环境，改实体状态、物理参数与行为规则，连续干预更新同一份世界状态，语义 rollout 引导扩散。为了评这套能力，他们新建 API World Bench，38 类任务、1064 个片段。",
+   "意味着视频模型开始比物理与因果，而不是比清晰度。VBench 第一说明画面与运动综合分领先；图生视频竞技场无音频版第四、有音频版第九，说明人评还要看音频是否真的对得上。",
+   "使用门槛是拿不到。目前只放出评测环境与 A1 的基准代码，权重与推理接口都没开放，闭源。要等权重或 API 放出来，才能判断这套可控生成在真实生产里是否便宜。"
+  ],
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.22396",
+  "repo": "https://github.com/HiDream-ai/API-World",
+  "tags": [
+   "闭源",
+   "视频生成",
+   "世界模型"
+  ],
+  "refs": [
+   {
+    "t": "arXiv:2612.22396 HiDream Video",
+    "u": "https://arxiv.org/abs/2612.22396"
+   },
+   {
+    "t": "API World 基准仓库",
+    "u": "https://github.com/HiDream-ai/API-World"
+   }
+  ]
+ }
+]

@@ -1,0 +1,34 @@
+[
+ {
+  "id": "20261216-03",
+  "date": "2026-12-15",
+  "domain": "投资",
+  "track": "硬件",
+  "task": "投资_硬件",
+  "title": "PulpoSemi 融 1050 万做供电芯粒",
+  "stand": "12 月 15 日，爱尔兰 Tyndall 研究所孵化的 PulpoSemi 拿到 1050 万美元种子轮，ArcTern 领投。它把供电电路做进硅里塞到 AI 芯片封装内，声称能把供电损耗砍掉一半以上。",
+  "body": [
+   "现在给 AI 加速卡供电是从主板把电送进封装，路径长、损耗大，芯片功耗升到数千瓦后，供电本身成了发热源。PulpoSemi 把电感与转换电路做进硅里，放在计算裸片正下方。",
+   "承诺是把供电环节的损耗降低一半以上，同时提高电流密度。团队的技术积累来自 Tyndall 二十五年的硅基磁学研究，这轮钱用于流片、认证与和 AI 芯片公司做设计导入。",
+   "对软件成本的意义要绕一层：芯片功耗下来，单位 token 的电费与散热成本跟着下来，但这项技术要先过良率与可靠性验证，短期内不会改变推理报价。",
+   "参照系是爱尔兰的数据中心用电占比，2025 年已到全国计量用电的两成三，2015 年只有百分之五。意味着供电效率从工程细节变成选址与并网的硬约束，这类芯粒会被整机厂当成降本第一顺位。"
+  ],
+  "source": "Chiplet Marketplace",
+  "url": "https://chiplet-marketplace.com/insights/news/pulposemi-funding-power-delivery-chiplets",
+  "tags": [
+   "供电",
+   "芯粒",
+   "数据中心"
+  ],
+  "refs": [
+   {
+    "t": "Chiplet Marketplace：PulpoSemi 融资",
+    "u": "https://chiplet-marketplace.com/insights/news/pulposemi-funding-power-delivery-chiplets"
+   },
+   {
+    "t": "FinSMEs：PulpoSemi $10.5M Seed",
+    "u": "https://www.finsmes.com/2026/12/pulposemi-raises-10-5m-in-seed-funding.html"
+   }
+  ]
+ }
+]

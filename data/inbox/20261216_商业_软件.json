@@ -1,0 +1,64 @@
+[
+ {
+  "id": "20261216-06",
+  "date": "2026-12-10",
+  "domain": "商业",
+  "track": "软件",
+  "task": "商业_软件",
+  "title": "AI 客服按结果收费，有效单价差 5 倍",
+  "stand": "同样一张工单，四家的计费单位完全不同：Intercom 每个解决结果 0.99 美元，Zendesk 验证解决 1.50 至 2.00 美元，Salesforce 每 24 小时会话 2 美元、失败转人工照收。按四成解决率折算，按会话计费的实际单价会到 5 美元左右。",
+  "body": [
+   "四种口径分别是：Intercom Fin 每个 outcome 0.99 美元、同一会话最多收一次；Zendesk 按验证解决收 1.50 美元承诺价或 2.00 美元按量价；Salesforce Agentforce 按会话或动作收，个人 Agent 每席位每月先给 200 到 12500 次免费动作。",
+   "差别不在挂牌价，在失败怎么算钱。按结果收费，不解决的风险留在供应商；按会话或按动作收费，AI 没解决、转人工，账单照出。同一份合同，解决率越低，有效单价越高。",
+   "意味着采购要换算成「每次有效解决多少钱」，而不是比标价。四成解决率下，2 美元一次的会话计费折合每次解决约 5 美元，比 0.99 美元的结果计费贵五倍，还没算转人工的人力。",
+   "对产品形态的启发是计费单位决定优化目标。按结果收费的厂商会主动收敛到能闭环的场景；按动作收费的厂商更有动力多跑几步。谁的毛利更稳，要看它敢不敢把失败从账单里拿掉。"
+  ],
+  "source": "Zendesk 官方",
+  "url": "https://www.zendesk.com/au/newsroom/articles/zendesk-upends-enterprise-service-with-outcomeai-platform-unlimited-seats/",
+  "tags": [
+   "定价形态",
+   "AI客服"
+  ],
+  "refs": [
+   {
+    "t": "Zendesk：Outcome AI Platform，不限席位",
+    "u": "https://www.zendesk.com/au/newsroom/articles/zendesk-upends-enterprise-service-with-outcomeai-platform-unlimited-seats/"
+   },
+   {
+    "t": "Intercom Fin 定价（0.99 美元/outcome）",
+    "u": "https://www.getmacha.com/blog/intercom-fin-pricing"
+   },
+   {
+    "t": "Nasdaq：Salesforce Agentforce 计费细则",
+    "u": "https://www.nasdaq.com/articles/salesforce-just-unveiled-its-financial-strategy-beat-saaspocalypse-age-ai-agents-will-it"
+   }
+  ]
+ },
+ {
+  "id": "20261216-07",
+  "date": "2026-12-15",
+  "domain": "商业",
+  "track": "软件",
+  "task": "商业_软件",
+  "title": "Freebuff 九成收入来自广告",
+  "stand": "12 月 15 日 Freebuff 宣布 1330 万美元 A 轮，累计 1500 万美元。它把消费级 AI 做成免费，靠广告赚钱：11 月营收 59.1 万美元，九成来自广告，年化 700 万美元。",
+  "body": [
+   "用户数据是它敢这么做的底气：100 万注册、30.1 万月活、5.3 万日活，每天服务超过 2 万亿 token，16 个国家不限量免费，其他地区每天至少五小时。跑的是开源权重模型。",
+   "成本结构与传统订阅产品相反：收入随曝光走，成本随 token 走。广告位卖给品牌，免费额度换使用时长，等于把「注意力」这门老生意搬到推理上。",
+   "意味着消费级 AI 的价格底线被广告补贴重新定义。对做订阅的产品，竞争不再是功能对比，而是用户愿不愿意为免广告付费；对做开源模型的厂商，这是新增的分发渠道。",
+   "风险在两个数之间：5.3 万日活对 30 万月活，留存偏薄；广告单价比搜索低，2 万亿 token 的推理账单要靠规模摊。周环比一到两成的日活增速能不能持续，是这条模式成立与否的关键。"
+  ],
+  "source": "Freebuff 官方",
+  "url": "https://freebuff.com/blog/freebuff-series-a",
+  "tags": [
+   "广告变现",
+   "免费AI"
+  ],
+  "refs": [
+   {
+    "t": "Freebuff：Series A 与用户数据",
+    "u": "https://freebuff.com/blog/freebuff-series-a"
+   }
+  ]
+ }
+]
