@@ -1,3 +1,12 @@
 .DS_Store
 data/inbox/*.tmp
 data/watch/
+
+# 密钥 / 环境变量
+.env
+.env.*
+!.env.example
+
+# 日志
+*.log
+data/inbox/*.log
