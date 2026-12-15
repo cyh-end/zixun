@@ -80,7 +80,8 @@ else:
 # 7. 今天有更新（抓取是否真的跑了）
 today = date.today().isoformat()
 latest = max((r.get("date", "") for r in records), default="")
-check("今天已有新记录", latest >= today, f"最新日期 {latest}")
+check("今天已有新记录", latest >= today,
+      f"最新日期 {latest}；若日报跑在云电脑，本机需先 git pull 再自检")
 
 # 输出
 if not QUIET:
