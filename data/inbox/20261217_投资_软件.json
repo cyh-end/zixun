@@ -1,0 +1,71 @@
+[
+ {
+  "id": "20261217-01",
+  "date": "2026-12-16",
+  "domain": "投资",
+  "track": "软件",
+  "title": "Databricks 估值 2360 亿",
+  "stand": "40 亿美元战略融资，投后 2360 亿美元，较 8 月的 1900 亿涨 24%；同期年化营收越过 80 亿美元、增速超 70%，其中转售 AI token 的收入不到一成。估值涨的理由不是卖算力，是卖上下文层：新钱指定投向常驻 agent Genie 和刚开源的 Unity Ontology。",
+  "body": [
+   "Databricks 把这轮定义为战略融资：TPG 领投，Clearlake、摩根大通资产管理、T. Rowe Price 联合领投，加上贝莱德、GIC、淡马锡、Thrive 等一长串名单。融资节奏在加速——2 月 70 亿、8 月 50 亿、12 月 40 亿，但估值从 8 月的 1900 亿到现在的 2360 亿，只涨了两成多。",
+   "真正撑住估值的不是规模，是收入结构。公司说 80 亿美元年化营收里，转售 AI token 带来的不足 10%。这意味着它没有被算力差价绑住，卖的是数据治理、上下文和企业内的工作流，毛利结构更接近软件。",
+   "钱投向两处：Genie，一个常驻的企业 agent；Unity Ontology，把业务数据、文档、agent 和人连成一张每个 AI 都能读的图，并以 MCP 方式对外，随 Unity Catalog OSS 一起开源。用 CEO Ghodsi 的话说，客户可以把上下文交给 AI，而不必把钥匙交出去。",
+   "对照同周 Cyera 的 200 亿估值，两家卖的是同一件事的两面：一家决定 AI 能看到什么，一家决定 AI 能做什么。这个价位买的是\"企业 AI 的中枢\"这个位置，而不是模型能力。"
+  ],
+  "source": "Databricks 新闻稿",
+  "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year",
+  "repo": "",
+  "notes": [],
+  "refs": [],
+  "tags": [
+   "估值",
+   "数据平台"
+  ]
+ },
+ {
+  "id": "20261217-02",
+  "date": "2026-12-16",
+  "domain": "投资",
+  "track": "软件",
+  "title": "Cyera 10 亿美元 H 轮，200 亿估值",
+  "stand": "估值从 120 亿到 200 亿，Cyberstarts 领投，Accel、黑石、Coatue、高盛、红杉、淡马锡跟投。它卖的不是数据分类，是\"这个 agent 此刻该不该碰这条数据\"的实时裁决；Fortune 50 里已有四成在用。",
+  "body": [
+   "Cyera 原本做数据安全：先搞清楚企业数据在哪、谁有权访问。今年它把身份、数据和 agent 行为合到一个平台 Omni，做成一个控制面——每个 agent 的每次工具调用、每条数据库查询，都要先过一遍放行判断。",
+   "支撑这轮估值的是一组外部数字：Gartner 预计全球 Fortune 500 企业的平均 agent 数量会从 2025 年的不足 15 个，涨到 2028 年的 15 万个以上。数量级变化之后，靠人工审批不可能跟上，只能靠机器做机器层面的授权。",
+   "过去半年它靠收购补齐缺口：10 亿美元买下 Oasis Security 换来身份图谱，再补上 Agent Guardian 的运行时监控、面向安全团队的 Cy Agents、以及跑在员工笔记本上的 Cyera Endpoint。",
+   "这条线和 Databricks 的 Unity Ontology 撞在同一块地盘：一个是开源的上下文层，一个是闭源的放行层。企业最终会为哪一层付费，取决于 agent 出事时谁承担责任。"
+  ],
+  "source": "Cyera 新闻稿",
+  "url": "https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise",
+  "repo": "",
+  "notes": [],
+  "refs": [],
+  "tags": [
+   "安全",
+   "agent"
+  ]
+ },
+ {
+  "id": "20261217-03",
+  "date": "2026-12-16",
+  "domain": "投资",
+  "track": "软件",
+  "title": "Ramp 30 亿美元、780 亿估值",
+  "stand": "两个月内估值从 600 亿抬到 780 亿，本轮为新股融资而非老股转让，累计募资约 80 亿；公司预计年底年化营收超 25 亿美元、现金流转正，年化支付额 3500 亿、同比涨 170%。同赛道 Brex 今年以 51.5 亿美元卖给了 Capital One，两种结局摆在一起。",
+  "body": [
+   "Coatue 领投，Thrive、Founders Fund、TPG 联合领投。Ramp 一年融了三轮：6 月 440 亿、10 月 600 亿、12 月 780 亿，涨幅在整体 fintech 融资额同比下滑两成的环境里显得反常。",
+   "它的钱不是靠刷卡手续费堆出来的。公司说 10 万家企业每月在平台上省下超过 10 亿美元和 150 万小时，六成新客户从开立支票账户开始，绝大多数客户至少用两款产品。产品的重心已经从\"管住支出\"挪到\"替你把活干了\"：Router 按成本与效果给任务挑模型，Glass 用来做原型，Inspect 上月写了公司内部 74% 的合并 PR。",
+   "最值得记的是 CEO Glyman 给路透的那句话：过去你买软件，让某个人去干活；现在你可以直接买那件活。这句话解释了为什么一家报销与支付公司能拿到接近软件公司的估值——它开始按工作量收费。",
+   "反面参照是 Brex。同一年，一个选择卖给银行，一个选择继续抬价融资。差别不在产品强弱，在于谁的收入更像\"按结果计价\"。"
+  ],
+  "source": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+  "repo": "",
+  "notes": [],
+  "refs": [],
+  "tags": [
+   "估值",
+   "fintech"
+  ]
+ }
+]

@@ -1,0 +1,48 @@
+[
+ {
+  "id": "20261217-15",
+  "date": "2026-12-16",
+  "domain": "AI产品",
+  "track": "AI产品",
+  "title": "Gemini Titanium：只卖给防守方",
+  "stand": "谷歌的攻防专用前沿模型，只走 Fairwind Beacon：关键基础设施、盟国政府、授权红队，个人和普通 Gemini API 都拿不到。定价 6 美元/百万输入 token、30 美元/百万输出。SEC-bench Pro 92.2%、ExploitBench PLUS 63.5%、SRE-Bench 99.2%。",
+  "body": [
+   "入口是这道闸门本身。谷歌把最强的攻防能力从通用模型里切出来，单独放进一个审查更严的层级，要求背景核查、防钓鱼多因子、只能给内部安全与红队人员使用。常规企业想用，只能通过建在它上面的产品，比如 Wiz 的 Red Agent 和修漏洞的 CodeMender。",
+   "它能干四件事：找漏洞、验证漏洞能不能真被利用、写补丁、逆向恶意代码。Chrome 团队拿它在 Chromium 的多进程 C++ 代码里跑，找到的已验证漏洞是同类模型的 5 倍，其中 140 个此前未知；补丁质量在 97% 以上的对比里更好。",
+   "外部测试更直接：五组安全研究者在 48 小时内用它报出 100 多个零日漏洞。这个数字既是能力证明，也是它为什么不能公开卖的理由。",
+   "竞争格局是三家分档：Claude Mythos 5.2 定价 8/40 美元，GPT-6 Cyber 20/100 美元，Titanium 6/30 美元最便宜但门槛最高。优势是便宜且专精；劣势是买方范围被政策锁死，收入天花板由审批名单决定，而不是由需求决定。"
+  ],
+  "source": "Google 官方博客",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "repo": "",
+  "notes": [],
+  "refs": [],
+  "tags": [
+   "安全",
+   "闭源"
+  ]
+ },
+ {
+  "id": "20261217-16",
+  "date": "2026-12-16",
+  "domain": "AI产品",
+  "track": "AI产品",
+  "title": "Muse 进印度，先发 iOS",
+  "stand": "12 月 16 日 Meta 的 Muse 在印度上线，先 iOS、安卓待定。免费为主，Power 档 1,999 卢比/月（5 亿 token/周）、Maximum 10,900 卢比（30 亿/周）。接入近 20 个本地品牌（Zomato、Swiggy、Blinkit、BookMyShow），支持 UPI 付款。",
+  "body": [
+   "印度是 WhatsApp 最大的市场，用户超过 5 亿，Muse 可以直接在聊天里激活，不必另装 App。这也是它敢在安卓占九成的市场里先发 iOS 的原因——分发不靠应用商店，靠聊天入口。",
+   "收费分层很清楚：绝大多数功能免费，付费买的是更高的 token 额度与更强的模型、更高的视频生成上限。Meta 的说法是\"长期看大多数人会用免费版\"，这也是它不急着定商业模式的原因。",
+   "竞争已经贴身：OpenAI 的 Dots、Anthropic 的 Claude Duet 在印度都定在 1,999 卢比/月，Muse 的入门档与它们同价；谷歌的 Gemini agent 还没进印度。差别在分发与本地服务，Muse 一次拉了 20 个本地品牌，还打通了 UPI。",
+   "隐忧在数字里：全球 3,520 万下载、首三个月净内购收入 310 万美元，12 月 8 日当周 DAU 690 万。下载到付费的转化极低，说明免费档足够用；而它上周刚把竞品 Instinct 挡在 WhatsApp 之外，分发优势与反垄断风险是同一件事。"
+  ],
+  "source": "Economic Times",
+  "url": "https://m.economictimes.com/tech/artificial-intelligence/meta-launches-muse-ai-assistant-in-india-with-upi-and-nearly-20-brand-partners/amp_articleshow/136782123.cms",
+  "repo": "",
+  "notes": [],
+  "refs": [],
+  "tags": [
+   "agent",
+   "分发"
+  ]
+ }
+]

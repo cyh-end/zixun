@@ -1,0 +1,48 @@
+[
+ {
+  "id": "20261217-07",
+  "date": "2026-12-16",
+  "domain": "商业",
+  "track": "软件",
+  "title": "HubSpot 把八成研发挪给 AI",
+  "stand": "回归的 CEO Halligan 承认公司在 AI 上落后，今年净新增 ARR 为负。研发资源从过去八成投网页端，改为八成投 Breeze、无头架构和 MCP；欧洲试点席位加积分的定价，初期客单价低约 20%，但客户更多、留存更好。上季从 Salesforce 手里换下 470 家客户。",
+  "body": [
+   "HubSpot 的问题不是没做 AI，是做晚了。Halligan 自己给的判断是：产品迭代没跟上买家获取软件的方式——现在买家先用 AI 研究、再让 agent 参与采购，而 HubSpot 的门还开在网页上。",
+   "修复动作很具体。Breeze 和 Claude、ChatGPT 两个第三方入口目前各支持约三成网页端功能，计划几个月内追平；从 Claude 引到官网的人只有 0.8% 最终购买，这个转化率被他称为\"优化得很差\"。研发配比直接翻过来，是承认主战场已经不在自家的界面上。",
+   "定价也在重做。Starter 7 美元、Pro 约 800 美元的断崖被点名批评，7 美元的产品还得找销售才能买。欧洲在试席位加积分：部分对比里客单价低两成，但买的人更多、满意度与留存更好，之后要推向全球。",
+   "代价写在财报上：净新增 ARR 为负、股价年内跌去近六成。它赌的是把定价门槛降下来、把入口搬到 agent 里，用客户数换客单价；能不能换来，明年上半年的 ASRPC 会给答案。"
+  ],
+  "source": "MarketBeat",
+  "url": "https://www.marketbeat.com/instant-alerts/event-hubspots-returning-founder-plans-ai-and-pricing-overhaul-after-admitting-company-fell-behind-2026-12-12/",
+  "repo": "",
+  "notes": [],
+  "refs": [],
+  "tags": [
+   "定价",
+   "SaaS"
+  ]
+ },
+ {
+  "id": "20261217-08",
+  "date": "2026-12-16",
+  "domain": "商业",
+  "track": "软件",
+  "title": "Salesforce 改报工作量",
+  "stand": "Q3 起改报 Agentic Work Units：单季 72 亿、累计 152 亿。个人 agent 按席位给动作额度（Max 1.25 万/月，Starter 200），企业 agent 从第一次动作起计费：单对象读写 0.01 美元、跨对象或触发 Flow/Apex 的 0.10 美元。",
+  "body": [
+   "这个改动比任何定价表都更能说明商业模式变了。Agentforce 曾经是一个可以单列 ARR 的附加订阅，现在被拆进席位升级和用量计费两个口袋，再单独报一个 ARR 已经没有意义。",
+   "新口径把 agent 分成两类。替个人干活的那类，跟着席位走，每月给一个动作池，Max 1.25 万次、Enterprise 500 次、Starter 200 次；不够就买 Flex Credits，或者升级席位——Core 与 Advanced 的额度是 Enterprise 的十倍，Max 是 25 倍。",
+   "替组织干活、不挂在人身上的那类，从第一个动作就开始计价：0.01 美元一次标准动作，0.10 美元一次高级动作。最容易被忽略的一条是，一个简单的记录更新如果触发了 org 里既有的 Flow 或 Apex，就算高级动作。成熟 org 里这种自动化遍地都是。",
+   "这等于给第三方 agent 修了一道收费站：客户既要付自己 AI 厂商的钱，又要付在 Salesforce 里动手的过路费。报表上少了 ARR，多了可计量的工作量；短期估值受压，长期把收入绑在 agent 的实际使用强度上。"
+  ],
+  "source": "Nasdaq",
+  "url": "https://www.nasdaq.com/articles/salesforce-just-unveiled-its-financial-strategy-beat-saaspocalypse-age-ai-agents-will-it",
+  "repo": "",
+  "notes": [],
+  "refs": [],
+  "tags": [
+   "定价",
+   "agent"
+  ]
+ }
+]

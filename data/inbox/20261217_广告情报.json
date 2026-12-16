@@ -1,0 +1,25 @@
+[
+ {
+  "id": "20261217-18",
+  "date": "2026-12-16",
+  "domain": "广告",
+  "track": "",
+  "title": "YouTube 和零售媒体打通到 SKU",
+  "stand": "Google Marketing Platform 的 12 月更新里，最实的一条是 Commerce Media Suite：把 Walmart Connect、Costco、Kroger 的零售媒体接到 YouTube 与 CTV，在 DV360 里做闭环、按 SKU 衡量销售。同期还有竖版视频统一购买、直播体育竞价、跨设备转化。",
+  "body": [
+   "过去零售媒体数据停在零售商自己的站内，YouTube 上的曝光只能靠品牌调研去猜。现在同一次购买里，曝光、点击、成交可以串到具体商品，归因粒度从品类降到 SKU。",
+   "对投手的直接变化是预算口径。CTV 与 YouTube 的预算以前按\"认知\"单独考核，现在可以和零售媒体的\"转化\"放进同一张报表；代价是零售媒体平台成为数据闸门，谁接入谁就多一层抽成与规则。",
+   "同批更新还包括：竖版视频统一购买以减少素材疲劳、Marketplace 与直播体育的可竞价库存、以及把 LinkedIn、Pinterest、Spotify 的库存接进同一次购买。方向是减少碎片，把更多钱收进一个采买入口。",
+   "需要留一手：官方公告没说闭环数据覆盖多少零售商、SKU 级归因的匹配率是多少。没有这两个数，SKU 级只是能力宣称，不是可依赖的度量。"
+  ],
+  "source": "Google 官方博客",
+  "url": "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/",
+  "repo": "",
+  "notes": [],
+  "refs": [],
+  "tags": [
+   "零售媒体",
+   "归因"
+  ]
+ }
+]
