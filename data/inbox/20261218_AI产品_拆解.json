@@ -1,0 +1,53 @@
+[
+ {
+  "id": "20261218-17",
+  "date": "2026-12-17",
+  "domain": "AI产品",
+  "track": "拆解",
+  "title": "研究任务的两条路：一个人硬扛，还是四个人分活",
+  "stand": "Perplexity 把研究 agent 的两种实现放在同一张考卷上：一个模型自己搜到底，或四个同权重的模型分工、互看白板、再合并。四个人的版本分数更高、耗时更短，账单更厚。",
+  "body": [
+   "结论：同一件\"找齐一批公司、每家再挖几个事实\"的活，两条路都能做。一条是让一个 agent 反复搜、反复读；另一条是把同一个模型复制成四个，分片包干再合并。这次的区别在于，后一条不再靠提示词演，而是训出来的。",
+   "边界：分数只在自己出的考卷上成立。外部机构只测了单 agent 的版本，团队版的优势还没有第三方复现；任务也只限于广而深的资料搜集——写稿、改代码这种单线活，多开人只会互相踩。",
+   "机制：每个成员共享同一套权重，各自在沙箱里写脚本搜网页、抓页面、跑代码，把结论贴到一块共享消息板；0 号成员负责分活和最后交卷。① 关键在于训练时只给最终答案打分，从没教过它们怎么商量。",
+   "最脆的环节：成员之间的消息完全没被监督。协作是从\"答对且别太慢、别太费工具\"的奖励里挤出来的，所以它可能四个人一起确认同一个错，且没人负责纠。这类错误不会报错，只会安静地把错答案写进报告。",
+   "取舍：两条路互换的是钱和覆盖。单 agent 便宜，但上下文会溢出、搜到一半就收工；团队版把分数从 65.5% 拉到 80.6%②，耗时压掉近三成，代价是每个人的 token 与工具调用都单独计费，账单随人数线性涨。",
+   "版本与观察点：训练只用四个成员，评测时把人数加到八和十六，分数继续升、延迟继续降，说明\"加人\"这个旋钮没被训死。观察点是三件：外部复现能不能站住；成本曲线在几人处失去性价比；自己跑要 328GB 显存③，这决定了它离普通团队有多远。",
+   "对做产品的人：如果任务是\"找不全就白干\"，多开人值得；如果任务是\"快给一个能用的答案\"，单 agent 更划算。这个判断不需要看榜单，只需要算一次每任务成本。"
+  ],
+  "source": "Perplexity 模型卡 / 技术报告",
+  "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+  "repo": "https://github.com/perplexityai/hydra",
+  "notes": [
+   {
+    "k": "小一",
+    "tip": "321B 总参数、每 token 激活 288 个专家中的 8 个，训练后直接用于单/多 agent 研究",
+    "url": "https://huggingface.co/perplexity-ai/hydra-1-flash"
+   },
+   {
+    "k": "小二",
+    "tip": "自建 WANDR 基准：一个成员 65.5%，四个成员 80.6%（高努力档）",
+    "url": "https://www.unite.ai/perplexity-releases-open-weight-hydra-for-multi-agent-web-research/"
+   },
+   {
+    "k": "小三",
+    "tip": "自行部署约需 328GB 显存（FP8 量化权重）",
+    "url": "https://opentools.ai/news/perplexity-hydra-1-flash-open-weight-research-model-benchmarks-price-run-it"
+   }
+  ],
+  "refs": [
+   {
+    "t": "Hydra 技术报告（训练与协作机制）",
+    "u": "https://www.unite.ai/perplexity-releases-open-weight-hydra-for-multi-agent-web-research/"
+   },
+   {
+    "t": "外部测试：法律研究单任务 0.09 美元",
+    "u": "https://opentools.ai/news/perplexity-hydra-1-flash-open-weight-research-model-benchmarks-price-run-it"
+   }
+  ],
+  "tags": [
+   "拆解",
+   "多agent"
+  ]
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "id": "20261218-16",
+  "date": "2026-12-17",
+  "domain": "广告",
+  "track": "",
+  "title": "Meta 把视频生成接进广告生产管线",
+  "stand": "12 月 16 日，Muse Video 2 与 Muse Image 2 上线：单条视频最长 30 秒、720p、声音与画面同步，支持六个画幅与关键帧级修改；API 每秒 0.08 美元、每张图 0.01 美元。图像生成接进 Advantage+ 创意，视频生成接进 Ads Creative Studio。",
+  "body": [
+   "这条对投手的意思不在\"能生成视频\"，在定价与管线：素材从\"拍摄、剪辑、投放\"变成\"按秒采购\"，30 秒上限正好对上主流的 15 与 30 秒素材规格。",
+   "细节上按关键帧改：选一个时间点、描述要改什么，其余画面不动；多场景可串成一个故事，镜头延长时动作与声音会延续。这是投放端最需要的\"改一版\"能力，而不是从零重画。",
+   "接入位置决定成本口径。在 Advantage+ 里它是自动化的创意变量，在 Ads Creative Studio 里是批量生产工具；两处都意味着素材迭代频率上升，A/B 测试的样本量不再受拍摄预算限制。",
+   "要留一手：官方没说这些生成素材在版位的实际表现，也没说 30 秒带声同步在信息流的完播率。0.08 美元每秒听着便宜，但一条 30 秒素材 2.4 美元，乘以素材量与迭代次数，才是真实账单。"
+  ],
+  "source": "Meta 官方 / 报道",
+  "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+  "repo": "",
+  "notes": [],
+  "refs": [
+   {
+    "t": "API 定价与广告管线接入",
+    "u": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-18-2026-mistral-goes-open-with-nemochonks-anthropic-counts-43000-agents-2bl8"
+   }
+  ],
+  "tags": [
+   "生成式素材",
+   "成本"
+  ]
+ }
+]

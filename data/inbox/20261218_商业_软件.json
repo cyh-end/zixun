@@ -1,0 +1,68 @@
+[
+ {
+  "id": "20261218-06",
+  "date": "2026-12-17",
+  "domain": "商业",
+  "track": "软件",
+  "title": "Replit 1.1 亿美元买下 17 人",
+  "stand": "收购开源编程 agent Cline，价格接近 Cline 上一轮 1.1 亿美元估值，摊到 17 名工程师每人约 650 万美元。Cline 装机 625 万次、日活超 10 万，团队并入后代码仍按 Apache 2.0 开源。这是 Replit 三个月内第四笔收购、史上最大一笔。",
+  "body": [
+   "账要先算清：Cline 的软件免费下载、代码开源，竞争对手不买也能看。Replit 花 1.1 亿美元买的不是代码，是 17 个人和一套已被验证的 agent 调度能力。",
+   "为什么值得看：Cline 在 Terminal-Bench 2.1 上把一个开源模型的分数从 77.5% 提到 88.8%，靠的只是改 agent harness——决定模型怎么调工具、怎么管上下文、怎么从错误里恢复的那层壳。这层壳现在稀缺。",
+   "背后逻辑：编程 agent 的竞争已从\"模型多强\"转向\"壳做得多好\"。模型能换，壳决定它在真实终端里能不能活下来；壳的经验长在人身上，买人比买模型便宜。",
+   "有什么影响：开源项目的退出路径被重新定价——社区、装机量、企业本地部署能力都能折成现金。对企业客户，Replit 拿到\"云端 agent 加本地可审查 agent\"的双模式，这是政府与大企业采购的硬门槛。",
+   "代价与风险：给开源项目开价人均 650 万美元，会推高整个 agent 人才市场；Cline 此前被 OpenAI 挖走至少 7 人，说明这批人也留不住。"
+  ],
+  "source": "Replit 新闻稿",
+  "url": "https://www.morningstar.com/news/pr-newswire/20261216sf21697/replit-acquires-cline-to-accelerate-enterprise-ai-software-development",
+  "repo": "",
+  "notes": [],
+  "refs": [
+   {
+    "t": "交易价格与人均对价报道",
+    "u": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemupz0393765.shtml"
+   },
+   {
+    "t": "Cline 官方公告（注册与积分安排）",
+    "u": "https://cline.bot/announcement"
+   }
+  ],
+  "tags": [
+   "并购",
+   "编程agent"
+  ]
+ },
+ {
+  "id": "20261218-07",
+  "date": "2026-12-17",
+  "domain": "商业",
+  "track": "软件",
+  "title": "Mistral 开源，但给大厂留了道门",
+  "stand": "Mistral 5 Nano（95B 总参、6.7B 激活）与 Flash（422B、24.1B 激活）以开放权重发布，1M 上下文，单张 H100 能跑 Nano。许可证是改良版 MIT：做模型即服务、或集团年收入超 10 亿美元，必须另签商业协议。",
+  "body": [
+   "这条款比参数更有信息量。普通开发者可以下载、改、部署、微调、再分发；把模型当 API 卖给别人，或公司年收入过 10 亿美元，就得回来谈。",
+   "为什么值得看：这是开放权重模型第一次把\"谁能拿它赚钱\"写进许可证正文。它不对标纯 MIT 的 DeepSeek，也不对标闭源 API，而是按规模与用途划线——大厂付钱，长尾免费。",
+   "背后逻辑：Mistral 的收入靠 API 与 Le Chat，若让超大云厂商免费转卖，等于自己养出竞争性供给。许可证就是它的商业护城河，比技术护城河直接。",
+   "有什么影响：企业选开放模型时，法律条款第一次要和性能一起看。对中小团队，这仍是近乎免费的前沿能力；对云厂商，开源不再是免费午餐，要算授权成本。",
+   "边界：两个都是 preview，外部红队进行中。Nano 在 AA 智能指数 35.7、Flash 40.4，都略低于 DeepSeek V4.1 Flash 的 40.6；编码 agent 指数 31.1 对 GLM-5.3 的 36.8。开源这边赢的是可自托管与单卡成本，不是榜首分数。"
+  ],
+  "source": "Mistral 模型页",
+  "url": "https://huggingface.co/MistralAI/NemoChonk-Flash",
+  "repo": "https://huggingface.co/MistralAI/NemoChonk-Nano",
+  "notes": [],
+  "refs": [
+   {
+    "t": "参数、上下文与许可条款",
+    "u": "https://mlq.ai/news/mistral-releases-open-weight-mistral-5-flash-and-nano-with-1m-token-context/"
+   },
+   {
+    "t": "AA 指数与编码榜对比",
+    "u": "https://officechai.com/ai/mistral-5-nano-benchmarks-95b-open-model-scores-35-7-on-artificial-analysis-intelligence-index-beats-much-larger-rivals-on-hallucinations/"
+   }
+  ],
+  "tags": [
+   "开源",
+   "许可证"
+  ]
+ }
+]

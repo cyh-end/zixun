@@ -1,0 +1,67 @@
+[
+ {
+  "id": "20261218-10",
+  "date": "2026-12-17",
+  "domain": "大模型",
+  "track": "",
+  "title": "Mistral 开源两个模型，单卡就能跑",
+  "stand": "说人话：一个 95B 的模型，每次只算其中 6.7B，一张 H100 就能跑，还能读 100 万字上下文。另一个 422B、每次算 24B，要 8 张 H100。两个都开放权重，图像文字都收。",
+  "body": [
+   "先定性：这是降本。前沿能力原来要一整柜 GPU 才跑得动，现在 95B 那个塞进单卡；\"能自托管\"从大厂专属变成中小团队可及。",
+   "差在哪：同价位对手是 DeepSeek V4.1 Flash 与 GLM-5.3。Nano 在 AA 智能指数 35.7、Flash 40.4，DeepSeek 40.6——差一点点；编码 agent 指数 31.1 对 GLM 的 36.8，差得明显。开源这边赢的不是分数，是单卡成本与可改。",
+   "预示什么：推理成本会继续下走，\"私有部署一个前沿模型\"变成常规选项。数据敏感的企业不必把模型送出机房；模型厂商的收入从卖 token 转向卖授权与支持。",
+   "代价是什么：许可证不是纯 MIT——做模型即服务、或年收入超 10 亿美元，要另签协议。门开着，收费口设在\"转卖\"和\"大厂\"两处。",
+   "怎么用：Nano 63GB 权重、一张 80GB 卡可放；Flash 258GB、8 卡起步。要做长文档问答或小型私有 agent，Nano 够用；要逼近闭源前沿，才上 Flash。"
+  ],
+  "source": "Mistral 模型页",
+  "url": "https://huggingface.co/MistralAI/NemoChonk-Flash",
+  "repo": "https://huggingface.co/MistralAI/NemoChonk-Nano",
+  "notes": [],
+  "refs": [
+   {
+    "t": "参数、上下文、硬件需求",
+    "u": "https://mlq.ai/news/mistral-releases-open-weight-mistral-5-flash-and-nano-with-1m-token-context/"
+   },
+   {
+    "t": "许可条款与定价",
+    "u": "https://mer.vin/news/mistral-5-flash-nano-open-weights-1m-context-pricing-benchmarks/"
+   }
+  ],
+  "tags": [
+   "开放权重",
+   "降本"
+  ]
+ },
+ {
+  "id": "20261218-11",
+  "date": "2026-12-17",
+  "domain": "大模型",
+  "track": "",
+  "title": "Perplexity 开放一支研究小队",
+  "stand": "说人话：不是让一个大模型硬扛所有搜索，而是同一个模型复制成几个\"同事\"，各自上网、写代码、把发现贴到共享白板，再合成答案。321B 参数、MIT 许可，权重可直接下载。",
+  "body": [
+   "先定性：这是突破，但突破点在训练方式，不在参数。团队协作此前靠提示词硬凑——一个模型扮演四个角色；这次是把协作当成奖励信号训出来的，agent 之间怎么沟通没人教过。",
+   "差在哪：单 agent 版在自家研究基准上比基座高 35 个百分点以上，官方称能打平 Claude Opus 5.5 而单任务成本更低；四个 agent 一起干，分数从 65.5% 到 80.6%，耗时从 97 分钟降到 69 分钟。外部验证来自 Vals：法律研究 55.77%、每任务 0.09 美元，是当前开放权重第一。",
+   "预示什么：研究型任务可以按\"人多\"扩产——要更快更准就多开 agent，成本线性涨。第一次有一个明码标价的旋钮：钱换质量、钱换时间。",
+   "代价是什么：主基准是自建的，外部复现还在路上；开源第一的领先幅度落在误差范围内。单 agent 要 328GB 显存才跑得动，不是消费级玩具。"
+  ],
+  "source": "Perplexity 模型卡",
+  "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+  "repo": "https://github.com/perplexityai/hydra",
+  "notes": [],
+  "refs": [
+   {
+    "t": "训练规模与团队扩展数据",
+    "u": "https://www.unite.ai/perplexity-releases-open-weight-hydra-for-multi-agent-web-research/"
+   },
+   {
+    "t": "Vals 外部测试与显存需求",
+    "u": "https://opentools.ai/news/perplexity-hydra-1-flash-open-weight-research-model-benchmarks-price-run-it"
+   }
+  ],
+  "tags": [
+   "开放权重",
+   "多agent"
+  ]
+ }
+]

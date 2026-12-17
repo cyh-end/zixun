@@ -1,0 +1,66 @@
+[
+ {
+  "id": "20261218-12",
+  "date": "2026-12-17",
+  "domain": "AI产品",
+  "track": "AI产品",
+  "title": "Gemini 出了个能边听边说的模型",
+  "stand": "Gemini Live Duplex 1 第一次做到边听、边看、边说：你说话时它能插一句\"嗯\"，看屏幕时能实时指出错误，不用等你讲完。按分钟计费：纯音频 0.09 美元，带视频 0.105 美元；限英文，开发者先用。",
+  "body": [
+   "做什么：它不是回合制的语音助手，是实时协作伙伴。做饭时盯着锅说火大了，修东西时看画面提示下一步，还能纠正你正在说的话。",
+   "入口与收费：Google AI Studio 与 Live Interactions API，走 v1beta；付费档最多 50 路并发（生产版 Live 1 是 1000 路）。按秒计费，沉默也收钱，除非等到 0.02 美元/分钟的待机价上线。",
+   "需求与竞品：需求是\"打断\"——人说话本来就会被打断，回合制模型做不到。竞品 GPT-Live-1.1 每分钟 0.05 美元更便宜，但不看视频；Duplex 在语音对话榜第一（90.9），工具调用准确率反而略低于 Phonic。",
+   "优劣：优势是同时处理声音与画面，这是语音 agent 从\"客服\"走向\"陪做\"的关键；劣势是贵一倍、只支持英文、并发被限，沉默计费让常驻场景不成立。"
+  ],
+  "source": "Google 官方博客",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+  "repo": "",
+  "notes": [],
+  "refs": [
+   {
+    "t": "计费、并发与榜单对比",
+    "u": "https://opentools.ai/news/gemini-live-duplex-1-full-duplex-voice-video-price-limits-vs-live-1"
+   },
+   {
+    "t": "价格与测试分数",
+    "u": "https://neurohive.io/en/news/gemini-live-duplex-1-full-duplex-voice-video-model/"
+   }
+  ],
+  "tags": [
+   "语音",
+   "实时"
+  ]
+ },
+ {
+  "id": "20261218-13",
+  "date": "2026-12-17",
+  "domain": "AI产品",
+  "track": "AI产品",
+  "title": "Skydive：让 ChatGPT 接管你的 Mac",
+  "stand": "12 月 14 日上线，在 ChatGPT 桌面版用语音或打字指挥电脑：看屏幕、点鼠标、打字、跨 App 操作，速度是旧版 computer use 的十倍以上。一个桌面任务约 2 分钟，旧版 11 分钟，人做约 1.6 小时。",
+  "body": [
+   "做什么：它把\"截图—思考—点击\"的循环换成实时视频流，边看边动，还能在你屏幕上叠一层标注告诉你它在干嘛；随时能叫停、改方向。",
+   "入口与收费：只在 macOS（需 26 以上）的 ChatGPT 桌面版，Pro 三档与 Business Premium 可用；不额外收费，直接吃 ChatGPT 与 Codex 的共享额度——全用在 Skydive 上，Pro 100 每周 5 小时、Pro 500 25 小时，折算约每小时 4.6 美元。",
+   "需求与竞品：需求是\"不想自己点\"。竞品是各家 computer-use agent，但它快在一个量级，且允许边听边改。欧洲与英国的 Pro 用户被排除在外，说明读屏类功能在监管市场要单独过关。",
+   "优劣：优势是速度与实时纠偏，第一次让\"嘴替\"真能干活；劣势是只覆盖 Mac、只给高价档、Fastest 更烧额度，后台监听也算用量。"
+  ],
+  "source": "OpenAI 官方",
+  "url": "https://openai.com/index/meet-skydive/",
+  "repo": "",
+  "notes": [],
+  "refs": [
+   {
+    "t": "各档时长与小时成本换算",
+    "u": "https://newbusinessscope.com/openai-skydive-explained-chatgpt-now-runs-your-mac-by/"
+   },
+   {
+    "t": "实时视频流架构说明",
+    "u": "https://ppc.land/openais-skydive-lets-chatgpt-drive-a-mac-but-pro-users-in-europe-wait/"
+   }
+  ],
+  "tags": [
+   "computer-use",
+   "订阅"
+  ]
+ }
+]
