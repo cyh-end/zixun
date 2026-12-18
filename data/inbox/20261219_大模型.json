@@ -1,0 +1,56 @@
+[
+ {
+  "id": "20261219-10",
+  "date": "2026-12-18",
+  "domain": "大模型",
+  "title": "Gemini Helium 把编程账单砍了两三成",
+  "stand": "同等智能分数下默认少输出四成 token，内部编程测试中档成本降 20–30%；闭源，定价没变。",
+  "body": [
+   "这是降本，不是突破。Gemini Helium 在人工分析智能指数上拿到 55 分，比上一代 Hydrogen 高 5 分；真正变的是它不需要“想很久、写很多”才能拿到这个分——默认档的输出 token 比之前少了四成以上。",
+   "跟别人比，它是在追平而不是拉开。Claude Opus 5.5 同分区间，GPT-6.2 Sol 是 54；Helium 的单价还低约两成五，输入 1.5 美元、输出 7.5 美元每百万 token。细分上它强在编码和自动化工作流，弱在终端里连续操作，那一项分数落后 Claude 约 4 分。",
+   "它预示的是成本曲线下移，而不是能力边界扩张。同样的预算能跑更多步 agent，原来因为 token 太贵而砍掉的链路——批量客服、逐条代码审查、表单流水线——重新算得过账；代价是遇到硬任务得手动路由到更贵的模型，调度变复杂。",
+   "用人话说，它不是变聪明，是变节俭。以前模型靠写长篇草稿拿高分，现在用更短的草稿拿到同样的分，账单自然下来；对每天跑几万次调用的公司，省下的就是真金白银。"
+  ],
+  "source": "Google Blog",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-helium-now-available/",
+  "refs": [
+   {
+    "t": "OfficeChai：Helium 指数与定价（12/18）",
+    "u": "https://officechai.com/ai/gemini-helium-now-available-scores-55-on-artificial-analysis-intelligence-index-20-30-lower-coding-costs/"
+   }
+  ],
+  "repo": "",
+  "tags": [
+   "闭源",
+   "降本",
+   "Gemini Helium"
+  ]
+ },
+ {
+  "id": "20261219-11",
+  "date": "2026-12-18",
+  "domain": "大模型",
+  "title": "GPT-Live-1.2 让语音也能看见画面",
+  "stand": "原生全双工视频，边听边说边看；闭源，只走 App 与 API。这是补齐 Gemini 两天前的那一步。",
+  "body": [
+   "这是补齐，不是突破。GPT-Live-1 在七月就把“边说边听”做出来了，这次把视频接进同一套架构，让模型同时处理语音和画面帧；而 Gemini Live Duplex 1 在 12 月 15 日已经发布了全双工视频。",
+   "差异在分工。OpenAI 让语音模型负责看和说，遇到复杂的推理就转给前沿模型在后台算，对话不中断；Gemini 那条路是把语音与视觉端到端做在一起，语音质量分更高。OpenAI 自评在五项视频基准里四项高于或持平所有对比模型，五项语音基准里四项第一。",
+   "它预示的是实时视觉助手的入口从“拍一张照再问”变成“一直看着”。对眼镜、耳机这类硬件，模型这一层已经够用，瓶颈转到续航、散热和隐私；对应用，分步指导、现场翻译、排障这类场景可以不再靠截图。",
+   "代价是闭源。开发者只能走 API，按键控制响应节奏的新参数叫 speech_eagerness，音色加到 40 个；普通用户侧，付费档默认换成 1.2，免费档给轻量版 Quip，能力有落差。"
+  ],
+  "source": "OpenAI",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+  "refs": [
+   {
+    "t": "OpenAI 开发者社区公告（12/19）",
+    "u": "http://www.shturl.cc/79dc8841842bbc60f2f0b06f4c7d7688"
+   }
+  ],
+  "repo": "",
+  "tags": [
+   "闭源",
+   "全双工视频",
+   "语音模型"
+  ]
+ }
+]

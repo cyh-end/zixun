@@ -1,0 +1,29 @@
+[
+ {
+  "id": "20261219-12",
+  "date": "2026-12-17",
+  "domain": "AI产品",
+  "track": "AI产品",
+  "title": "Claude 能在任何输入框里听写了",
+  "stand": "桌面端按住快捷键，口述直接落到光标所在位置；随订阅提供，手机端同步上实时口译。",
+  "body": [
+   "做什么：Claude 桌面端上线 Quick Write，在任意应用里按住快捷键说话，文字直接写进当前光标位置，不经过剪切板。终端窗口和密码框里不触发。",
+   "入口与需求：入口是桌面 App 的全局快捷键，覆盖 Mac、Windows、Linux；免费版与 Pro、Max、Ultra 都能用，Team 与 Enterprise 还没开。它解决的是“在 Claude 里说完再复制出去”这一步。",
+   "收费：没有单独定价，含在订阅里。同一批更新里，手机端给 Pro、Max、Ultra 开了实时口译，语音模式支持的语言从十几种扩到 50 种。",
+   "竞品与优劣：对手是 OpenAI 的 Skydive（能直接操作 Mac，更像 agent）和系统自带听写。Claude 强在跨应用、可改写、懂上下文；弱在只写不发送，企业版缺席，中文场景的专有名词识别还要看实际表现。"
+  ],
+  "source": "Claude Blog",
+  "url": "https://claude.com/blog/quick-write-and-live-translation",
+  "refs": [
+   {
+    "t": "AI Leaderboard 周报（12/17）",
+    "u": "https://www.aileaderboard.com/news/quick-write-live-translation"
+   }
+  ],
+  "tags": [
+   "听写",
+   "桌面端",
+   "Claude"
+  ]
+ }
+]

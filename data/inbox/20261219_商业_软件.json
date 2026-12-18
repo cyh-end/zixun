@@ -1,0 +1,29 @@
+[
+ {
+  "id": "20261219-06",
+  "date": "2026-12-17",
+  "track": "软件",
+  "domain": "商业",
+  "title": "ChatGPT 把 Chat 和 Work 并成一个额度",
+  "stand": "标准席位 25 美元一月、高级 125；Chat、Work、Codex 共用一套内含额度，超出再买 credits。",
+  "body": [
+   "OpenAI 把 ChatGPT 的 Chat 与 Work 合成一个界面，Business 只留两种席位：标准 25 美元一席位一月，年付 20；高级 125，年付 100。一个付费席位就能开工作区。",
+   "赚钱方式变成“保底加计量”。席位费把每个员工锁进来，Chat、Work、Codex 共用一份内含额度，用超了再买 workspace credits；重的用户多付，轻的用户不跑。",
+   "这一步对做工具的人是提醒。按人头卖，agent 跑起来的用量收不到钱；按用量卖，轻度用户又被吓走。OpenAI 的解法是把两条并在一起，用席位保收入底盘，用额度收增量。",
+   "卡住的地方是预算不可预测。额度上限没有公开数字，企业没法做年度预算；对手 Claude Team 同价 25 美元但要两个席位起，竞争点已经转到“额度够不够用”，不是单价高低。"
+  ],
+  "source": "OpenAI Help Center",
+  "url": "https://help.openai.com/zh-hans-cn/articles/8792536-managing-billing-and-seats-in-chatgpt-business",
+  "refs": [
+   {
+    "t": "Growth Cab：Claude 与 ChatGPT 企业版比价（12/18）",
+    "u": "https://www.growthcab.com/claude-vs-chatgpt-for-business"
+   }
+  ],
+  "tags": [
+   "席位定价",
+   "ChatGPT Business",
+   "额度"
+  ]
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "id": "20261219-04",
+  "date": "2026-12-16",
+  "track": "软硬结合",
+  "domain": "投资",
+  "title": "Physical Intelligence 融 15 亿，估值 206 亿",
+  "stand": "Avenir 与 Lux 领投，累计融资约 35 亿；钱买的是一个能装进任何本体的机器人“大脑”。",
+  "body": [
+   "Physical Intelligence 完成 15 亿美元新融资，由现有投资方 Avenir 与 Lux Capital 领投，累计融资约 35 亿美元，投后估值 206 亿美元。此前贝索斯、Thrive、CapitalG 都已进场。",
+   "这笔钱被关注，是因为它押的位置不在本体上。公司 2024 年由 DeepMind、斯坦福、伯克利的 researchers 组起来，做的是跨本体的通用策略模型，目标是同一套权重放进不同形状的机器人。",
+   "逻辑在于数据。模型能力随部署台数增长，台数又依赖于模型好用；投资人连续加注，赌的是这个飞轮先转起来，之后本体厂要么自研、要么买授权，软件层会像操作系统一样收一层钱。",
+   "影响会先落在本体厂的毛利表。人形机器人整机毛利本就薄，如果大脑要按台付费或分成，整机厂的价格空间再被切一块；反过来，敢自研的厂商能把这块钱留在自己手里，但要多背一支模型团队。",
+   "206 亿对应的规模收入还没出现，锚点不在出货量，在“同一策略换本体后的成功率”和独家数据。最可能死的地方是泛化不够：换个夹爪、换个负载，模型就要重训，飞轮就断。"
+  ],
+  "source": "SiliconANGLE",
+  "url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/",
+  "refs": [
+   {
+    "t": "VC News Daily（12/18）",
+    "u": "https://vcnewsdaily.com/physical-intelligence/venture-capital-funding/ssqprspvfv"
+   }
+  ],
+  "tags": [
+   "具身智能",
+   "通用大脑",
+   "Physical Intelligence"
+  ]
+ }
+]
