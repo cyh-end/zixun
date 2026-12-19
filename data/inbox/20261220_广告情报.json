@@ -1,0 +1,26 @@
+[
+ {
+  "id": "20261220-08",
+  "date": "2026-12-18",
+  "domain": "广告",
+  "track": "",
+  "task": "广告情报",
+  "title": "明年 1 月起，谷歌广告后台不认机器人",
+  "stand": "Google Ad Manager 更新平台政策：2027 年 1 月起，AI agent、自主浏览器和脚本操作网页后台需获明确许可，官方推荐走 API 或 MCP。",
+  "source": "The Decoder / Google 政策页",
+  "url": "https://the-decoder.de/google-verbietet-ab-januar-2027-den-zugriff-durch-ki-agenten-auf-seine-werbeplattformen/",
+  "repo": "",
+  "tags": [
+   "Google Ad Manager",
+   "AI agent",
+   "平台政策"
+  ],
+  "body": [
+   "发生了什么：Google Ad Manager 团队在「Platform Program Policies」的禁止活动条款里加了新规：2027 年 1 月起，未经明确许可，不得用自主浏览器、AI agent 或类似工具读写账号、广告系列和广告数据。",
+   "范围要分清：政策覆盖的是 Ad Manager、Ad Manager 360、Display & Video 360、Search Ads 360、Campaign Manager 360、Authorized Buyers 这批平台产品；Google Ads（自助投放那套）不在同一份政策里，另有条款。",
+   "为什么这么做：谷歌给的理由是安全、可审计、稳定——一个在网页上模拟人点击的 agent，出错是批量出错，还很难追溯是谁干的。对平台来说，API 是有身份、有限流、可吊销的入口，浏览器没有。",
+   "对投放侧的影响：用浏览器 agent 或云主机脚本登录 Ad Manager 抓报表、改库存、暂停广告的团队，要在 1 月前把流程搬到官方 API 或 MCP 服务器；卖「浏览器自动化」广告工具的供应商，产品逻辑要重做，否则风险落在客户账号上。",
+   "现在还不确定的：新政策原文尚未上线，具体 1 月哪一天、怎么申请许可、有没有过渡期、如何识别 agent，谷歌都没公布。能确定的是官方通道已经铺好：Ad Manager REST API 全量开放并加了只读 scope，MCP 服务器可用，SOAP 接口 2027 年 2 月起不再接新客户。"
+  ]
+ }
+]

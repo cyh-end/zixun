@@ -1,0 +1,64 @@
+[
+ {
+  "id": "20261220-09",
+  "date": "2026-12-17",
+  "domain": "AI产品",
+  "track": "拆解",
+  "task": "AI产品_拆解",
+  "title": "边说边干：两条实时语音路线",
+  "stand": "让语音助手一边说话一边调工具，有两条路：把分叉解码做进模型（Inkling Interaction），或在外面挂一个编排器、说到一半暂停去调。前者不牺牲延迟但要重训，后者便宜但每调一次断一拍。",
+  "source": "Thinking Machines 官方发布",
+  "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+  "repo": "",
+  "tags": [
+   "实时语音",
+   "分叉解码",
+   "agent"
+  ],
+  "notes": [
+   {
+    "k": "小一",
+    "tip": "为全双工预训练把数据扩到约 4000 亿 token，双说话人分成两路干净声道",
+    "url": "https://futurumgroup.com/insights/thinking-machines-embeds-full-duplex-ai-into-the-model-core/"
+   },
+   {
+    "k": "小二",
+    "tip": "音频 token 采样率从 20Hz 降到 10Hz，同等 token 预算多训约 1.5 倍音频",
+    "url": "https://futurumgroup.com/insights/thinking-machines-embeds-full-duplex-ai-into-the-model-core/"
+   },
+   {
+    "k": "小三",
+    "tip": "Artificial Analysis 语音互转指数 87.2（第 5），τ-Voice 2.0 agentic 任务 88.4%（第 1）；首帧音频 0.79 秒，Gemini Live Duplex 1 为 0.58 秒",
+    "url": "https://i10x.ai/news/thinking-machines-inkling-interaction-benchmarks-vs-gemini-duplex-us-limits"
+   },
+   {
+    "k": "小四",
+    "tip": "Inkling 2 家族约 4100 亿总参数、116 亿激活；playground 后端用 Inkling 2 Small",
+    "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+   }
+  ],
+  "refs": [
+   {
+    "t": "Introducing Inkling Interaction（Thinking Machines Lab，2026-12-17）",
+    "u": "https://thinkingmachines.ai/news/inkling-interaction/"
+   },
+   {
+    "t": "Thinking Machines Embeds Full-Duplex AI Into the Model Core（Futurum，2026-12-18）",
+    "u": "https://futurumgroup.com/insights/thinking-machines-embeds-full-duplex-ai-into-the-model-core/"
+   },
+   {
+    "t": "Inkling Interaction 独立榜单核对（i10X，2026-12-18）",
+    "u": "https://i10x.ai/news/thinking-machines-inkling-interaction-benchmarks-vs-gemini-duplex-us-limits"
+   }
+  ],
+  "body": [
+   "结论：要「不停顿地边说边干」，目前只有把交互做进模型内部这一条路能同时保住延迟和任务完成度；外面挂编排器的路线能干活，但每次调工具都要把对话切一刀。两条路的成本不在钱上，在训练数据和模型规模上。",
+   "边界先划清。它解决的是「实时陪伴型的执行」：用户说话、镜头在动、后台同时跑搜索或长任务，结果再并回对话。它不解决复杂任务的正确率天花板，也不保证并发很多路时不掉帧；现在的开放形态是美国区的免费 playground 和一小批设计伙伴的 API，价格和并发上限都还没公布。",
+   "机制的核心是分叉。主对话流一直在解码、一直在听；需要调工具时，模型从当前状态分出一支独立流去搜、去建、去跑一个后端会话，完成后再把结果并回主流，主流的节奏不受影响①②。这要求模型在预训练阶段就见过大量「双方同时说、同时有动作」的数据，而不是把语音识别和对话拼在一起。",
+   "最脆的环节在「并回」。分叉时复制的是同一个上下文状态，支流跑了几十秒、拿回一堆新内容，主流这期间又往前走了——合并时哪些该覆盖、哪些该丢弃，没有标准答案；支流预算超了、被取消、或者工具返回失败，都会在主对话里留下一个说不清的缺口。外部编排路线没有这个问题，因为它干脆停下来等。",
+   "取舍很清楚。做进模型换来的是延迟不被工具拖累，代价是训练成本与模型体型：要重训全双工数据①，音频采样率还得降下来省 token②，模型本身是四千亿级的稀疏结构④。外面挂编排器换来的是便宜和可换模型，代价是每次工具调用都断一拍，长任务期间用户只能等。",
+   "成绩也印证这个分工：在需要连续调用工具的语音 agent 任务上它排第一③，但在纯对话的语音互转指数上排第五，首帧出声比 Gemini 慢——它把预算花在了「同时做别的事」，不是「更会聊天」。",
+   "版本与观察点：playground 后端是 Inkling 2 Small，产物只在会话内存在、不能导出；API 下一步开放后要看三件事——单会话能并行几支、支流失败怎么在主对话里收尾、以及并回错误率随会话时长怎么涨。这三项决定它是真的「边说边干」，还是只是演示。"
+  ]
+ }
+]

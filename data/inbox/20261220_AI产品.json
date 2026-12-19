@@ -1,0 +1,52 @@
+[
+ {
+  "id": "20261220-05",
+  "date": "2026-12-17",
+  "domain": "AI产品",
+  "track": "AI产品",
+  "task": "AI产品",
+  "title": "Claude 里能直接做表了，免费档也给",
+  "stand": "Claude Sheets 12 月 17 日转正，所有档位含免费版可用；单表上限从 10 万格提到 100 万格，仍然没有 PDF 导出。",
+  "source": "Claude Changelog",
+  "url": "https://claude.com/changelog/claude-sheets-is-generally-available",
+  "repo": "",
+  "tags": [
+   "Claude",
+   "表格",
+   "办公"
+  ],
+  "body": [
+   "做什么：在任意对话里说「给我一个招聘 tracker / 季度预算 / 财务模型」，Claude 直接生成带标签页、公式、下拉框的表格，你和同事、Claude 可以继续在格子里改。",
+   "入口：网页、桌面端、手机端都能用，入口就是聊天框，不需要另开产品；生成后可以导出 .xlsx 或 CSV，也能接到 Airtable、Asana、monday、Smartsheet。",
+   "需求：抓的是「不想为了一个临时表去学 Excel」的人——小团队排期、投放预算、月度报表。它的定位是「够用的轻表」，不是替代 Excel。",
+   "收费：不单独收费，算进各档位的用量额度；免费版也能用，这是它和 Excel Copilot、Gemini 表格最大的差别之一。企业版 1 月 6 日起对未设置的组织默认开启。",
+   "竞品：Excel + Copilot（功能全但要求 Microsoft 365）、Gemini 的表格能力（在 Workspace 里）、ChatGPT（偏生成文件而非持续协作编辑）。Claude 的差异是「模型和人在同一张表上同时改」。",
+   "优劣：优在协作与门槛——动态表能拖滑块试情景，任一数字能回溯到公式，百万格容量对多数团队够用，还带逐步讲解。劣在深度——没有 PDF 导出，复杂财务建模、宏、数据透视的边角仍要回 Excel；公式对不对仍要人核，模型算错时表格看起来一样整齐。"
+  ]
+ },
+ {
+  "id": "20261220-06",
+  "date": "2026-12-17",
+  "domain": "AI产品",
+  "track": "AI产品",
+  "task": "AI产品",
+  "title": "Suno 不做提示词了，改让你拖滑块",
+  "stand": "Suno 在 iOS/Android 上线 Spin：用流派、情绪、乐器、速度的滑块连续生成歌曲，额度按分钟算，免费档每月约 30 分钟。",
+  "source": "Suno 帮助中心 / TechCrunch",
+  "url": "https://www.aimusicpreneur.com/ai-tools-news/suno-spin-steer-ai-songs-with-sliders-mobile-app-december-2026/",
+  "repo": "",
+  "tags": [
+   "Suno",
+   "AI音乐",
+   "交互"
+  ],
+  "body": [
+   "做什么：从预设（比如 Evening Vibes）、歌单或一首歌起手，Spin 连续生成新歌；你点、滑、切「配料」——流派、情绪、乐器、速度、歌词主题、人声——它把这些选择在后台翻译成提示词，喂给 v6 模型。",
+   "入口：只有 iOS 和 Android 应用，需要 1.101 以上版本；网页端没有。起点可以在首页预设、资料库里的 New Spin，或任意一首歌/歌单/专辑的 Start Spin。",
+   "需求：抓的是「知道想要什么感觉、但写不出提示词」的人。过去 AI 音乐的门槛在措辞，现在门槛变成「愿意花时间滑」。",
+   "收费：Spin 有单独的分钟额度，不占歌曲 credits——免费档每月约 30 分钟，Pro 2 到 4 小时，Premier 5 到 9 小时；跳过和调参都扣时间，越滑越快用完。应用里暂时看不到剩余额度。",
+   "竞品：Udio 的续写/混音、传统提示词式生成器。差异在于它把「迭代」变成实时操作，而不是改一句 prompt 重新生成。",
+   "优劣：优在探索成本低，适合找风格、做草稿；版权沿用原有规则——免费档归 Suno、仅非商用，Pro/Premier 有商用权，翻别人的歌是共同所有、任何档位都不能商用。劣在精确控制：滑块的映射仍是提示词，改不到某一小节的具体和弦；额度按分钟烧，重试多次很快见底。"
+  ]
+ }
+]
