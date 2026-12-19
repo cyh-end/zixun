@@ -37,6 +37,19 @@ def ensure_watch():
         print("⚠ 论文观察池抓取失败，已跳过（不影响出稿）")
 
 
+def ensure_aihot():
+    """每天第一次入库前跑一次 AIHOT 雷达（影子模式，只落 data/watch/aihot/）；失败只提示。"""
+    import datetime
+    today = datetime.date.today().strftime("%Y%m%d")
+    out = os.path.join(ROOT, "data", "watch", "aihot", f"{today}_candidates.json")
+    if os.path.exists(out):
+        return
+    print("\n▶ AIHOT 雷达（当日首次，影子模式）")
+    r = subprocess.run([PY, "tools/aihot_pull.py"], cwd=ROOT)
+    if r.returncode != 0:
+        print("⚠ AIHOT 雷达失败，已跳过（不影响出稿）")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--file", required=True, help="任务产出的 JSON（数组或 {cards:[]}）")
@@ -45,6 +58,7 @@ def main():
     a = ap.parse_args()
 
     ensure_watch()
+    ensure_aihot()
     if not os.path.exists(a.file):
         raise SystemExit(f"✗ 找不到 {a.file}")
 

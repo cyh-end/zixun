@@ -49,10 +49,16 @@ def save(rows):
 PAPER_HOSTS = ("arxiv.org", "openreview.net", "proceedings.neurips.cc", "proceedings.mlr.press",
                "aclanthology.org", "ieeexplore.ieee.org", "dl.acm.org", "nature.com",
                "science.org", "ieee-iedm.org", "hotchips.org")
-OFFICIAL_HOSTS = ("huggingface.co", "github.com", "openai.com", "anthropic.com", "deepmind.google",
-                  "blog.google", "ai.google", "qwenlm.github.io", "moonshot.ai", "sensetime.com",
-                  "samsung.com", "nvidia.com", "apple.com", "meta.com", "microsoft.com",
-                  "bytedance.com", "seed.bytedance.com")
+OFFICIAL_HOSTS = ("huggingface.co", "github.com", "openai.com", "deploymentsafety.openai.com",
+                  "anthropic.com", "claude.com", "deepmind.google", "blog.google", "ai.google",
+                  "ai.google.dev", "research.google", "qwenlm.github.io", "moonshot.ai",
+                  "sensetime.com", "samsung.com", "nvidia.com", "apple.com", "meta.com",
+                  "about.fb.com", "research.meta.ai", "microsoft.com", "bytedance.com",
+                  "seed.bytedance.com", "mistral.ai", "thinkingmachines.ai", "transluce.org",
+                  "hai.stanford.edu", "metr.org", "sakana.ai", "modal.com", "cognition.com",
+                  "factory.com", "vercel.com", "elevenlabs.io", "suno.com", "hunyuan.tencent.com",
+                  "amazon.science", "databricks.com", "grok.com")
+SOCIAL_HOSTS = ("x.com", "twitter.com")
 
 
 def _src_level(url):
@@ -68,6 +74,9 @@ def _src_level(url):
 
 def check_firsthand(raw):
     urls = [raw.get("url", "")] + [r.get("u", "") for r in raw.get("refs", []) if isinstance(r, dict)]
+    if any(h in (raw.get("url") or "").lower() for h in SOCIAL_HOSTS):
+        if not any(u and not any(h in u.lower() for h in SOCIAL_HOSTS) for u in urls[1:]):
+            raise ValueError(f'{raw["id"]} url 是社交平台，refs 里必须还有一条非社交链接（见 02a §2.1）')
     best = max((_src_level(u) for u in urls), default=0)
     if raw["domain"] == "大模型" and best == 0:
         raise ValueError(f'{raw["id"]} 大模型条目没有论文或官方一手源（见 01_规则/02a_一手源清单.md）')
