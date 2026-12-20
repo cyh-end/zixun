@@ -1,0 +1,32 @@
+[
+ {
+  "id": "20261221-11",
+  "date": "2026-12-17",
+  "domain": "广告",
+  "title": "ChatGPT 广告开自助，日预算 25 美元起",
+  "stand": "OpenAI 的广告后台已开放自助入驻，89 个国家可投，美国账户每日最低预算 25 美元，新客花 500 送 500，活动到 12 月 31 日。定向不是人群包，而是对话上下文。中小投手第一次能直接买 ChatGPT 的库存。",
+  "body": [
+   "OpenAI 的 Ads Manager 已从试点转为自助入驻：广告主在 ads.openai.com 开户即可投放，覆盖 89 个国家，美国账户每日最低预算 25 美元，新广告主花满 500 美元送 500 美元额度，活动到 2026 年 12 月 31 日。",
+   "平台为什么改：试点期是几十万美元起投、直客与代理为主的生意，改成公开拍卖并把门槛降到 25 美元，才能把库存铺满 Free 与 Go 两档用户的对话流量，也才能在 2027 年之前拿到足够的竞价密度。",
+   "对投放方，定向靠对话上下文、位置与自定义人群，计费分 CPM、CPC，以及按点击计价的转化优化，不按转化付费；旧的手动 Max CPC 与 Max bid 在 2027 年 1 月退场，新账户要用 Target CPC、Target CPA 或智能出价。",
+   "成本与合规要单列：Plus、Pro、Business、Enterprise 与教育账户看不到广告，医疗、处方药、信用修复、债务减免、短期贷款等类目全境禁投，法律服务只限美国持牌律师；投手应把这部分预算与搜索分开核算，避免把新库存的波动算进老渠道的报表。"
+  ],
+  "source": "OpenAI Help Center",
+  "url": "https://help.openai.com/zh-hans-cn/articles/20001220-chatgpt-ads-faq-for-advertisers",
+  "refs": [
+   {
+    "t": "OpenAI 广告主 FAQ（2026-12-17）",
+    "u": "https://help.openai.com/zh-hans-cn/articles/20001220-chatgpt-ads-faq-for-advertisers"
+   },
+   {
+    "t": "自助投放与出价细节整理",
+    "u": "https://95projects.com/chatgpt-ads/"
+   }
+  ],
+  "tags": [
+   "ChatGPT Ads",
+   "自助投放",
+   "竞价"
+  ]
+ }
+]

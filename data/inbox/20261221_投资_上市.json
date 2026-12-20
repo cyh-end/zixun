@@ -1,0 +1,38 @@
+[
+ {
+  "id": "20261221-02",
+  "date": "2026-12-18",
+  "track": "上市",
+  "domain": "投资",
+  "title": "SB Energy 拿到 6.1GW 并网，IPO 还没定价",
+  "stand": "12 月 18 日 SB Energy 公告，得州三个数据中心园区拿到 ERCOT Batch Zero 认定，合计 6.1GW。它 9 月递交 S-1，8.8GW 租约、在运为零，路演因出价低于 500 亿美元估值而暂停。并网资格成了这份 IPO 最硬的资产证明。",
+  "body": [
+   "12 月 18 日，SB Energy 公告其 Milam、Borden、Scurry 三县的数据中心园区通过 ERCOT Batch Zero 认定，合计 6.1GW，其中 3.34GW 是基础负荷、2.76GW 是已研究负荷。这是得州给高用电项目排队接入的过渡程序。",
+   "值得关注的是它出现在 IPO 的定价窗口前。SB Energy 9 月 1 日公开递交 S-1，当时签约 8.8GW 数据中心租约、在运容量为零；原定 9 月下旬的路演因投资人出价低于 500 亿美元目标而暂停，此后推迟到年末再看窗口。",
+   "背后逻辑是瓶颈从芯片转向电与并网。租约只是纸面容量，拿到 Batch Zero 才拿到排队位置；对以 OpenAI 为租户的园区，并网顺序直接决定收入起算时间。",
+   "影响是电力开发商在 AI 链条里的议价上升。S-1 里 4390 亿美元 backlog 主要压在俄亥俄 8GW 园区，后续 capex 约 1780 亿美元；谁先送电，谁先收租，也先拿到下一轮项目的融资条件。",
+   "钱的真实投向是并网权、变电资产与长期租约，不是模型。估值锚在签约容量与租期，但首批送电在 2028 年、俄亥俄排到 2031 年，中间电价、设备交期或租户资本开支任何一项变化，都会把这一定价重算。"
+  ],
+  "source": "SB Energy",
+  "url": "https://sbenergy.com/sb-energy-ercot-batch-zero/",
+  "refs": [
+   {
+    "t": "SB Energy 关于 ERCOT Batch Zero 的公告（2026-12-18）",
+    "u": "https://sbenergy.com/sb-energy-ercot-batch-zero/"
+   },
+   {
+    "t": "S-1 与 IPO 条款梳理（MLQ.ai）",
+    "u": "https://mlq.ai/research/sb-energy-ipo-softbank-s-power-developer-bets-on-8-8-gw-of-openai-and-softbank-data/"
+   },
+   {
+    "t": "递交 S-1 的官方公告（2026-09-01）",
+    "u": "https://sbenergy.com/sb-energy-publicly-files-registration-statement-proposed-ipo/"
+   }
+  ],
+  "tags": [
+   "IPO",
+   "数据中心电力",
+   "并网"
+  ]
+ }
+]

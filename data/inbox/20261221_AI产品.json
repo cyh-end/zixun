@@ -1,0 +1,54 @@
+[
+ {
+  "id": "20261221-08",
+  "date": "2026-12-17",
+  "domain": "AI产品",
+  "title": "Factory 让 agent 自己跑实验，直到达标",
+  "stand": "Factory 在 Workstreams 上线 Autoresearch：给一个目标和指标，编排 agent 把任务分到多台机器并行试假设，每条结果都验证，达标或烧完预算就停。官方自报两次运行：给一道 15 年未解的组合数学问题找到新界，Droid 的轮次错误率降六成以上。",
+  "body": [
+   "Factory 在 Workstreams 里上线 Autoresearch，定位是多 agent 优化器：团队先和目标、指标、护栏、预算对齐，系统记下基线，再把独立实验组分派到不同机器上并行跑，每条改动都要过验证才继续。",
+   "入口是桌面端与网页端的 Workstreams，新建时选 Automated Research & Discovery 或 Research 模板；按现有套餐与席位计费，没有单独的研究功能价。编排 agent 与执行 agent 可以跑在任何模型上，共享一个文件夹做记忆。",
+   "省掉的是人盯实验这一段。过去调指标要人写假设、排队跑、分辨噪声；现在每个假设、改动、结果与成本都留痕，回退的路线带着原因被丢掉，下一轮不重复。它还会先跑便宜的快检，让弱方向尽早失败。",
+   "竞品是 Cognition 的 Devin 与各家 agent 平台；差异在多机并行与“验证后再前进”的编排，不在模型本身。官方自报两次运行：11 月给一道 15 年未解的组合数学问题找到新界，以及把 Droid 的轮次错误率降了六成以上；这两个数都是公司口径，尚无第三方复现。"
+  ],
+  "source": "Factory",
+  "url": "https://factory.com/news/autoresearch",
+  "refs": [
+   {
+    "t": "Factory Autoresearch 发布（2026-12-17）",
+    "u": "https://factory.com/news/autoresearch"
+   }
+  ],
+  "tags": [
+   "多agent",
+   "自动研究",
+   "Factory"
+  ]
+ },
+ {
+  "id": "20261221-09",
+  "date": "2026-12-18",
+  "domain": "AI产品",
+  "title": "ChatGPT 出了营销插件，接你现有工具",
+  "stand": "OpenAI 上线 ChatGPT for Marketing 插件，把品牌指南、模板、设计系统、客户调研和往期 campaign 接进对话，再连 Canva、Figma、Adobe、HubSpot、Suno 等工具。按现有订阅提供，不单独收费。它卖的是“少找一次资料”，不是又一个生成器。",
+  "body": [
+   "OpenAI 上线 ChatGPT for Marketing 插件：用户先告诉 ChatGPT 资料放在哪，包括品牌指南、模板、设计系统、调研与历史 campaign；之后每次调用，插件自动拉取对应上下文，保证产出与品牌一致。",
+   "入口是 ChatGPT 内的插件与 marketing Space，合作连接器包括 Canva、Figma、Adobe、CapCut、Suno、HubSpot、Salesforce、Asana、Airtable、Supermetrics、Exa 等，随现有套餐提供，不单独定价，可用性按套餐、地区和空间设置不同。",
+   "需求是省掉“找资料”这一步：做受众研究时直接比对访谈记录与公开评论，写 brief 时从 Asana、Airtable 取计划，投放后用 Supermetrics 对渠道结果。过去这些要在五六个工具里来回切，现在留在同一段对话里。",
+   "竞品是 Canva 的 Magic Studio 与 Adobe 的生成套件，以及各家 agent 套件；它赢在上下文与对话历史，劣势是依赖第三方连接器权限，企业管理员一关就用不了，且产出仍要人过品牌与法务。"
+  ],
+  "source": "OpenAI",
+  "url": "https://openai.com/index/market-beyond-your-means",
+  "refs": [
+   {
+    "t": "OpenAI 发布页（2026-12-18）",
+    "u": "https://openai.com/index/market-beyond-your-means"
+   }
+  ],
+  "tags": [
+   "营销",
+   "插件",
+   "ChatGPT"
+  ]
+ }
+]

@@ -1,0 +1,29 @@
+[
+ {
+  "id": "20261221-05",
+  "date": "2026-12-20",
+  "track": "软硬结合",
+  "domain": "商业",
+  "title": "Artly 的咖啡机器人卖了 40 个点位",
+  "stand": "12 月 20 日 Artly 公布 880 万美元新融资，累计 2300 万美元，AAC 与 Capstone 参投。它的 Barista Bot 已在 40 多个点位做了超过 100 万杯咖啡，靠卖硬件、租设备、授权软件三头收钱。它真正攒下的是 120 万条真实操作数据。",
+  "body": [
+   "12 月 20 日，西雅图的 Artly 公布 880 万美元新资金，其中约 409 万来自 StartEngine 众筹，475 万来自 AAC 科技与 Capstone 等战略投资人，累计融资 2300 万美元。它的主力产品是自动咖啡亭 Barista Bot。",
+   "卖法是三段：硬件直接卖断、设备租赁、软件授权；点位包括英伟达、微软、梅奥诊所、MUJI 的场地运营方，已做了超过 100 万杯。咖啡只是入口，同一套训练层正在切吧台、后厨、物流与护理辅助。",
+   "这套组合赚钱靠的是运营数据而不是机械结构。每个点位把成功与失败的动作回流，公司称已积累 120 万个真实灵巧操作数据点，模仿学习让新任务在半小时级训练里起步，换场景时省掉重新编程。",
+   "卡点在跨形态迁移。咖啡是固定工位、固定动作、容错靠倒掉重做；换到后厨或护理，抓取对象、节拍与安全边界全变。它自己的下一站是带相机与传感器的 20 自由度灵巧手，能不能复用现有数据集，是这门生意从 40 个点位走向规模的关键验证。"
+  ],
+  "source": "Tech Company News",
+  "url": "https://www.techcompanynews.com/artly-has-secured-8-8-million-in-new-capital-lifting-its-total-funding-to-23-million/",
+  "refs": [
+   {
+    "t": "Artly 融资与运营数据报道（2026-12-20）",
+    "u": "https://www.techcompanynews.com/artly-has-secured-8-8-million-in-new-capital-lifting-its-total-funding-to-23-million/"
+   }
+  ],
+  "tags": [
+   "具身智能",
+   "咖啡机器人",
+   "模仿学习"
+  ]
+ }
+]

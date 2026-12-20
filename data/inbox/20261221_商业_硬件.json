@@ -1,0 +1,33 @@
+[
+ {
+  "id": "20261221-04",
+  "date": "2026-12-20",
+  "track": "硬件",
+  "domain": "商业",
+  "title": "台湾一条走私线，18 个月走了 12 亿美元芯片",
+  "stand": "美国国务院 6 月的一份外交电报显示，调查人员在 18 个月内记录到至少 12 亿美元的 AI 芯片与硬件经台湾及周边网络流入中国，其中包含被全面禁售的 Blackwell Ultra。禁售制造了价差，能拿到货的中间商拿走了这笔租金。",
+  "body": [
+   "美国国务院驻台外交官 6 月发出的电报显示，调查人员记录了至少 12 亿美元的芯片与硬件，在 18 个月内经台湾及周边网络流入中国，其中包括英伟达 Blackwell Ultra，而这一代此前是对华全面禁售的。",
+   "操作方式是壳公司、多层中间商，以及为并不存在的数据中心伪造运输单据。调查方认为这只是冰山一角，数十家公司可能转运了更大规模的技术；同一批货既服务中国客户，也挤薄了美国客户能分到的供给。",
+   "这门生意的利润来自禁令造成的价差与渠道租金，不在制造环节。谁有办法把货从合规区带到非合规区，谁就能在两边报价之间抽成；风险不在需求，而在单据与账户被追到。",
+   "监管侧的失灵更具体：商务部连续 13 个月没有往实体清单加一家公司，2025 年的许可证审查比前一年少约 1 万件，负责与他国合作反规避的办公室已经没有人员。这意味着查得到线索，也落不成处罚。"
+  ],
+  "source": "The Decoder / CBS News",
+  "url": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
+  "refs": [
+   {
+    "t": "The Decoder 汇总（引 CBS 与 WSJ）",
+    "u": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/"
+   },
+   {
+    "t": "CBS News 原报道",
+    "u": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/"
+   }
+  ],
+  "tags": [
+   "出口管制",
+   "Blackwell",
+   "渠道"
+  ]
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "20261221-06",
+  "date": "2026-12-18",
+  "domain": "大模型",
+  "title": "英伟达开源 30B 编码模型，3B 激活",
+  "stand": "12 月 18 日英伟达放出 Nemotron-Labs Cascade-3，开源权重，30B 总参数、每 token 约 3B 激活，1M 上下文。官方报 SWE Verified 75.7、Terminal-Bench 2.1 85.3。它不是独家，是把“本地跑编码 agent”这一档补齐，并压低了激活成本。",
+  "body": [
+   "12 月 18 日，英伟达发布 Nemotron-Labs Cascade-3，权重公开、无需申请，30B 总参数、每 token 约 3B 激活，上下文 1,048,576 token，许可为 OpenMDW 1.1，权重放在 Hugging Face。",
+   "它解决的是“在自己的机器上跑编码 agent”这一档。过去 30B 级模型在多轮 shell 会话里容易跑偏，这版用近 100 万个环境与任务做 agentic 编码后训练，覆盖软件工程、终端、前端、安全与 3D，官方报 SWE Verified 75.7、Terminal-Bench 2.1 85.3。",
+   "独家性判断：这是补齐，不是独家。Inkling2 Mini 26B 在 SWE Verified 上更高（79.2），Qwen4 35B 在 DeepSWE 更高（61.8），它的差异在 3B 激活带来的推理成本、1M 上下文和对 Claude Code、OpenHands 这类 harness 的开箱支持。",
+   "开源，仓库地址在 huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B。使用门槛是 BF16 约 63GB、要 vLLM 与大显存卡，官方只在 H100/H200/GB200 上测过，技术报告尚未发布，分数目前都是厂商自报。"
+  ],
+  "source": "NVIDIA Research",
+  "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+  "repo": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+  "refs": [
+   {
+    "t": "NVIDIA 发布页（2026-12-18）",
+    "u": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/"
+   },
+   {
+    "t": "模型卡与基准对照整理",
+    "u": "https://code404zero.com/en/nemotron-cascade-3-nvidia-coding-model/"
+   }
+  ],
+  "tags": [
+   "开源",
+   "编码agent",
+   "英伟达"
+  ]
+ },
+ {
+  "id": "20261221-07",
+  "date": "2026-12-17",
+  "domain": "大模型",
+  "title": "Meta 把实时语音开到 API，一分钟两分钱",
+  "stand": "12 月 17 日 Meta 把 Muse Realtime Voice 开到 Model API，语音进、语音出，按连接时长每分钟 0.02 美元计费。语音互转指数 87 分，每小时输入音频成本 1.41 美元，约为对手的四分之一到六分之一。这是降本，不是突破。",
+  "body": [
+   "12 月 17 日，Meta 把 Muse Realtime Voice 开放到 Model API，语音直接进、直接出，并附两侧转写。计费按连接时长，每分钟 0.02 美元，按秒计，背后的文本模型推理与联网搜索另算。",
+   "它解决的是“边说边查”。复杂查询、账户核对、多条件规划可以交给后台的 Muse 文本模型或开发者自己的 agent，语音层继续和用户对话，结果在下一轮再说，不用把整段推理卡在麦克风前。",
+   "定性是降本，不是突破。Artificial Analysis 语音互转指数上它得 87 分，与 Gemini 4 Live 同分，低于 Gemini Live Duplex 1 的 91；每小时输入音频成本 1.41 美元，对手分别是 8.12 与 4.15 美元。",
+   "是否独家：不独家。OpenAI 的 GPT-Live-1.2 与 Gemini Live 系列都在同一档能力，Meta 补的是价格与“把活派出去”的接口设计。闭源，只能走 API，训练覆盖 70 多种语言、11 种验证语言、200 多个预设声音，单次会话上限 60 分钟。"
+  ],
+  "source": "Meta / Unite.AI",
+  "url": "https://research.meta.ai/blog/muse-realtime-voice",
+  "refs": [
+   {
+    "t": "Meta 发布页",
+    "u": "https://research.meta.ai/blog/muse-realtime-voice"
+   },
+   {
+    "t": "价格与指数细节（Unite.AI）",
+    "u": "https://www.unite.ai/meta-opens-muse-realtime-voice-to-developers-through-model-api/"
+   },
+   {
+    "t": "Vercel AI Gateway 接入说明",
+    "u": "https://vercel.com/changelog/muse-realtime-voice-1-0-now-available-on-ai-gateway"
+   }
+  ],
+  "tags": [
+   "语音模型",
+   "闭源",
+   "降本"
+  ]
+ }
+]
