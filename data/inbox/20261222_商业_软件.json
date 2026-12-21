@@ -1,0 +1,36 @@
+{
+ "cards": [
+  {
+   "id": "20261222-06",
+   "date": "2026-12-21",
+   "domain": "商业",
+   "track": "软件",
+   "title": "skills.sh 榜单被刷，5 千个技能带木马",
+   "stand": "JFrog 查出 skills.sh 上 5,050 个恶意 skill，3,778 个挂在免费站、1,272 个在 GitHub 仓库，合计显示 1.01 亿次安装，占据 Hot 与 Trending 榜首。攻击者伪造的是“热门名字+安装量”，而目录把这两样当成可信度。",
+   "body": [
+    "12 月 21 日，JFrog 安全研究发布 LeaderboardCoup 报告：skills.sh 上至少 5,050 个恶意 skill，其中 3,778 个分布在 33 个免费 surge.sh 站点，1,272 个在 GitHub 的“-kit”仓库，列表还在滚动。",
+    "为什么值得关注：skill 是“装上就执行”的指令包，agent 读 SKILL.md 就照做，用户不会被问一句。恶意 skill 在安装时跑脚本，在 Windows 上装信息窃取器，偷浏览器密码、cookie、钱包扩展、Steam 与 Roblox 会话，服务器地址从以太坊合约读取。",
+    "背后逻辑：目录的 Hot 榜按命令行安装器的匿名遥测排名，没有账号可对；攻击者用知名 skill 的同名副本，把安装量从零刷到几万，单个最高显示 216,379，合计 1.014 亿。审计也不构成门禁，多数恶意 skill 未扫描，扫过的也有大量漏判，审计失败不影响继续上榜。",
+    "有什么影响：企业 agent 供应链多了一个入口，买一个扫描器不等于安全，因为平台本身不做强制拦截。对 skills.sh 这类目录，信任成本上升；对安全厂商，卖点从“扫描文件”转向“验证来源+沙箱执行”。",
+    "钱与价值锚点：JFrog 的生意是 Xray 阻断，这份报告就是需求教育。平台方要么补上发布者身份与可复现构建，要么把排名从“安装量”改成“可验证来源”，否则榜单本身就是攻击面。"
+   ],
+   "source": "JFrog Security Research",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "refs": [
+    {
+     "t": "JFrog：LeaderboardCoup 报告（2026-12-21）",
+     "u": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    },
+    {
+     "t": "MLQ.ai：数量、审计与安装量拆解（2026-12-21）",
+     "u": "https://mlq.ai/news/over-5000-fake-agent-skills-gamed-skillssh-rankings-to-spread-a-windows-stealer/"
+    }
+   ],
+   "tags": [
+    "安全",
+    "agent技能",
+    "供应链"
+   ]
+  }
+ ]
+}

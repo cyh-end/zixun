@@ -1,0 +1,36 @@
+{
+ "cards": [
+  {
+   "id": "20261222-04",
+   "date": "2026-12-21",
+   "domain": "投资",
+   "track": "软硬结合",
+   "title": "Tractian 拿卡塔尔 4000 万，估值不变",
+   "stand": "卡塔尔主权基金 QIA 追加 4000 万美元进 Tractian 的 D 轮，轮次总额升到 1.45 亿美元，估值维持 14 亿美元。它卖的是传感器加故障诊断平台，2,000 个关键设施、收入接近 1 亿美元，一半来自美国。",
+   "body": [
+    "12 月 21 日，Tractian 宣布卡塔尔投资局 QIA 追加投资其 D 轮，估值维持 14 亿美元。据 Pipeline 报道，追加金额为 4,000 万美元，D 轮总额从 1.3 亿升到 1.45 亿美元；为容纳新股东，公司回购了约 2,500 万美元的老股。",
+    "为什么值得关注：主权基金直接买工业 AI，不是买模型，是买“停机时间”。Tractian 在设备上装振动、超声、电气监测传感器，再用 agentic 平台把信号翻成故障根因和维修计划，训练数据是大型工业故障集。",
+    "背后逻辑：AI 数据中心、电网、国防、制造都在扩资产，同时老师傅在退休，经验留不下来。硬件负责采信号，软件负责把老师傅的判断固化，这种软硬一体的交付比纯 SaaS 更难替换，也更难复制。",
+    "有什么影响：QIA 在 Anthropic、xAI 和数据中心有仓位，CEO 估计把被投企业变成客户足以让收入翻倍；这轮也打开亚洲扩张。风险是硬件部署拖慢增速，2,000 个设施相对全球工业资产仍是小样本。",
+    "钱的真实投向：研发、购买英伟达处理器、进亚洲市场，以及消费级 HVAC 与汽车监测的试验。价值锚点不是订阅席位，是 2,000 个设施累积的故障数据与“避免一次停机”的可计价损失。"
+   ],
+   "source": "PR Newswire / Pipeline",
+   "url": "https://www.prnewswire.com/news-releases/tractian-secures-additional-funding-from-qia-in-series-d-fundraise-302972275.html",
+   "refs": [
+    {
+     "t": "Tractian 新闻稿：QIA 追加，估值 14 亿美元（2026-12-21）",
+     "u": "https://www.prnewswire.com/news-releases/tractian-secures-additional-funding-from-qia-in-series-d-fundraise-302972275.html"
+    },
+    {
+     "t": "Pipeline：追加 4,000 万美元与轮次总额（2026-12-21）",
+     "u": "https://pipelinevalor.globo.com/startups/noticia/tractian-capta-us-40-milhoes-com-fundo-soberano-do-catar.ghtml"
+    }
+   ],
+   "tags": [
+    "融资",
+    "物理AI",
+    "工业"
+   ]
+  }
+ ]
+}

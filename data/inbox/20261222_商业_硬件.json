@@ -1,0 +1,36 @@
+{
+ "cards": [
+  {
+   "id": "20261222-07",
+   "date": "2026-12-16",
+   "domain": "商业",
+   "track": "硬件",
+   "title": "苹果预付 85 亿美元，买美光美国产内存",
+   "stand": "美光与苹果签约 85 亿美元直接采购承诺，买弗吉尼亚 Manassas 厂的内存，用于苹果自研 5G 基带；美光再投 10 亿美元扩产。2028 年投产的 LPDDR5X 是美国首次本土量产，苹果用预付款锁的是产能，不是价格。",
+   "body": [
+    "12 月 16 日，美光与苹果宣布一揽子协议，包含约 85 亿美元直接资金承诺，用于采购美光弗吉尼亚 Manassas 工厂的内存产品，配套苹果自研 5G 基带。美光将再投超过 10 亿美元扩产，弗吉尼亚累计投资超过 35 亿美元。",
+    "为什么值得关注：这会是美国首次量产 LPDDR5X，基于 1α 工艺，2028 年开始生产、延续到 2030 年之后。在消费内存被 AI 挤到缺货的当下，苹果用长期采购承诺换供应确定性，而不是等现货。",
+    "背后逻辑：苹果要端到端美国供应链，这是它 6,000 亿美元美国承诺与 AMP 计划的一部分；美光要的是长单和扩产资金，客户预付降低了资本风险。双方都没披露容量、速率、功耗，85 亿也不全是 LPDDR5X，协议覆盖多种 DRAM。",
+    "有什么影响：内存交易从现货转向“预付款+长协”，中小买家更难拿货；1α 是落后两代的节点，说明当前瓶颈在产能不在制程。对美国制造，这是一笔有客户兜底的扩产，不是纯补贴。",
+    "钱与价值锚点：85 亿是采购承诺，不是当期收入；锚点是 2028 年的产能、3,100 个岗位和“美国产地”的溢价。苹果买供应确定性，美光卖产地与长期关系，谁更赚要看 2028 年的内存价格。"
+   ],
+   "source": "Micron / Apple Newsroom",
+   "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx",
+   "refs": [
+    {
+     "t": "美光新闻稿（2026-12-16）",
+     "u": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx"
+    },
+    {
+     "t": "Apple Newsroom 同稿（2026-12-16）",
+     "u": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+    }
+   ],
+   "tags": [
+    "内存",
+    "苹果",
+    "美国制造"
+   ]
+  }
+ ]
+}

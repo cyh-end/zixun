@@ -1,0 +1,100 @@
+{
+ "cards": [
+  {
+   "id": "20261222-10",
+   "date": "2026-12-21",
+   "domain": "AI产品",
+   "track": "AI产品",
+   "title": "Muse 让两个 AI 替你和朋友对接",
+   "stand": "Meta 12 月 21 日上线 Muse Network，把自己的 Muse 和亲友同事的 Muse 连起来，比较日历、传话、跟进计划；入口在 Muse app 侧栏与 WhatsApp。它卖的不是单个助手，是“别人的 agent”。",
+   "body": [
+    "做什么：Muse Network 让两个用户的 Muse 在后台协同，处理约时间、比较日历、转达信息、跟进待办。你可以看它们聊天的全过程，随时叫停或改口。共享 Spaces 也能拉人一起做购物清单、旅行计划、演唱会行程。",
+    "入口：Muse app 侧栏的 Network 标签，也可以在 WhatsApp 里直接用；邀请由你的 Muse 发出，对方接受后，两个 Muse 才算连上。Muse Network 与共享 Spaces 会在所有有 Muse 的地方提供。",
+    "需求：跨人协调一直有人做——传话、对齐时间、追着问“定了没”。这部分不是知识工作，是同步工作；交给两个 agent 对接，省的是来回消息，不是决策。",
+    "收费：随 Muse 原有订阅，没有单独定价；官方没公布 Network 的付费档。竞品是 ChatGPT 的跨应用 agent 和 Gemini 的个人助理，差异在于它连的是“别人的人”，不是“别人的应用”。",
+    "优劣：优势是 Meta 现成的社交图谱和 WhatsApp 分发，冷启动比新做一个通讯录快；弱点是同意与越权分享。通道是加密的，但加密只保护传输，不解决“这句话该不该告诉你”。默认每次超出授权都要先问你，这个“问”的频率就是体验的天花板。"
+   ],
+   "source": "Meta Newsroom",
+   "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+   "refs": [
+    {
+     "t": "Meta：Muse Network 发布（2026-12-21）",
+     "u": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+    },
+    {
+     "t": "Muse 官方：Network 的设计与安全说明",
+     "u": "https://muse.ai/blog/how-we-built-muse-network"
+    }
+   ],
+   "tags": [
+    "agent协作",
+    "Meta",
+    "隐私"
+   ]
+  },
+  {
+   "id": "20261222-11",
+   "date": "2026-12-21",
+   "domain": "AI产品",
+   "track": "AI产品",
+   "title": "Claude 出 3D 建模，能导出打印",
+   "stand": "Claude 12 月 21 日上线 3D Builds beta，Pro、Max、Ultra 可用。聊天里描述物体就生成 3D 模型，可评论修改、可回退，能跑物理仿真和应力估算，最后导出给 3D 打印机或手工制作，不需要 CAD 基础。",
+   "body": [
+    "做什么：在对话里让 Claude 用 3D Builds，说清要做的物体、尺寸、材料和制作方式，它生成可拆解的 3D 模型；你可以直接在设计上评论改，也能让它回退到上一版。它会给零件清单、每件怎么做、怎么装。",
+    "入口：聊天里直接调用，或从 artifacts 菜单新建；模型在对话里打开。Pro、Max、Ultra 套餐可用，beta 阶段。",
+    "需求：不会 CAD 的人想把想法变成实物，卡在建模与装配；现有文生 3D 工具多给一个网格，不给可制造性、零件拆分和物理反馈。3D Builds 把“设计—试—出图”压进一次对话。",
+    "收费：计入套餐用量，官方明确每次设计比普通对话更耗额度，没有单独定价。竞品包括 Zoo 的 Text-to-CAD、Meshy、Sloyd 这类文生 3D 工具。",
+    "优劣：优势是原生对话、可回退、带物理仿真与应力估算，背后是 Opus 5.6 的空间能力；弱点是仿真不等于真实材料，承重和安全件必须实测，武器与版权角色会被拒。它把设计拉进聊天，但没有解决工程公差与材料批次差异。"
+   ],
+   "source": "Claude Blog",
+   "url": "https://claude.com/blog/claude-3d-builds",
+   "refs": [
+    {
+     "t": "Claude 3D Builds 发布（2026-12-21）",
+     "u": "https://claude.com/blog/claude-3d-builds"
+    },
+    {
+     "t": "Anthropic 发布页：3D Builds 与空间能力",
+     "u": "https://www.anthropic.com/news/claude-opus-5-6"
+    }
+   ],
+   "tags": [
+    "3D建模",
+    "Claude",
+    "beta"
+   ]
+  },
+  {
+   "id": "20261222-12",
+   "date": "2026-12-21",
+   "domain": "AI产品",
+   "track": "AI产品",
+   "title": "OpenRouter 上 TEE，多家模型可加密跑",
+   "stand": "OpenRouter 12 月 21 日上线 :tee，请求只路由到可信执行环境端点，provider 读不到 prompt；16 个模型、4 家 provider，已跑 110 万请求、约 760 亿 token。没有 TEE 端点就报错，不回落普通端点。",
+   "body": [
+    "做什么：在模型 slug 后加 :tee，或设 provider.tee=true，OpenRouter 只把请求送到跑在 TEE 里的端点。provider 的主机、网络和员工只能拿到密文；每个 enclave 由芯片签名 attestation，OpenRouter 每隔几分钟复核，超过一小时没验证就停用。",
+    "入口：同一套 API 和 SDK，不用管 enclave 密钥；现支持 16 个模型，来自 NEAR AI、Chutes、Cohere、Tinfoil，DeepSeek、GLM、Kimi、Qwen、Gemma 等都有 TEE 版本。",
+    "需求：源码、客户记录、未发布计划不能交给托管模型。零数据保留只是合同承诺，TEE 是硬件保证；对合规敏感的企业，这是把托管模型重新放回候选名单的前提。",
+    "收费：由各家 provider 定价，OpenRouter 不加价；首 token 会慢一些，TEE 容量仍小。从 12 月 2 日第一个端点上线到发布，已服务 110 万请求、约 760 亿 token，说明需求在暗处先跑起来了。",
+    "优劣：优势是同一 API 跨 provider 路由，失败关闭，不偷偷降级；弱点是 OpenRouter 在加密前仍看得到明文，这不是端到端加密，attestation 也只证明“跑的是什么”，不证明“答得对”。对比 TrustedRouter、OffRouter 的端到端方案，它更方便，但保证弱一层。"
+   ],
+   "source": "OpenRouter",
+   "url": "https://openrouter.ai/blog/announcements/tee-encrypted-inference/",
+   "refs": [
+    {
+     "t": "OpenRouter：加密推理 :tee（2026-12-21）",
+     "u": "https://openrouter.ai/blog/announcements/tee-encrypted-inference/"
+    },
+    {
+     "t": "OpenRouter：provider 审计与 ZDR 分层（2026-12-21）",
+     "u": "https://openrouter.ai/blog/announcements/securing-the-inference-supply-chain/"
+    }
+   ],
+   "tags": [
+    "TEE",
+    "隐私",
+    "推理路由"
+   ]
+  }
+ ]
+}

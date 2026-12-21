@@ -1,0 +1,36 @@
+{
+ "cards": [
+  {
+   "id": "20261222-01",
+   "date": "2026-12-21",
+   "domain": "投资",
+   "track": "软件",
+   "title": "Dalpha 融 3500 万美元，卖行为预测",
+   "stand": "首尔 Dalpha 完成 470 亿韩元（约 3500 万美元）A 轮，K2、君联、Krafton 等八家参投，累计 603 亿韩元，未披露估值。它把企业 AI 定制赚来的 300 多个客户，转成社会世界模型 SIMO 的分发渠道，赌企业愿意先模拟再决策。",
+   "body": [
+    "12 月 21 日，首尔 Dalpha 宣布完成 470 亿韩元、约 3500 万美元的 A 轮，K2 Investment、Legend Capital、Krafton、Mirae Asset 等八家参投，无领投、无估值披露。2024 年它拿过 120 亿韩元 pre-A，累计融资 603 亿韩元。",
+    "为什么值得关注：它想卖的不是“回答问题”，是“人下一步会怎么做”。SIMO 给一个初始状态和一个动作，逐步模拟个人与群体反应，先用在改价、新品、内容上线，再切航空、金融、娱乐。",
+    "背后逻辑：Dalpha 原本是企业 AI 定制商，用约 100 个模块在两周内拼出客户要的系统，自称 300 多家企业客户。定制业务养现金流，也让它拿到真实行为数据；数据侧再补两块，Consumer Insight 每年约 10 万人的汽车调查，和 KAIST 的数据挖掘实验室。",
+    "有什么影响：如果模拟可信，会替掉一部分问卷和焦点小组；但“预测得准不准”本身很难验收，客户凭什么把定价决策交给一个黑箱，是它必须先回答的问题。Krafton 这类游戏发行商在轮里，说明至少有一个愿意拿内容与玩家反应做试验的场景。",
+    "钱的真实投向：招研究与工程人员、扩训练基础设施。价值锚点不在模型参数，在 300 多个付费客户形成的分发渠道，加上自有的行为与交易数据；估值没披露，这轮在韩国企业软件 A 轮里排到 97 分位，买的是“下一个模型品类”的位置。"
+   ],
+   "source": "Dealroom / Entrepreneur Loop",
+   "url": "https://dealroom.co/news/183560-dalpha-raises-35m-series-a-to-build-ai-that-predicts-human-behaviour/",
+   "refs": [
+    {
+     "t": "Dealroom：Dalpha 3,500 万美元 A 轮（2026-12-20）",
+     "u": "https://dealroom.co/news/183560-dalpha-raises-35m-series-a-to-build-ai-that-predicts-human-behaviour/"
+    },
+    {
+     "t": "Entrepreneur Loop：轮次、客户与产品细节（2026-12-21）",
+     "u": "https://entrepreneurloop.com/dalpha-35-million-series-a-ai-predicts-human-behavior/"
+    }
+   ],
+   "tags": [
+    "融资",
+    "行为预测",
+    "韩国"
+   ]
+  }
+ ]
+}

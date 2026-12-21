@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21 07:50",
+ "updated": "2026-12-22 07:20",
  "transition": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JsiubIhHhoYsN3x8UxjcYaUWn0c",
- "lede": "今天的共同点不是新模型，而是账。OpenAI 的模型交出一份能被 Lean 逐行查的证明，Meta 把实时语音按分钟报价，ChatGPT 广告把门槛降到每天 25 美元——能验收、能计量、能小额试，才开始算真生意。",
+ "lede": "今天前沿模型开始分柜卖。最强的 GPT-Ada 只给受邀企业，Claude 5.6 保持原价把视觉和空间能力往前推；另一头，OpenRouter 把同一批模型按“provider 能不能读你的 prompt”分成两层。能力、安全、隐私，正在变成三张分开的价签。",
  "points": [
-  "OpenAI 内部模型声称证出 BSD 秩猜想，MIT 用独立机器跑了 48 项检查全过；首项系数那部分仍未定。",
-  "英伟达开源 30B 编码模型 Cascade-3，3B 激活、1M 上下文，SWE Verified 75.7，属补齐而非独家。",
-  "ChatGPT 广告开放自助，89 国、每日 25 美元起，定向靠对话上下文，Plus 与 Business 看不到广告。"
+  "GPT-Ada 网络安全首次判到 Critical，只走邀请制，FrontierMath Erdős 68 题解出 25 题。",
+  "Claude Opus 5.6 同价登顶 AA 智能指数 65，但 AutomationBench 63 仍落后 Gemini 4 Neon 的 71。",
+  "ChatGPT 广告 18.7 万广告主，9、10 月只有 51% 次月还在，美国 CTR 跌到 0.51%。"
  ]
 }

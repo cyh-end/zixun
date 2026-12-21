@@ -1,0 +1,66 @@
+{
+ "cards": [
+  {
+   "id": "20261222-08",
+   "date": "2026-12-21",
+   "domain": "大模型",
+   "title": "Claude 5.6 闭源上新，价格没动",
+   "stand": "Anthropic 12 月 21 日发布 Opus 5.6 与 Sonnet 5.6，闭源，API 价格与前代相同。Opus 5.6 以 65 分登顶 AA 智能指数，视觉与空间能力明显提升，代价是预训练研究等四类请求被拦并回落到旧模型。",
+   "body": [
+    "12 月 21 日，Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，闭源、权重不公开。API 价格没变：Opus 5.6 每百万输入 4 美元、输出 20 美元；Sonnet 5.6 是 2 美元和 10 美元。Sonnet 5.6 成为 claude.ai 免费版默认模型。",
+    "先定性：一半是技术突破，一半是降本。突破在视觉与空间——BenchCAD 2.1 拿到 91.4%，RoboDojo Sim 82.2%，3D 建模、密集图表、前端仿真都明显好于 5.5；降本在同价下把 AA 智能指数推到 65，High 档追平 GPT-6.3 Astra 的 61，成本约为其三分之一。",
+    "跟别人差在哪：它不是全面第一。AutomationBench 1.5 只有 63%，低于 Gemini 4 Neon 的 71%；FrontierCode 57.6% 领先，但长程镜像代码仍被 Claude Fable 5.2 压着。它把“能看会画”做成了通用能力，预示竞争从文本转向空间与可验证产出——3D Builds、Lean 证明这类能落地的东西。",
+    "预示什么：模型开始按“能不能产出可检查的实物/证明”分层。Opus 5.6 延后全面发布，是因为预训练研究、生物、网络、密码学四类请求会被拦并回落到旧模型；这与前一天“禁止预训练研究”的政策是同一条线。",
+    "只有它能做还是补齐：不是唯一。它在视觉、空间和同价性价比上是补齐加局部领先；真正只有它能做的是“高保真空间理解 + 原生 3D 产出”这一组合。对开发者，Fast 模式 2.5 倍速、双倍价格，是给延迟敏感场景的选项，不是默认。"
+   ],
+   "source": "Anthropic",
+   "url": "https://www.anthropic.com/news/claude-opus-5-6",
+   "refs": [
+    {
+     "t": "Anthropic 发布页（2026-12-21）",
+     "u": "https://www.anthropic.com/news/claude-opus-5-6"
+    },
+    {
+     "t": "系统卡：Opus 5.6 / Sonnet 5.6",
+     "u": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card"
+    }
+   ],
+   "tags": [
+    "闭源",
+    "Claude",
+    "视觉"
+   ]
+  },
+  {
+   "id": "20261222-09",
+   "date": "2026-12-21",
+   "domain": "大模型",
+   "title": "GPT-Ada 只给受邀企业，网络能力到临界",
+   "stand": "OpenAI 12 月 21 日发布 Voyager 计划与 GPT-Ada，闭源、仅限受邀企业，通过 Codex、API 与伙伴平台使用，无公开定价。系统卡首次判定网络安全达到 Critical，生物化学与自我改进为 High。",
+   "body": [
+    "12 月 21 日，OpenAI 发布 Voyager 计划，首个模型 GPT-Ada，闭源、不公开权重。它只给通过审核的企业与研究机构，早期伙伴包括 AMD、Shopify、Epic Games；入口是 Codex、OpenAI API 和伙伴平台，没有 ChatGPT 入口，价格面议。",
+    "先定性：这是技术突破，不是降本。系统卡把网络安全判到 Critical，是 OpenAI 首个；生物化学与 AI 自我改进判到 High。SEC-Bench Pro 漏洞复现 91.44%，Chrome 渲染器任意代码执行 95%，FrontierMath Erdős 68 题解出 25 题，前纪录是 7 题。",
+    "跟别人差在哪：OECI 176.9，比 GPT-6.3 Astra 高 2.3 分；但 Mirrorcode 长程软件任务 91%，低于 Claude Fable 5.2 的 99%。它独特的地方是“长时程能力”和“高危能力”同时到线，所以只能封起来卖，不能像普通模型那样开放。",
+    "预示什么：前沿模型开始分层发售。公开模型守安全边界，最强能力进“受邀企业 + 人工监督 + 逐案评估”；算力与安全审查变成准入条件，不再是发布会的卖点。对买方，这意味着模型采购要带合规与保险，不只是比分数。",
+    "只有它能做还是补齐：网络攻防与 Erdős 解题是它能做、别人目前做不到的；通用编码是补齐。企业要不要用，取决于能否接受没有独立对齐评估、价格不公开、以及合作成果可能反过来增强 OpenAI 的竞争。"
+   ],
+   "source": "OpenAI Deployment Safety Hub",
+   "url": "https://deploymentsafety.openai.com/gpt-ada",
+   "refs": [
+    {
+     "t": "GPT-Ada 系统卡附录（2026-12-21）",
+     "u": "https://deploymentsafety.openai.com/gpt-ada"
+    },
+    {
+     "t": "TechCrunch：Voyager 与伙伴名单（2026-12-21）",
+     "u": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+    }
+   ],
+   "tags": [
+    "闭源",
+    "前沿模型",
+    "安全"
+   ]
+  }
+ ]
+}

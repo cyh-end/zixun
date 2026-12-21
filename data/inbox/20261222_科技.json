@@ -1,0 +1,39 @@
+{
+ "cards": [
+  {
+   "id": "20261222-13",
+   "date": "2026-12-17",
+   "domain": "科技",
+   "title": "Quantinuum 把纠错码做成了通用逻辑",
+   "stand": "Quantinuum 在 Helios 上用 Bring’s [[30,8,3]] qLDPC 码做出容错通用门集，8 个逻辑比特只用 30 个物理比特，并用英伟达 GPU 实时解码。此前高码率码主要证明内存，这次把非 Clifford 门和实时纠错放进同一套码里。",
+   "body": [
+    "突破是什么：Quantinuum 在 98 比特的 Helios 离子阱机器上，用 Bring’s 码把 8 个逻辑比特编码进 30 个物理比特，做出容错通用门集，包括可寻址的编码 Toffoli；解码由英伟达 Grace Hopper 通过 NVQLink 实时完成。",
+    "跟之前比：过去高码率 qLDPC 多用来证明逻辑内存，要做逻辑门往往得切回低码率表面码。这次用“量子折纸”加态注入、格点手术，在同一个高码率码上做非 Clifford 操作；10 月的记录是 99.9995% 逻辑记忆保真度，码距每加一步错误降约 12 倍。",
+    "为什么算重大：判断基准不是比特数，是“同一套码上能否通用计算、且实时纠错”。8/30 的编码率、可寻址非 Clifford 门、实时解码三项同时成立，才叫跨过内存演示。只做内存或只做门，都不算。",
+    "对行业的影响：QEC 从实验室演示进入“QPU+GPU 协同”的工程阶段，解码延迟成了系统指标；英伟达的互连与 GPU 解码进入量子供应链，量子云的门槛从“有机器”变成“有实时纠错栈”。",
+    "产业链传导：上游是低温、激光、离子阱整机，中游是 GPU 解码与互连，下游是量子云与行业算法。商用收入和客户名单尚未披露，Apollo 2029 仍是目标不是订单，这一段说不清就不展开。"
+   ],
+   "source": "Quantinuum / Quantum News",
+   "url": "https://www.quantinuum.com/news/blog",
+   "refs": [
+    {
+     "t": "Quantinuum：实时解码与通用逻辑（2026-12-17）",
+     "u": "https://www.quantinuum.com/news/blog"
+    },
+    {
+     "t": "Quantum News：Bring’s 码与 NVQLink 细节",
+     "u": "https://quantumnews.in/article/quantum-computing/quantinuum-demonstrates-real-time-gpu-decoded-universal-fault-tolerant-computation-98-qubit-helios-processor"
+    },
+    {
+     "t": "VMblog：99.9995% 与码距抑制倍数",
+     "u": "https://vmblog.com/news/quantinuum-breaks-error-correction-world-record-by-10x-validating-its-leading-path-to-fault-tolerant-quantum-computing-by-2029/"
+    }
+   ],
+   "tags": [
+    "量子计算",
+    "纠错",
+    "qLDPC"
+   ]
+  }
+ ]
+}
