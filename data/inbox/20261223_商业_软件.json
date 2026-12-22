@@ -1,0 +1,64 @@
+[
+ {
+  "id": "20261223-06",
+  "date": "2026-12-20",
+  "domain": "商业",
+  "track": "软件",
+  "task": "商业_软件",
+  "title": "谷歌删掉一篇承认 AI 搜索少人点击的博客",
+  "stand": "谷歌云 12 月 15 日发过一篇博客，说 AI 回答让“远更少的人”点进原始来源；12 月 20 日晚文章被撤，谷歌称是“编辑失误”。第三方数据里，带 AI 摘要的搜索点击率约 2.36%，不带的是 3.82%。意味着靠搜索流量活的内容站，定价基础正在被平台自己改写。",
+  "body": [
+   "12 月 15 日，谷歌云博客发文谈网站如何应对 AI 抓取，其中一句是 AI 回答引擎会直接读页面、生成摘要，“远更少的人点进来源”。12 月 20 日晚文章被删除，谷歌对媒体称表述过宽、属编辑失误并致歉。",
+   "值得关注的是它把行业里的私下共识写成了官方口径，又收了回去。第三方统计里，出现 AI 摘要时点击率约 2.36%，没有时 3.82%；九家网站半年的样本中，AI 带来的点击涨 6.8%，普通搜索点击跌 16.7%，总点击跌 14.6%。",
+   "逻辑是收入留在搜索页。AI 回答把“点击”换成“引用”，广告库存还在平台手里，内容方拿到的是更少的访问和更低的广告单价；谷歌云那篇本来是想卖 CDN，顺手把这个账说了出来。",
+   "对内容站，SEO 预算会从抢排名转向“被引用”，联盟与订阅站先受伤；对广告主，AI 搜索里的曝光计价还没标准，预算迁移会慢半拍。",
+   "卡点在度量。平台口径反复，发布方与广告主都缺稳定的归因；下一步要看谷歌是否给 AI 引用单独的口径，以及出版商能否拿到分成。"
+  ],
+  "source": "TechCrunch",
+  "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+  "refs": [
+   {
+    "t": "DesignRush：AI 摘要前后点击率对比",
+    "u": "https://news.designrush.com/google-deletes-post-ai-search-clicks"
+   },
+   {
+    "t": "Hot Paths：九站半年点击变化",
+    "u": "https://hotpaths.com/googles-new-search-data-is-revealing-the-winners-and-losers-of-ai/"
+   }
+  ],
+  "tags": [
+   "AI搜索",
+   "流量",
+   "出版商"
+  ]
+ },
+ {
+  "id": "20261223-07",
+  "date": "2026-12-01",
+  "domain": "商业",
+  "track": "软件",
+  "task": "商业_软件",
+  "title": "Cursor 改名 Grok Build，模型费另算",
+  "stand": "11 月 30 日起 Cursor 更名 Grok Build，并入 X 订阅，个人档 0 到 200 美元一个月。订阅只包含自家 Grok 模型的用量池，Claude、GPT、Gemini 按 API 牌价另付，团队另有每百万 token 0.25 美元的费率。意味着编程工具的包月从“包模型”改成“包编辑器”。",
+  "body": [
+   "11 月 30 日，被 SpaceX 收购后的 Cursor 正式改名 Grok Build，并入 X 订阅体系。个人档从免费到每月 200 美元，团队按同一档位按席位买。",
+   "关键变化在计费边界：付费档包含的是自家 Grok 模型的周用量池，Claude、GPT、Gemini 走 API 牌价、预充值扣费；团队档对符合条件的第三方请求另收每百万 token 0.25 美元。",
+   "逻辑是模型成本不可控。包月套餐会被重度用户吃穿毛利，拆成“编辑器订阅+模型自带”之后，收入随用量走，单位经济可以算清；代价是用户的实际支出上限被打开。",
+   "对其他 AI IDE，这套分层大概率会被跟进；对模型厂商，渠道从“打包分发”变成“按 token 分成”，议价权回到模型侧。",
+   "卡点在留存：自带模型够不够用决定用户是否愿意另付。对重度用户，200 美元档加上第三方模型费，账单会明显高于旧套餐。"
+  ],
+  "source": "Spectrum AI Labs",
+  "url": "https://spectrumailab.com/blog/ai-coding-tools-pricing-compared-2026",
+  "refs": [
+   {
+    "t": "SlideFactory：Claude Code 与 Grok Build 价目对照",
+    "u": "https://www.theslidefactory.com/post/claude-code-vs-cursor"
+   }
+  ],
+  "tags": [
+   "AI编程",
+   "订阅定价",
+   "Grok"
+  ]
+ }
+]

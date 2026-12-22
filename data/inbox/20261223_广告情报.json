@@ -1,0 +1,31 @@
+[
+ {
+  "id": "20261223-16",
+  "date": "2026-12-17",
+  "domain": "广告",
+  "track": "",
+  "task": "广告情报",
+  "title": "购物广告将继承组合出价的探索设置",
+  "stand": "谷歌向受影响广告主发邮件，从 2027 年 1 月 18 日起，组合出价策略里的购物广告会自动继承 Smart Bidding Exploration 设置，包括 ROAS 容忍度。按谷歌的例子，200% 目标加 10% 容忍度，实际按 180% 出价。标准策略的购物广告不受影响。",
+  "body": [
+   "12 月 17 日，Search Engine Land 报道了谷歌发给广告主的邮件：2027 年 1 月 18 日起，组合出价策略里的购物广告会继承该组合的 Smart Bidding Exploration 设置，包括目标 ROAS 的容忍度。",
+   "容忍度区间是 5% 到 30%。谷歌的示例是组合目标 200%、容忍度 10%，实际按 180% 出价；这个有效目标会同时作用于组合里的搜索与购物广告。",
+   "平台为什么改：探索能换来更多转化机会，谷歌此前给搜索广告的数据是使用探索的广告系列平均多 27% 的独立转化用户。成本被挪到广告主一侧，表现为 ROAS 可能低于原目标。",
+   "对投放方，这是一次“不改设置也会变”的改动：要赶在 1 月 18 日前把购物广告移出组合，或关掉组合级探索；关掉会连带影响同组合的搜索广告。",
+   "卡点在口径不同步：谷歌帮助页当时仍写着组合策略只支持搜索广告的探索。代理与投手要按邮件而不是帮助页做判断，并把账户审计提前到 1 月中旬。"
+  ],
+  "source": "Search Engine Land",
+  "url": "https://searchengineland.com/google-expands-smart-bidding-exploration-to-shopping-campaigns-504597",
+  "refs": [
+   {
+    "t": "PPC Land：购物组合继承更低 ROAS 目标",
+    "u": "https://ppc.land/google-shopping-portfolios-inherit-lower-roas-targets-from-january-18/"
+   }
+  ],
+  "tags": [
+   "Google Ads",
+   "购物广告",
+   "出价策略"
+  ]
+ }
+]

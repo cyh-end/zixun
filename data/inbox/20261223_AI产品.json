@@ -1,0 +1,60 @@
+[
+ {
+  "id": "20261223-13",
+  "date": "2026-12-22",
+  "domain": "AI产品",
+  "track": "AI产品",
+  "task": "AI产品",
+  "title": "ChatGPT 金融版换 Astra，单任务便宜七成",
+  "stand": "12 月 22 日，OpenAI 升级金融服务版 ChatGPT，接入 GPT-6.3 Astra，重建金融文档检索，新增公司筛选、LSEG 一致预期、Grata 私有公司数据与条款对比。自建的 56 项投行任务里得 50.9%，Claude Fable 5.2 为 46.8%，单任务成本低约七成。",
+  "body": [
+   "12 月 22 日，OpenAI 更新 ChatGPT for Financial Services，换成 GPT-6.3 Astra，并重建金融搜索：模型在用户提问前先处理财报与披露文件、生成摘要，再检索。",
+   "入口是 ChatGPT 企业工作区里的金融版，客户包括 BBVA、Evercore、Millennium、Cantor Fitzgerald 与 a16z。新增公司筛选器、LSEG 一致预期、Grata 私有公司数据、条款清单并排对比和 Office 插件。",
+   "收费走企业 token 计价，Astra 每百万输入 8 美元、输出 40 美元；不单卖席位。竞品是 Anthropic 的 Claude 金融方案与彭博的终端型产品。",
+   "优劣：优势在分发与数据合作，LSEG、穆迪、PitchBook 的授权内容直接进检索；劣势是那组 56 项测试由 OpenAI 自己设计，没有第三方复核，跨模型比较要打折看。",
+   "对采购方，金融 AI 进入按任务成本算账的阶段：同样一份尽调，便宜七成比高两分更有说服力。下一步要看真实机构里的采纳率，而不是榜单。"
+  ],
+  "source": "AI Insider Notes",
+  "url": "https://aiinsidernotes.com/news/2026/12/22/the-new-chatgpt-for-financial-services-gets-smarter-with-gpt-6-3-astra",
+  "refs": [
+   {
+    "t": "IT之家：金融版升级细节与评测分数",
+    "u": "https://tech.ifeng.com/c/8z56YlDTCYm"
+   }
+  ],
+  "tags": [
+   "ChatGPT",
+   "金融",
+   "GPT-6.3 Astra"
+  ]
+ },
+ {
+  "id": "20261223-14",
+  "date": "2026-12-22",
+  "domain": "AI产品",
+  "track": "AI产品",
+  "task": "AI产品",
+  "title": "Claude 作品能调摄像头和麦克风了",
+  "stand": "Claude 的 artifacts 现在可以申请调用摄像头与麦克风，开发者能在对话里做出跟随动作、响应语音、对音乐有反应的小应用。网页端与桌面端全档可用，企业版要管理员开启。每次访问前都会向用户请求权限。",
+  "body": [
+   "Claude 的应用作品功能上线音视频权限：artifact 可以请求摄像头和麦克风，在网页端与桌面端向所有订阅档开放，企业版默认关闭、需管理员打开。",
+   "解决的是原型阶段最烦的一步。以前要做一个体感或语音应用，得自己搭采集、编码、播放链路；现在在对话里生成页面，权限由浏览器逐次确认，直接能演示。",
+   "收费不变，包含在现有订阅里，按套餐额度消耗。竞品是 ChatGPT 的 Canvas 与 Gemini 的 Canvas 类功能，差在 Claude 把桌面端与逐次授权做进了同一条链路。",
+   "优势是把“生成网页”推到“生成可交互应用”，教育、健身、音乐类原型先在 Claude 里跑；劣势是权限模型偏保守，复杂音视频处理仍要外部服务。",
+   "下一步看企业版会不会放开麦克风，以及 artifact 能否长期托管；若只能本地演示，商业价值仍停在原型层。"
+  ],
+  "source": "IT时代网",
+  "url": "https://m.sohu.com/a/1118522735_121423427/",
+  "refs": [
+   {
+    "t": "Claude Changelog",
+    "u": "https://claude.com/changelog"
+   }
+  ],
+  "tags": [
+   "Claude",
+   "Artifacts",
+   "多模态"
+  ]
+ }
+]

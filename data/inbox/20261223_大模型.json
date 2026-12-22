@@ -1,0 +1,61 @@
+[
+ {
+  "id": "20261223-11",
+  "date": "2026-12-21",
+  "domain": "大模型",
+  "track": "",
+  "task": "大模型",
+  "title": "开普敦大学开源 11 语模型，125M 就够用",
+  "stand": "开普敦大学 12 月 21 日发布 MzansiText 语料与 MzansiLM：125M 参数、从零训练、覆盖南非 11 种官方语言。单语微调后，isiXhosa 数据转文本到 20.65 BLEU，能压过十倍大的编码器-解码器基线。这是补齐，不是突破：几百万人的语言第一次有了可下载的基座。",
+  "body": [
+   "12 月 21 日，开普敦大学团队发布 MzansiText 与 MzansiLM。前者是覆盖南非 11 种官方书面语言的清洗语料，后者是从零训练的 125M 参数解码器模型，模型权重与数据都在 Hugging Face 上免费下载。",
+   "这是补齐，不是突破：原来这些语言在主流助手里答得差，是因为训练数据少；现在有了一个专门面向 11 种语言、可复现的基座，至少让研究者能往下微调，而不是从零找数据。",
+   "数字说明它能用在哪。单语任务微调后，isiXhosa 的数据转文本达到 20.65 BLEU，能与十倍大的编码器-解码器基线打平；isiXhosa 新闻分类的多语微调宏 F1 是 78.5%。",
+   "边界也很清楚：模型只有 125M，少样本推理接近随机水平，不能当聊天助手用。论文自己也说，这个尺寸的价值是基线与适配策略，不是通用能力。",
+   "开源还是闭源：开源。仓库是 huggingface.co/anrilombard/mzansilm-125m，语料与论文同步公开。独家性判断：不是独家能力，谷歌、Meta 的多语模型覆盖更广，但专门为这 11 种语言从零训练的公开基座，此前没有。"
+  ],
+  "source": "University of Cape Town",
+  "url": "https://www.news.uct.ac.za/news/audio/-article/2026-12-21-uct-researchers-develop-ai-model-for-11-south-african-languages",
+  "repo": "https://huggingface.co/anrilombard/mzansilm-125m",
+  "refs": [
+   {
+    "t": "arXiv：MzansiText and MzansiLM",
+    "u": "https://arxiv.org/abs/2603.20732"
+   }
+  ],
+  "tags": [
+   "开源",
+   "低资源语言",
+   "南非"
+  ]
+ },
+ {
+  "id": "20261223-12",
+  "date": "2026-12-21",
+  "domain": "大模型",
+  "track": "",
+  "task": "大模型",
+  "title": "OpenAI 出安全专用模型，自己挖洞自己补",
+  "stand": "12 月 21 日，OpenAI 发布 GPT-6.2 Cyber，称是找漏洞、修漏洞、再对自己的补丁做红队测试最强的模型，通过 Daybreak 计划向获批客户开放。外部实测里，它在几乎无人干预下破解了一台路由器的固件。意味着模型开始按岗位切，安全团队按结果买单。",
+  "body": [
+   "12 月 21 日，OpenAI 发布 GPT-6.2 Cyber，定位是安全专用模型：找漏洞、写补丁、再对自己的补丁做红队测试。它不公开售卖，经 Daybreak 网络安全计划向获批客户开放。",
+   "这是能力边界的移动，不是单纯降本：漏洞挖掘是一条长链路任务，要读代码、调用工具、验证利用、再回归测试，通用模型常常中途放弃，专用后训练把这条链跑完。",
+   "与别人的差异：Claude 和 Gemini 都有网络安全评测与防护，但把“专用模型+审核制交付”打包成一个计划，是 OpenAI 的渠道差异。它不是独有能力，是补齐之后的专门化。",
+   "预示的是攻防门槛同时下降。防守方拿到更快的补丁与红队，攻击方也拿到同样的挖洞能力；企业采购会倾向通过安全厂商打包，而不是直接买模型。",
+   "闭源，接入方式是 Daybreak 审批，不在 ChatGPT 模型选择器里。使用门槛是资质与用途审核，价格未公开。"
+  ],
+  "source": "OpenAI",
+  "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+  "refs": [
+   {
+    "t": "The Decoder：GPT-6.2 Cyber 近乎无人工干预破解路由器固件",
+    "u": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/"
+   }
+  ],
+  "tags": [
+   "闭源",
+   "网络安全",
+   "Daybreak"
+  ]
+ }
+]

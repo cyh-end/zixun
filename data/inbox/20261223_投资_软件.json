@@ -1,0 +1,54 @@
+[
+ {
+  "id": "20261223-01",
+  "date": "2026-12-22",
+  "domain": "投资",
+  "track": "软件",
+  "task": "投资_软件",
+  "title": "Pickle 融 7300 万美元，月活两月涨 25 倍",
+  "stand": "12 月 22 日，旧金山 AI 助手公司 Pickle 完成 7300 万美元 A 轮，Altos Ventures 与红杉中国领投。韩国月活从 10 月的 4 万涨到 100 万，团队只有 6 人。它跨网站打电话、订餐、买东西，用户逐次授权；还加入了 Shopify、Stripe、Walmart 参与的 agent 身份标准 Poppy。意味着资本开始为“替人把事办完”付钱，而不是为聊天界面付钱。",
+  "body": [
+   "12 月 22 日，Pickle 宣布完成 7300 万美元 A 轮，约合 1000 亿韩元，Altos Ventures 与红杉中国领投，DSC、Krew、Three Body 等跟投，老股东 Y Combinator 与 NFX 追加。公司目前只有 6 名员工。",
+   "值得关注的是它跑出的曲线：韩国月活在 beta 上线后不到两个月，从约 4 万涨到 100 万，涨了 25 倍。这个数字说明 agent 的“执行力”已经有了真实需求，不再是演示视频里的动作。",
+   "背后的逻辑在本地化。韩国支付、实名、平台生态碎，通用 agent 落不了地；Pickle 把多个模型和执行工具按本地习惯串起来，并参与 Sierra 与 Meta 牵头的 Poppy 标准，先解决商家认不认这个 agent 的问题。",
+   "影响会先落在韩国本地服务：一旦接通电信、银行和平台，订餐、挂号、购物这些环节会被 agent 改写。对做通用 agent 的公司，护城河从模型能力转向本地集成、授权与合规。",
+   "7300 万美元买的不是算力，是 100 万月活的验证窗口和 Poppy 的席位。公司未披露估值，6 人团队意味着钱主要花在招聘与合规上；能不能把月活变成付费，才是下一轮的定价依据。"
+  ],
+  "source": "Seoul Economic Daily",
+  "url": "https://en.sedaily.com/business/2026/12/22/ai-assistant-startup-pickle-raises-73-million",
+  "refs": [
+   {
+    "t": "TechFlow：Pickle 获约 1000 亿韩元，参与 Poppy 标准",
+    "u": "https://www.techflowpost.com/en-US/newsletter/150808/akr20261222142000017-6a7d211746"
+   }
+  ],
+  "tags": [
+   "AI Agent",
+   "韩国",
+   "Poppy"
+  ]
+ },
+ {
+  "id": "20261223-02",
+  "date": "2026-12-22",
+  "domain": "投资",
+  "track": "软件",
+  "task": "投资_软件",
+  "title": "Petrichor 九周做到 30 万美元 ARR",
+  "stand": "贝尔格莱德团队 10 月成立，12 月 22 日拿到 260 万欧元 pre-seed，LAUNCHub 与 Day One 联合领投。上线九周 ARR 到 30 万美元，客户包括 Rewardful、Squaretalk。它把 CRM、邮件、通话、会议数据收在一处，让 agent 直接接着做跟进。意味着 AI 销售工具的入场券已经变成“几周内见付费”。",
+  "body": [
+   "12 月 22 日，贝尔格莱德的 Petrichor 宣布完成 260 万欧元 pre-seed，约合 300 万美元，LAUNCHub Ventures 与布达佩斯的 Day One Capital 联合领投。公司 10 月才成立。",
+   "它的数字很小但很硬：上线九周，ARR 到 30 万美元，20 个新客户里有 13 个来自平台自身。说明销售 agent 已经能靠内容与自获客跑通首单，不必先烧广告。",
+   "逻辑是把客户和线索信息从 CRM、邮件、通话、会议里汇到一处，agent 拿到上下文后直接执行跟进动作。它卖的不是模型，是“省掉一个 SDR 的重复劳动”，所以客户按结果而不是按席位感知价值。",
+   "对 SaaS 销售工具，定价会从按人头转向按 pipeline 结果；对大厂，这块容易被 CRM 厂商用现有数据吞掉。独立玩家要抢在集成窗口关闭前建立分发。",
+   "260 万欧元买的是早期招聘与欧洲渠道，30 万美元 ARR 还不足以证明留存。真正要观察的是那 13 个自获客客户在三个月后还在不在，以及客单价能不能撑起销售成本。"
+  ],
+  "source": "Startup.eu",
+  "url": "https://www.startup.eu/investments/petrichor-2-6-m-pre-seed-12-2026",
+  "tags": [
+   "AI销售",
+   "种子轮",
+   "ARR"
+  ]
+ }
+]
