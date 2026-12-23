@@ -1,0 +1,30 @@
+[
+ {
+  "id": "20261224-16",
+  "date": "2026-12-22",
+  "domain": "广告",
+  "track": "",
+  "task": "广告情报",
+  "title": "谷歌明年不许 AI agent 直连 DV360",
+  "stand": "12 月 22 日谷歌发出通知，2027 年 1 月起平台政策禁止未授权的自主浏览器访问 DV360、CM360、SA360 与 Ad Manager，AI agent、云端虚拟机、自写脚本都算在内；Google Ads 不在名单里。",
+  "body": [
+   "变化是权限收口。过去 agent 靠登录界面操作，读报表、改出价、建广告系列都能做；新政策把这类访问定义为未授权，除了明确许可，只能走 API。",
+   "对做工具的人是路线切换。DV360 API v5 12 月 11 日转正，配额是每项目每分钟 1500 次请求、每广告主每分钟 150 次写。这个量撑得住日常调优，撑不住高频批量改价。",
+   "影响两头分化：靠浏览器自动化的代理商要么申请授权，要么重写成 API 集成；做搜索投放的暂时不受影响，因为 Google Ads 没被列进这次修订。",
+   "要盯的是 1 月生效后第一批停权案例，以及 API 配额会不会成为新的竞价速度上限——如果调价频率被限住，自动化投放的优势会部分回到人工策略。"
+  ],
+  "source": "PPC Land",
+  "url": "https://ppc.land/google-bars-ai-agents-from-dv360-as-it-tests-ads-inside-its-ai-answers/",
+  "refs": [
+   {
+    "t": "印度代理商视角：API 与界面访问的区别",
+    "u": "https://bestmediainfo.com/mediainfo/mediainfo-digital/googles-ai-agent-restrictions-put-indian-agencies-proprietary-tools-to-the-test-12938796"
+   }
+  ],
+  "tags": [
+   "DV360",
+   "AI agent",
+   "平台政策"
+  ]
+ }
+]

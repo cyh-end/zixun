@@ -1,0 +1,35 @@
+[
+ {
+  "id": "20261224-04",
+  "date": "2026-12-22",
+  "domain": "投资",
+  "track": "软硬结合",
+  "task": "投资_软硬结合",
+  "title": "Quantum 无人机估值 110 亿美元",
+  "stand": "12 月 22 日慕尼黑的 Quantum Systems 公告 D 轮扩募首次关闭，估值 110 亿美元，比 7 月约 80 亿涨了近四成。金额与出资方都没披露，Handelsblatt 称 Hedosophia 领投 1 亿到 1.5 亿美元，最终关闭排在 2027 年一季度。",
+  "body": [
+   "发生了什么：7 月那轮 D 轮是 12 亿美元，估值从 2025 年底的约 30 亿欧元翻上来，由 Blackstone、Noteus、Airbus、Advent 共同领投。这次是扩募，公司说需求来自新老股东两边，但没给数字。它现在有 2000 多名员工、分布在八个国家，2025 年收入约 3 亿欧元、比上年翻倍，并称已经盈利。",
+   "为什么重要：这是欧洲防务科技估值锚的位移——从卖无人机硬件，转到卖连接空陆海无人系统的软件与作战网络。按 Handelsblatt 的算法，它是德国第四个估值过百亿美元的初创，前面是 Helsing、Trade Republic、Celonis。",
+   "背后逻辑：无人机在战场上是消耗品，订单带 backlog，收入可预测；真正的溢价来自 MOSAIC 这套任务系统，它把无人机、传感器和反无人机设备连成一个可指挥的网络。硬件卖一次，网络卖的是持续集成与升级。",
+   "有什么影响：和 Helsing 的 180 亿形成双寡头，空客既是投资人又是伙伴，这种关系会压缩后来者的进入空间。Bloomberg 此前报道它计划 2027 年上市，届时定价会第一次接受公开市场检验。",
+   "钱的真实投向：买产能与工业化能力，不是买订单本身。价值锚在 backlog 和软件在客户编制里的渗透率，单机售价反而次要。"
+  ],
+  "source": "Quantum Systems 官方新闻稿",
+  "url": "https://quantum-systems.com/news/quantum-systems-series-d-extension-11-billion/",
+  "refs": [
+   {
+    "t": "Reuters：估值较 7 月涨近 40%，未披露金额与投资人",
+    "u": "https://malaysia.news.yahoo.com/drone-maker-quantum-systems-says-074647081.html"
+   },
+   {
+    "t": "7 月 D 轮 12 亿美元与领投方",
+    "u": "https://www.eu-startups.com/2026/12/quantum-systems-raises-additional-series-d-capital-with-e10-billion-valuation-to-become-germanys-fourth-decacorn/"
+   }
+  ],
+  "tags": [
+   "防务科技",
+   "无人机",
+   "估值"
+  ]
+ }
+]

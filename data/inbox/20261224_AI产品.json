@@ -1,0 +1,52 @@
+[
+ {
+  "id": "20261224-13",
+  "date": "2026-12-22",
+  "domain": "AI产品",
+  "track": "",
+  "task": "AI产品",
+  "title": "Claude 项目之间能互相发消息",
+  "stand": "12 月 22 日 Anthropic 上线 beta：一个 Claude 项目可以给另一个项目发消息，交接决定、提问题或递任务，回复回到发起的那条对话。Pro、Max、Ultra 可用，首次发送要你批准，每个项目有独立开关。",
+  "body": [
+   "入口在 claude.ai/code 和桌面客户端。用法很直接：在项目对话里说「告诉我的支付 API 项目，v2 端点已经上线」，或者「把这个堆栈发到移动端项目，让它给个修法」。每个项目有自己的仓库、指令和记忆，消息只是把结论传过去，不搬整个上下文。",
+   "省掉的是人工搬上下文。多项目并行的人现在的做法是复制粘贴，或者干脆把所有东西塞进一个会话。消息机制让上下文保持隔离，跨项目只传一段话，这比共享记忆更可控。",
+   "收费跟着订阅走，不单收。Pro、Max、Ultra 三档都有，Anthropic 没给单独的用量或速率说明。",
+   "竞品上，Cursor 的多仓库与多 agent 是另一条路，OpenAI 的 workspace agent 也在往跨任务协作走。Claude 这条的优势是权限门——首次发送要批准，Always allow 也只对一对项目生效；劣势是 beta、团队版和企业版没开，能干什么还不能写进流程。"
+  ],
+  "source": "Claude 官方更新日志",
+  "url": "https://claude.com/changelog/projects-can-message-each-other",
+  "refs": [
+   {
+    "t": "权限三选项与逐项目开关的细节",
+    "u": "https://www.digitbin.com/claude-project-messaging-beta/"
+   }
+  ],
+  "tags": [
+   "Claude",
+   "多 agent",
+   "权限"
+  ]
+ },
+ {
+  "id": "20261224-14",
+  "date": "2026-12-21",
+  "domain": "AI产品",
+  "track": "",
+  "task": "AI产品",
+  "title": "谷歌给 agent 装安全监督，拦在动作前",
+  "stand": "12 月 21 日 DeepMind 公布内置的安全监督 agent：规则代码加选择性 AI 判断，在执行前检查 agent 的真实动作。已在 Antigravity 的 Auto 模式和 Gemini app 的代码执行灰度，谷歌内部每天数千万次开发动作受它保护。",
+  "body": [
+   "入口在产品里，不用单独装。Antigravity 的 Auto 模式先覆盖跑命令、打开网页链接这两类动作，Gemini app 覆盖代码执行。它检查的不是提示词和输出，是 agent 准备做的动作本身。",
+   "解决的是间接注入。攻击者把指令藏在网页、文档、代码仓库里，agent 读到就用自己的权限去泄数据或跑代码。纯静态规则拦不住开放式任务，单靠 AI 监控又会被同样的手法骗过去。",
+   "收费随产品走，不单卖。它属于 Gemini 与 Antigravity 的安全层，目前没有单独定价。",
+   "效果上，对比纯 AI 监控，对抗测试里攻击通过率低到四分之一；在 Gray Swan 的第三方评测中，配合原有防护把注入成功率降了近三倍；约 99% 的日常动作不会被拦。取舍很清楚：宁可少打扰，也不承诺全拦，这一层只解决执行前的一段。"
+  ],
+  "source": "Google DeepMind",
+  "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+  "tags": [
+   "agent 安全",
+   "Antigravity",
+   "Gemini"
+  ]
+ }
+]

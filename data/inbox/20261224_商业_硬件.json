@@ -1,0 +1,34 @@
+[
+ {
+  "id": "20261224-08",
+  "date": "2026-12-21",
+  "domain": "商业",
+  "track": "硬件",
+  "task": "商业_硬件",
+  "title": "出口管制法案过会，芯片分两档卖",
+  "stand": "12 月 20 日参议院一致通过、21 日众议院 331 比 0 通过 S.6088《2026 出口管制现代化法》，已送交总统。法案把数据中心芯片按算力 21000、带宽 6500 GB/s 分两档，并要在 60 天内出云端租用规则。",
+  "body": [
+   "过去的做法是商务部一条条改规则，企业按年度游说争取松口。H200 凭许可证还能卖，Blackwell 已经禁了。现在把这条线写进法律，还冻结 18 个月不许商务部改，等于取消了这个时间窗口。",
+   "成本结构会跟着变。卖芯片变成卖可审计的算力：出口方要能证明芯片在哪、有没有被转手，法案点名了定位校验这类机制；云端租算力也算出口，云厂商要新增许可流程和客户尽调。",
+   "产品形态上，芯片会带更多遥测与身份能力，这不是免费加的，会摊进单价。对买家，交期因为 15 天国会通报和 50% 配额变得更长，采购计划要往前推。",
+   "卡在签不签。特朗普 12 月 22 日说还在看，中国商务部隔天就表态要反制。没签字之前，这些都是纸面成本；签了之后，第一批受影响的会是东南亚的 GPU 云和转口贸易。"
+  ],
+  "source": "IBTimes UK",
+  "url": "https://www.ibtimes.co.uk/could-drive-these-stocks-down-trump-warns-market-risks-us-house-backs-china-ai-chip-curbs-331-0-1840589",
+  "refs": [
+   {
+    "t": "两档阈值、云端条款与 18 个月冻结的条文解读",
+    "u": "https://www.tensorfeed.ai/originals/congress-chip-bill-h200-licensable-china-18-month-freeze"
+   },
+   {
+    "t": "60 天内出远程访问规则、50% 配额",
+    "u": "https://aitechjournal.org/news/us-senate-ai-chip-export-controls-bill-cloud-access/"
+   }
+  ],
+  "tags": [
+   "出口管制",
+   "S.6088",
+   "芯片"
+  ]
+ }
+]
