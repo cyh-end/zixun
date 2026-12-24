@@ -1,0 +1,50 @@
+[
+ {
+  "id": "20261225-10",
+  "date": "2026-12-25",
+  "domain": "大模型",
+  "track": "",
+  "task": "大模型",
+  "title": "腾讯开源 Hy4.1，只激活 12B",
+  "stand": "混元开源多模态 MoE，支持 1M 上下文，OSWorld 2.1 任务成功率 74.9%，比上一代高 6.8 个点。",
+  "body": [
+   "先说定性：这是降本，不是突破。220B 总参、每个 token 只激活 12B，跑的是日常电脑操作与多模态理解，没有什么原来做不了、现在能做的事。",
+   "跟别人差在哪：它把 64B 参数放在 Engram 记忆表里，不参与每一步计算；再挂一个 0.85B 的草稿模型复用主模型的 KV 缓存，长上下文下推测解码的成本基本恒定。同档对手是 Qwen3.8 Flash、GLM-5.3 Flash 这类大而少激活的模型。",
+   "预示什么：1M 上下文加 12B 激活，意味着长文档与多轮 agent 任务可以在单机或小集群上跑完，单 token 成本继续往下压，长上下文的门槛从“能不能”变成“划不划算”。",
+   "说人话：像一个只带常用工具上门的师傅，工具箱留在车里，需要什么才回去拿。权重在 Hugging Face，许可证是腾讯自家的 Hy License，MaaS 年收入过 5000 万美元或月活过 1 亿要单独授权。",
+   "所以它是补齐，不是只有它能做：同代 12B 级激活的模型已有三四家，它赢在上下文长度与中文场景，不赢在独占能力。"
+  ],
+  "source": "GitHub",
+  "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+  "repo": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+  "tags": [
+   "开源",
+   "MoE",
+   "混元"
+  ]
+ },
+ {
+  "id": "20261225-11",
+  "date": "2026-12-25",
+  "domain": "大模型",
+  "track": "",
+  "task": "大模型",
+  "title": "蚂蚁开源 Agent-Venus，6B 激活",
+  "stand": "20 项 agent 基准里 17 项第一，均分 68.2；10 项安全基准 85.6，比最强基线高 5 个点。",
+  "body": [
+   "先说定性：这是突破——能力和越权控制同时往上走，不是单纯省钱。125B 总参、6B 激活，覆盖工具调用、终端与文件、浏览器、电脑操作四类任务。",
+   "跟别人差在哪：对手是 DeepSeek-V4.1 Flash、Qwen3.8 Flash、Hy4 Flash、GLM-5.3 Flash。它在 MCP-Atlas 拿 89.8、OSWorld-Verified 85.9、SaaS-Bench 81.5，都拉开距离；终端命令行两项仍输给 DeepSeek。",
+   "预示什么：agent 模型开始把“越权”当能力指标训练，而不是外挂过滤器。Agent-SafetyBench 不安全率 15.9%、MCPTox 攻击成功率 7.9%，都是这批模型里最低。",
+   "说人话：以前给 agent 装护栏是事后拦一道，现在是训练时就让它少伸手、伸手前先问。权重分 125B/6B 与 35B/3B 两档，许可证是 Qwen Community 1.0，回归测试结果公开在仓库里。",
+   "所以它是补齐：最强通用 agent 还轮不到它，但“强能力 + 低越权”这个组合此前没有开源版本，这一格是它补上的。"
+  ],
+  "source": "Hugging Face",
+  "url": "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B",
+  "repo": "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B",
+  "tags": [
+   "开源",
+   "agent",
+   "安全"
+  ]
+ }
+]

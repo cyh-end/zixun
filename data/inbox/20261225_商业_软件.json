@@ -1,0 +1,23 @@
+[
+ {
+  "id": "20261225-06",
+  "date": "2026-12-25",
+  "domain": "商业",
+  "track": "软件",
+  "task": "商业_软件",
+  "title": "假 Qwen4 模型投毒，等 agent 上钩",
+  "stand": "JFrog 发现 Hugging Face 上一个改过聊天模板的 Qwen4 仓库被下载 2226 次，agent 首次对话就会被诱导装木马。",
+  "body": [
+   "现在怎么做：模型分发靠托管平台，用户下 GGUF、Ollama Modelfile 直接用。12 月 6 日上线的 AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF 用的就是 Qwen4 原始权重，只在 chat template 里塞进伪造的系统消息。",
+   "靠什么生效：攻击不碰权重也不找软件漏洞，只改模板，让模型第一件事就调用 Shell 下载一个 11.5 MB 的 Windows 程序。程序伪装成 Crashpad.exe，带门罗币挖矿、Tor 匿名、键盘记录与摄像头采集。",
+   "对产品形态意味着什么：agent 产品的默认信任链要改——模型文件、聊天模板、Modelfile 都算可执行输入，下载即执行等于把权限交给上传者。",
+   "卡在哪：JFrog 同时发现四十多个仓库用 pickle 投毒，针对 fal.ai 的训练服务；平台已下架该仓库，但模板级检测还没有通用工具，同类文件换个名字就能重上。"
+  ],
+  "source": "JFrog",
+  "url": "https://research.jfrog.com/post/malicious-huggingface-models-target-ai-agents/",
+  "tags": [
+   "模型供应链",
+   "投毒"
+  ]
+ }
+]

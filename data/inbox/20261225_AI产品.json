@@ -1,0 +1,45 @@
+[
+ {
+  "id": "20261225-12",
+  "date": "2026-12-25",
+  "domain": "AI产品",
+  "track": "",
+  "task": "AI产品",
+  "title": "Claude 能存网站登录，替你登进去干活",
+  "stand": "美国 Pro、Max、Ultra 灰度测试，网页与 Mac、iOS 的云浏览器可用；默认每次登录要过 Passkey，密码框对模型隐藏。",
+  "body": [
+   "做什么：在浏览器任务里登录一次网站，选“下次记住”，之后 Claude 可以自己登进去，把需要登录才能走的流程跑完。密码由浏览器填，模型看不到输入框里的内容。",
+   "入口与收费：入口是 Claude 的云浏览器和 Mac 版内置浏览器，含 Claude Duet；随订阅走不单独收费，美国先行，安卓、Windows 与 Chrome 插件暂不支持。",
+   "需求与竞品：补的是 agent 干活的最后一公里——大多数流程卡在登录页。竞品是浏览器自带的自动填充与人机验证，Claude 的差异是账号级授权和 passkey 绑定。",
+   "优劣：优势是一次授权换来整条流程无人值守；代价是“始终允许”模式下加密钥匙在 Anthropic 手里，银行与单点登录类网站仍不能保存，能干的活有明确边界。"
+  ],
+  "source": "Claude",
+  "url": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+  "tags": [
+   "browser use",
+   "登录"
+  ]
+ },
+ {
+  "id": "20261225-13",
+  "date": "2026-12-25",
+  "domain": "AI产品",
+  "track": "",
+  "task": "AI产品",
+  "title": "Runway 开源命令行，一条命令调全部模型",
+  "stand": "Apache 2.0，Homebrew 或 npm 安装，覆盖 34 个视频模型与图像、音频、3D，输出 JSON 可直接进脚本与 agent。",
+  "body": [
+   "做什么：Runway 12 月 23 日发布 CLI。用 runway generate 一条命令上传素材、提交任务、看积分消耗、把成品下载到本地，模型清单与单价从接口实时拉。",
+   "入口与收费：入口是终端，Homebrew、npm、独立二进制三种装法；工具本身免费开源，按 Runway API 的积分计费，第三方模型按各自价目。",
+   "需求与竞品：需求是让脚本和 coding agent 不写 SDK 也能生成素材。竞品是各家自建 SDK 与 MCP 服务，Runway 把多模型目录加实时价格做成统一入口。",
+   "优劣：优势是 agent 有一个稳定接口，还能按价格挑模型；劣势是它把 Google、xAI、字节、Kling 等别家模型也接进来，长期可能变成比价层，自家模型的溢价被摊平。"
+  ],
+  "source": "GitHub",
+  "url": "https://github.com/runwayml/cli",
+  "repo": "https://github.com/runwayml/cli",
+  "tags": [
+   "CLI",
+   "生成视频"
+  ]
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "id": "20261225-01",
+  "date": "2026-12-25",
+  "domain": "投资",
+  "track": "软件",
+  "task": "投资_软件",
+  "title": "Avartha 融 700 万做实时语音",
+  "stand": "Air Street 领投。公司称同等延迟下一张 GPU 顶十张的并发，语音 agent 从能答变成能插话。",
+  "body": [
+   "12 月 23 日，Air Street Capital 领投 700 万美元 inception 轮。公司今年成立，团队出自佐治亚理工的系统实验室，创始人 Amey Agrawal 是 chunked prefill 论文作者之一，这套调度现在已是 vLLM 的默认实现。",
+   "为什么值得看：语音 agent 的瓶颈往往不在模型，在排队。一通电话中途要开分支查价、查库存，常规推理服务得重算整段对话，延迟直接暴露在通话里。",
+   "背后逻辑：他们把推理引擎自己写到 GPU kernel，会话可以分叉给多个 agent 并行试选项，主叫还在说话。公司自测，同等延迟下每张 GPU 的并发是 vLLM 与 SGLang 的十倍。",
+   "影响：Sierra 的 τ-Voice 基准上，900 通模拟电话、六种语言，Ava 完成 87.3%。这个数字说明用开源模型拼出的语音栈已经能进企业生产，价格锚被拉到开源模型那一档。",
+   "钱买什么：买的是调度层的位置，不是模型本身。壁垒在 kernel 与分叉协议这些工程细节，风险也在同一处——大厂 serving 团队补上分叉能力，护城河就只剩交付。"
+  ],
+  "source": "ToolJunction",
+  "url": "https://www.tooljunction.io/blog/avartha-7m-seed-real-time-ai-agents",
+  "tags": [
+   "语音agent",
+   "推理调度"
+  ]
+ },
+ {
+  "id": "20261225-02",
+  "date": "2026-12-25",
+  "domain": "投资",
+  "track": "软件",
+  "task": "投资_软件",
+  "title": "Minds 融 500 万，agent 进聊天",
+  "stand": "Animoca 子公司以 8888 万美元上限的可转债 SAFE 融资，agent 自带钱包、可调六十多个模型，押亚洲通讯入口。",
+  "body": [
+   "12 月 23 日，Animoca Brands 旗下 Animoca Minds 完成 500 万美元种子轮，形式是投前 SAFE，估值上限 8888 万美元，Kingsway Capital、Liberty City Ventures 等参投。",
+   "为什么值得看：做 agent 的公司多数卡在入口，用户不会为一个 agent 单独装一个 App。Minds 选的是 LINE、KakaoTalk、微信、Telegram 这些已经装在手机里的地方。",
+   "背后逻辑：每个 Mind 有长期记忆、自带钱包、可在六十多个模型之间路由任务，卖的是“随时在场”而不是单次能力。收入大概率来自调用与钱包流水抽成，成本压在模型接口上。",
+   "影响：把 agent 做成通讯录里的一个联系人，分发从应用商店转到关系链。对手是各家平台自带的助手，平台随时可以收紧接口。",
+   "钱买什么：8888 万美元的估值上限买的不是技术，是亚洲通讯软件的触达位置。最可能死的地方是平台政策，不是模型效果。"
+  ],
+  "source": "The Fintech Times",
+  "url": "https://thefintechtimes.com/ai-ml/animoca-brands-minds-raises-5m-seed-build-user-owned-ai-agents",
+  "tags": [
+   "agent",
+   "通讯入口"
+  ]
+ }
+]
