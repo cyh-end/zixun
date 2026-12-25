@@ -1,0 +1,50 @@
+[
+ {
+  "id": "20261226-09",
+  "date": "2026-12-24",
+  "domain": "大模型",
+  "track": "",
+  "task": "大模型",
+  "title": "蚂蚁开源 Ling-3.3-flash",
+  "stand": "560B 总参数、25B 激活，文本图像视频都能进，上下文 100 万 token。同规模下智能指数比上一代高 11 分。",
+  "body": [
+   "12 月 24 日，蚂蚁 inclusionAI 在 Hugging Face 放出 Ling-3.3-flash 权重，MIT 许可。这是原生多模态 MoE，总参数 560B、每 token 激活 25B，上下文 100 万 token，权重以 FP8 格式发布，体积在数百 GB 量级。",
+   "这属于降本，不是突破。同样的参数体量，智能指数从上一代的 30 升到 41，靠的是混合线性注意力与 MoE 路由配比的调整，不是新增了别人做不到的能力。512 个路由专家每次只激活 8 个，官方验证过的部署配置是单机四张 GB300。",
+   "跟别人比：同档位上，DeepSeek 与 Qwen 的多模态版本早就把图文视频放进同一个上下文。Ling-3.3-flash 的差异在 1M 上下文与 SGLang 原生支持；B300、B200、H200 都标注未验证，能直接抄的配置只有一组。",
+   "所以是补齐：它把开源多模态推到 560B 这一档，但没有独占能力。对做长文档与视频理解的团队，价值在许可干净、激活参数小，能在一台八卡机上跑生产。仓库地址是 Hugging Face 的 inclusionAI/Ling-3.3-flash。",
+   "使用门槛：显存仍是主要成本，视频输入要额外的视觉编码环节，长上下文下 KV 缓存占用明显。想复现官方数字，得按它给的镜像和并行配置来。"
+  ],
+  "source": "Model card",
+  "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+  "tags": [
+   "开源",
+   "多模态",
+   "MoE"
+  ],
+  "repo": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+ },
+ {
+  "id": "20261226-10",
+  "date": "2026-12-25",
+  "domain": "大模型",
+  "track": "",
+  "task": "大模型",
+  "title": "日本 LLM-jp 开源 8B，追平 9B 档",
+  "stand": "8B 模型平均分超过 Qwen3.5-9B，在同等参数里站在帕累托前沿。训练数据大半由 gpt-oss-120b 生成。",
+  "body": [
+   "12 月 25 日，日本国立情报学研究所的 LLM-jp 团队放出 llm-jp-4.2-8b-thinking，Apache 2.0 许可，同时提供 FP8、GGUF 与 EAGLE3 推测解码草稿模型。",
+   "这是降本：8B 的体量做到过去要更大模型才有的分数，笔记本用 GGUF 就能本地跑。后训练分三段——先用指令、终端操作、修 bug 的数据做 SFT 与 DPO，再在数学、竞赛编程、修 bug 三个方向各做一轮强化学习，最后蒸馏成 thinking 版本。",
+   "跟别人比：在同一张对比表上，它的平均分超过 Qwen3.5-9B，在「参数越少分越高」的坐标里处在帕累托前沿。差异来自数据构造——第一阶段的训练数据主要由 gpt-oss-120b 生成，等于用大模型造题再教小模型。",
+   "所以是补齐：日英双语和 agent 场景的分数追上了，但生态、工具链、多语言广度仍不如 Qwen 系列。它的位置是给小团队一个许可干净、能在本地跑的推理模型。仓库地址是 Hugging Face 的 llm-jp/llm-jp-4.2-8b-thinking。",
+   "使用门槛：许可可商用、无需申请；模型卡给的对比集中在日语与代码任务，中文能力没有单独评测，别拿它直接替代中文场景的主力模型。"
+  ],
+  "source": "Model card",
+  "url": "https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking",
+  "tags": [
+   "开源",
+   "小模型",
+   "日语"
+  ],
+  "repo": "https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking"
+ }
+]

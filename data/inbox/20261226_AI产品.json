@@ -1,0 +1,48 @@
+[
+ {
+  "id": "20261226-11",
+  "date": "2026-12-25",
+  "domain": "AI产品",
+  "track": "",
+  "task": "AI产品",
+  "title": "Claude Code 一次开几十个 PR",
+  "stand": "一条指令把跨库大改拆成 5 到 30 个独立单元，每个单元在自己的 worktree 里实现、跑测试、开 PR。",
+  "body": [
+   "Claude Code 从 v2.1.63 起内置 /batch 技能：给一句「把 src 从 Solid 迁到 React」这样的指令，它先调研并出一份拆分计划，确认后把工作分成 5 到 30 个自包含单元，每个单元派一个后台子 agent，在独立 git worktree 里改代码、跑测试、各自开 PR。",
+   "入口是命令行，用斜杠命令调用，不用额外配置；计费走 Claude Code 订阅。竞品里 Cursor、Devin 也能并行，但「每单元一个 worktree、一个独立 PR」这套切法是 Claude Code 自己定的。",
+   "它解决的是一类具体问题：几千行的迁移塞进一个会话，上下文会溢出，改到后面模型开始忘前面。拆成短任务并行，瓶颈从模型上下文转到任务切分与 PR 合并。",
+   "优势在隔离和可验证：官方要求每个单元先定一条端到端验证路径，UI 改动用浏览器点一遍留截图，CLI 改动用 tmux 实跑。劣势同样明显——三十个并行 PR 的审查成本成倍上升，冲突处理退回给人。",
+   "边界：切分质量取决于模型对代码库结构的理解，官方文档承认这是提示词驱动的技能，拆分方式每次不保证一致，所以计划确认那一步不能省。"
+  ],
+  "source": "Claude Code Docs",
+  "url": "https://code.claude.com/docs/en/commands",
+  "tags": [
+   "agent",
+   "并行",
+   "开发者工具"
+  ]
+ },
+ {
+  "id": "20261226-12",
+  "date": "2026-12-23",
+  "domain": "AI产品",
+  "track": "",
+  "task": "AI产品",
+  "title": "Meta 让 agent 之间互通",
+  "stand": "Muse Mail 给 agent 一个 @muse.ai 地址，Muse Network 让两个 agent 走加密通道对接，按连接逐项授权。",
+  "body": [
+   "12 月 23 日，Muse Mail 与 Muse Network 在新加坡上线。每个 Muse 有自己的 @muse.ai 邮箱地址，验证邮件不会顺带拿到收件箱权限；两个 Muse 之间通过加密通道对话，主人可以在连接页实时看它们谈了什么。",
+   "入口是 Muse App 与 WhatsApp，Muse 本体免费、进阶功能订阅。竞品方向上，Gemini 的 agent 还在单机跑任务，ChatGPT 的连接器偏工具调用；让 agent 与 agent 直接谈判、共享日程这一步，Meta 走得最前。",
+   "需求很具体：两个人约时间、拼车接孩子、一起订行程，过去要人来传话，现在由两个 agent 比对日历后给方案，超出授权范围的内容不共享。上个月上线的 Spaces 也开放成可分享空间，购物清单、行程板可以多人共用。",
+   "优势是把 agent 从单人工具变成社交协议，网络效应一旦成立，迁移成本会很高。劣势是权限模型复杂：每条连接单独授权，边界靠用户自己判断，出错时责任归属不清楚。",
+   "观察点：Muse Mail 用自有域名，垃圾邮件与钓鱼会先打到这里；Muse Network 目前在 Muse 覆盖的地区都已可用，下一步要看它是否对企业账号开放。"
+  ],
+  "source": "tech360",
+  "url": "https://www.tech360.tv/meta-brings-its-muse-agent-and-muse-network-to-singapore",
+  "tags": [
+   "agent",
+   "社交",
+   "Meta"
+  ]
+ }
+]
