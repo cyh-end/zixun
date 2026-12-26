@@ -1,0 +1,56 @@
+[
+ {
+  "id": "20261227-10",
+  "domain": "AI产品",
+  "track": "",
+  "title": "金融版 ChatGPT 加选股器，接 LSEG",
+  "stand": "12 月 22 日 OpenAI 升级 ChatGPT for Financial Services：换上 GPT-6.3 Astra，新增 Company Screeners（用一句话筛出符合条件的公司并给申报文件出处）、重建的财报搜索（先读脚注再做索引）、把两份条款书发邮件过去直接出对比，Excel/Word/PPT 插件共享同一段对话历史。新增 LSEG 一致预期与 Grata 的私有公司数据。",
+  "body": [
+   "做什么：把分析师一天里的筛选、翻财报、比条款、回 Excel 调模型串成一条链路，答案里带季度口径与筛选方法，评审的人能看到名单是怎么来的，这一点比答案本身更实用。",
+   "入口与收费：不零售，只卖给银行、资管与投研机构，走销售团队签约的企业合同，价格不公开；数据侧接的是标普、LSEG、穆迪、PitchBook，再加 LSEG 一致预期与 Grata。",
+   "需求与竞品：需求是让初级分析师的重复劳动缩到几分钟；竞品是 Claude 与 Gemini 的企业版。OpenAI 自测 56 项投行任务，Astra 均分 50.9%，Claude Fable 5.2 为 46.8%、Opus 5.5 为 44.1%、Gemini 4 Neon 为 46.1%，并称单项成本低约七成。",
+   "优劣：优势在数据授权齐、答案可追溯、跟 Office 插件打通；风险是这套成绩由 OpenAI 自己出题自己跑，真实工作流里的判断与合规责任仍在人身上，选型时要把自测分数打折看。"
+  ],
+  "source": "OpenAI",
+  "url": "https://openai.com/index/chatgpt-for-financial-services/",
+  "refs": [
+   {
+    "t": "Times of AI：56 项任务均分与成本对比",
+    "u": "https://timesof.ai/2026/12/openai-chatgpt-financial-services-gpt-6-3-astra"
+   }
+  ],
+  "tags": [
+   "OpenAI",
+   "金融",
+   "企业版"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "id": "20261227-11",
+  "domain": "AI产品",
+  "track": "",
+  "title": "rabbit r1 装上 agent 系统",
+  "stand": "12 月 24 日 rabbit 发布 r1 rebirth：把 9 月上线、面向 agent 的操作系统 OS3 装进原来的口袋设备，所有 OS3 能做的事——网页研究、操作你自己连上的电脑——变成侧键一按即达，模型由用户自己选，应用可以直接用说的生成。r1 售价 199 美元含首年 OS3，之后每年 240 美元。",
+  "body": [
+   "做什么：老设备不换硬件，只换软件，把它变成调用 agent 的物理入口；按一下侧键说话，滚轮翻，屏幕上看进度，OS3 桌面端另开一个 r1 studio 做手工编排，应用靠一句描述生成。",
+   "入口与收费：入口是设备本身加桌面端，账号与 OS3 共享；收费从一次性硬件转成硬件加年费，199 美元首年、之后 240 美元一年，等于 20 美元每月，续费前发提醒邮件。",
+   "需求与竞品：需求是让 agent 离开聊天窗，有个随时能按的按钮；竞品都在手机里——ChatGPT 的 dots 走 Plus 订阅、Meta Muse 用 WhatsApp 入口且免费、Google 的 Gemini agent 只开了四个国家，硬件入口是 rabbit 唯一的结构性差异。",
+   "优劣：优势是模型中立、旧设备复活、跨电脑执行；短板是续航与并发，官方口径是 30 到 40 小时待机、单账户最多 20 台设备，这两项都没有第三方实测，年费模式也要求用户相信它明年还在。"
+  ],
+  "source": "rabbit",
+  "url": "https://www.rabbit.tech/newsroom/r1-rebirth",
+  "refs": [
+   {
+    "t": "The Verge 转述与待核项（20 台设备、30–40 小时待机）",
+    "u": "https://shattered.io/rabbit-r1-os3-rebirth-20-devices-30-40-hour-standby-dec-25/"
+   }
+  ],
+  "tags": [
+   "agent硬件",
+   "OS3",
+   "订阅"
+  ],
+  "date": "2026-12-27"
+ }
+]

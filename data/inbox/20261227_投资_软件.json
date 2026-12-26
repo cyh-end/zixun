@@ -1,0 +1,34 @@
+[
+ {
+  "id": "20261227-01",
+  "domain": "投资",
+  "track": "软件",
+  "title": "Outmarket 一年十倍，融资 5650 万",
+  "stand": "12 月 23 日，旧金山保险 AI 平台 Outmarket 公布 2026 年收入同比涨十倍，客户从不足百家涨到 300 多家经纪与代理机构，含 100 强中的 30 家，日活超一万人。9 月刚完成 3450 万美元 B 轮，SignalFire 领投，累计融资 5650 万美元，外界口径估值约 3.35 亿美元，公司未确认。意味着垂直行业的 AI 工具已经开始用客户数和人头对账，而不是拿模型能力讲故事。",
+  "body": [
+   "发生了什么：今年 5 月它拿 1700 万美元 A 轮，四个月后 9 月再拿 3450 万美元 B 轮，领投方 SignalFire，跟投 Fika、Permanent Capital、TTV、Dash Fund，累计 5650 万美元；12 月 23 日又公布全年收入涨十倍、客户破 300 家、日活过万。",
+   "为什么值得关注：保险经纪的活是重文档的，核保单、损失记录、续保提案都得逐行核对，这类工作的替代率一旦被验证，垂直 AI 的收费就有了和人力直接比价的锚；四个月一轮的节奏说明资本在抢这一层的验证窗口。",
+   "背后逻辑：它的做法是接在经纪公司既有的管理系统上跑，不替换系统，先把保单、提案、损失记录里的非结构化信息抽成可比的数据，再让 agent 去跑流程；卖的是省下来的工时和少犯的错，模型本身不构成卖点。",
+   "有什么影响：同赛道已经出现了同类打法，医疗收入循环有 SuperDial 拿 3850 万美元，说明「垂直行业 + 接既有系统 + 按人头省工时」正在成为企业 AI 的标准模板；反过来，纯做通用 agent 的平台会被要求证明能进到具体业务流里。",
+   "钱的真实投向与价值锚：这一轮买的不是模型，是数据接入的广度与责任留痕——保险出错涉及职业责任赔偿，能不能审计比能不能生成更值钱；估值锚应落在头部经纪商的渗透率与每客户年费，而不是发布会的模型参数。"
+  ],
+  "source": "Pulse 2.0",
+  "url": "https://pulse2.com/outmarket-grows-revenue-10x-in-2026-raises-more-than-50-million-and-launches-two-products/",
+  "refs": [
+   {
+    "t": "Outmarket AI 3450 万美元 B 轮官方稿（2026-09-28）",
+    "u": "https://www.prnewswire.com/news-releases/outmarket-ai-raises-34-5m-series-b-to-solidify-position-as-the-1-ai-platform-for-insurance-302891583.html"
+   },
+   {
+    "t": "估值约 3.35 亿美元口径（Unite.AI）",
+    "u": "https://www.unite.ai/outmarket-raises-34-5m-series-b-scale-ai-insurance-workflows/"
+   }
+  ],
+  "tags": [
+   "企业AI",
+   "保险",
+   "估值锚"
+  ],
+  "date": "2026-12-27"
+ }
+]

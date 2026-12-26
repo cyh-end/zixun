@@ -1,0 +1,33 @@
+[
+ {
+  "id": "20261227-09",
+  "domain": "大模型",
+  "track": "",
+  "title": "Kimi K3.2 Flash 便宜八成",
+  "stand": "月之暗面 12 月 22 日发布 Kimi K3.2 Flash，12 月 26 日接入网关开放 API：100 万 token 上下文，可读文本、图片与视频，输入 0.30 美元、输出 1.20 美元每百万 token，比自家 K3.1 Pro 便宜八成以上。Artificial Analysis 智能指数 44，高于 K3.1 Pro 的 43 与 DeepSeek-V4.1-Flash 的 40。当前闭源，权重与公开 API 计划在几周内放出。",
+  "body": [
+   "先定性：这是降本，不是突破。同样的事 K3.1 Pro 也能做，Flash 把单位成本压到原来的零头——同一个测项从 4.55 美元降到 1.64 美元，能力只降一分。",
+   "与别人的差异：它比自家旗舰高一分，却在 33 项基准里赢了 DeepSeek-V4.1-Flash 中的 29 项，靠的是长文档处理、数据抽取与浏览器操作这类 agent 场景；代价是长任务上生成 token 明显偏多，爱绕。",
+   "预示什么：百万级上下文的整份财报、合同、代码库处理，从「按次算很贵」变成「可以批量跑」，agent 的长链路试错成本跟着下降；对国内厂商，这是把旗舰能力下放到便宜档的又一轮价格战。",
+   "开源还是闭源：现在闭源，只有 Kimi 的 App、Work、Code 与网关可用，权重承诺在几周内放出但仓库还没开；要自建的人今天还跑不起来，只能等。"
+  ],
+  "source": "Moonshot AI",
+  "url": "https://moonshot.ai/",
+  "refs": [
+   {
+    "t": "Neurohive：指数 44、每任务成本 1.64 对 4.55 美元",
+    "u": "https://neurohive.io/en/news/kimi-k3-2-flash-moonshot-benchmarks-pricing/"
+   },
+   {
+    "t": "Deploy Log（12-26）：K3.2 Flash 上 AI Gateway，1M 上下文",
+    "u": "https://deployedbyai.com/log/week/2026-W52/?date=2026-12-26"
+   }
+  ],
+  "tags": [
+   "Moonshot",
+   "降本",
+   "闭源"
+  ],
+  "date": "2026-12-27"
+ }
+]
