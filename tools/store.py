@@ -19,9 +19,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RECORDS = os.path.join(ROOT, "data", "records.jsonl")
 REQUIRED = ["id", "date", "domain", "title", "body"]
 DOMAINS = {"广告", "投资", "科技", "商业", "制度", "大模型", "AI产品"}
-# 三层只在「投资」「商业」内部生效，其他分类 track 一律留空
+# 三层只在「投资」「商业」内部生效（投资另加 上市/观点），其他分类 track 一律留空
 TRACKED = {"投资", "商业"}
 TRACKS = {"软件", "硬件", "软硬结合"}
+INVEST_EXTRA = {"上市", "观点"}   # 投资线的两个非三层轨道
 SUB_LINES = {"事件", "指标"}   # 制度下的两条线
 
 
@@ -91,8 +92,8 @@ def normalize(raw, task):
         raise ValueError(f'{raw["id"]} domain 必须是 {"/".join(DOMAINS)}')
     track = (raw.get("track") or "").strip()
     if raw["domain"] == "投资":
-        if track not in (TRACKS | {"上市"}):
-            raise ValueError(f'{raw["id"]} 投资条目 track 必须是 软件/硬件/软硬结合/上市')
+        if track not in (TRACKS | INVEST_EXTRA):
+            raise ValueError(f'{raw["id"]} 投资条目 track 必须是 软件/硬件/软硬结合/上市/观点')
     elif raw["domain"] == "商业":
         if track not in TRACKS:
             raise ValueError(f'{raw["id"]} {raw["domain"]}条目 track 必须是 {"/".join(TRACKS)}')

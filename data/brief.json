@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27 07:23",
+ "updated": "2026-12-27 21:48",
  "transition": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JsiubIhHhoYsN3x8UxjcYaUWn0c",
- "lede": "今天钱在换手：二级市场把 AI 服务公司推向退出，一级市场把算力卡换成 token，模型侧把参数量换成循环次数。同一件事三种做法，指向同一句判断——能不能按结果结账。",
+ "lede": "今天加了一条新线：投资·观点。钱还在往 AI 去，但几份展望和六家国内创投的口径一起换了——从「增长」换成「效率与可验证」。同一件事三种做法指向同一句话，能不能按结果结账。",
  "points": [
+  "PitchBook、Schroders、Crunchbase 与清科大会撞在一起：美国 AI 占成交额八成，新钱八八流向成熟 GP。",
   "Straive 递表 300 亿卢比全是老股，收入涨两成、利润跌 8.5%，定价挂在现金流上。",
-  "燧弘华创的昇腾整机满配 12.5 PFLOPS，但收入结构转向按 token 结算。",
   "英伟达 4B 模型循环四遍均分 58.6，超过 26B 与 35B 的对手，用算力买准确率。"
  ]
 }
