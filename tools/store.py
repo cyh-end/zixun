@@ -108,6 +108,16 @@ def normalize(raw, task):
     title = raw["title"].strip()
     stand = raw.get("stand", "").strip()
     check_firsthand(raw)
+    hi = [x.strip() for x in (raw.get("hi") or []) if isinstance(x, str) and x.strip()]
+    if not hi:
+        print(f'⚠ {raw["id"]} 缺重点句 hi（规范见 02_写作规范 §6）')
+    elif len(hi) > 4:
+        print(f'⚠ {raw["id"]} 重点句 {len(hi)} 条，超过 4 条上限')
+    for x in hi:
+        if len(x) > 48:
+            print(f'⚠ {raw["id"]} 重点句 {len(x)} 字，超过 48 字：{x[:20]}…')
+        if not any(x in p for p in raw["body"]):
+            print(f'⚠ {raw["id"]} 重点句不在正文原句里，页面标不上：{x[:20]}…')
     if len(title) > 24:
         print(f'⚠ {raw["id"]} 标题 {len(title)} 字，超过 24 字上限（规范见 02_写作规范 §1）')
     if len(stand) > 300:
@@ -125,6 +135,7 @@ def normalize(raw, task):
         "url": raw.get("url", ""),
         "repo": raw.get("repo", ""),
         "notes": raw.get("notes", []),
+        "hi": hi,
         "refs": raw.get("refs", []),
         "tags": raw.get("tags", []),
         "audio": raw.get("audio", ""),

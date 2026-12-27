@@ -136,6 +136,8 @@ body{background:var(--paper);color:var(--ink);
 .body p{font-family:"Noto Serif SC",serif;font-size:15px;line-height:1.92;color:var(--ink-2);
   margin-bottom:13px;letter-spacing:.005em}
 .body p:last-child{margin-bottom:0}
+.body mark.hl{background:linear-gradient(transparent 62%,rgba(196,132,53,.30) 62%);
+  color:#171614;font-weight:600;padding:0 1px}
 .story:not(.open) .body{display:none}
 .story.open .body{display:block;mask-image:none;-webkit-mask-image:none}
 .srcs{margin-top:20px;border-top:1px dashed var(--rule);padding-top:12px}
@@ -492,9 +494,13 @@ function noteTag(k, tip){
   return `<sup class="nt" data-tip="${esc(tip)}">${k}</sup>`;
 }
 function bodyHTML(c){
-  const notes = c.notes || [];
+  const notes = c.notes || [], his = (c.hi || []).filter(Boolean);
   return c.body.map(p=>{
     let h = esc(p);
+    his.forEach(s=>{
+      const e = esc(s);
+      if(e && h.indexOf(e) >= 0) h = h.replace(e, `<mark class="hl">${e}</mark>`);
+    });
     notes.forEach(n=>{ if(n.k) h = h.split(n.k).join(noteTag(n.k, n.tip || "")); });
     return `<p>${h}</p>`;
   }).join("");
