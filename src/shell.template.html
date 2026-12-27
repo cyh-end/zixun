@@ -136,8 +136,14 @@ body{background:var(--paper);color:var(--ink);
 .body p{font-family:"Noto Serif SC",serif;font-size:15px;line-height:1.92;color:var(--ink-2);
   margin-bottom:13px;letter-spacing:.005em}
 .body p:last-child{margin-bottom:0}
-.body mark.hl{background:linear-gradient(transparent 62%,rgba(196,132,53,.30) 62%);
-  color:#171614;font-weight:600;padding:0 1px}
+.body mark.hl,.stand mark.hl,.hl-line mark{background:rgba(246,196,92,.42);
+  color:#14130f;font-weight:600;padding:1px 2px;border-radius:2px;
+  box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hl-line{margin-top:11px;font-size:14.8px;line-height:1.72;color:var(--ink-2);font-weight:400}
+.hl-line .hl-tag{display:inline-block;font-size:10.5px;letter-spacing:.14em;color:#8a6420;
+  border:1px solid rgba(196,132,53,.45);border-radius:2px;padding:1px 5px;margin-right:7px;
+  vertical-align:1px;font-weight:600}
+.story.open .hl-line{display:none}
 .story:not(.open) .body{display:none}
 .story.open .body{display:block;mask-image:none;-webkit-mask-image:none}
 .srcs{margin-top:20px;border-top:1px dashed var(--rule);padding-top:12px}
@@ -493,6 +499,19 @@ function renderBrief(){
 function noteTag(k, tip){
   return `<sup class="nt" data-tip="${esc(tip)}">${k}</sup>`;
 }
+function hiOf(c){ return (c.hi || []).filter(Boolean); }
+function markHi(text, hi){
+  let h = esc(text);
+  hi.forEach(x=>{ const e = esc(x); if(e && h.indexOf(e) >= 0 && h.indexOf(`<mark class="hl">${e}`) < 0) h = h.replace(e, `<mark class="hl">${e}</mark>`); });
+  return h;
+}
+function hlLineHTML(c){
+  const hi = hiOf(c);
+  const hit = hi.filter(x=> (c.stand || "").indexOf(x) >= 0).length;
+  if(!hi.length || hit === hi.length) return "";
+  return `<p class="hl-line"><span class="hl-tag">重点</span>${hi.filter(x=>(c.stand||"").indexOf(x)<0).map(x=>`<mark>${esc(x)}</mark>`).join("　")}</p>`;
+}
+
 function bodyHTML(c){
   const notes = c.notes || [], his = (c.hi || []).filter(Boolean);
   return c.body.map(p=>{
@@ -556,7 +575,8 @@ function cardHTML(c){
       <button class="rd-tog${read?" on":""}" type="button" data-rd="${c.id}" title="${read?"点一下标为未读":"点一下标为已读"}">${read?"已读":"未读"}</button>
     </div>
     <h2 class="t-title">${esc(c.title)}</h2>
-    <p class="stand">${esc(c.stand)}</p>
+    ${hlLineHTML(c)}
+    <p class="stand">${markHi(c.stand, hiOf(c))}</p>
     <div class="body">${bodyHTML(c)}${refsHTML(c)}</div>
     ${notesHTML(c)}
     <div class="foot">
