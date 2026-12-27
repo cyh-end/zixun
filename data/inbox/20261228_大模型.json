@@ -1,0 +1,40 @@
+[
+ {
+  "id": "20261228-12",
+  "date": "2026-12-26",
+  "domain": "大模型",
+  "track": "",
+  "task": "大模型",
+  "title": "蚂蚁放 560B 权重，MIT 协议全开放",
+  "stand": "这不是能力突破，是把“开放权重的规模上限”又抬高了一档，同时把成本压进可算范围。",
+  "body": [
+   "12 月 26 日，蚂蚁 inclusionAI 以 MIT 协议放出 Ling-3.3-flash 的权重，总参数 5600 亿、每 token 激活 250 亿，原生 100 万 token 上下文，文本、图像、视频都能进，只出文本。",
+   "定性是降本不是突破：它在 Artificial Analysis 智能指数上得 41，比上一代 Ling-3.2-flash 的 30 高 11 分；榜单第一的开源模型 Kimi K3.1 Pro 是 43，闭源的 Kimi K3.2 Flash 是 44。",
+   "划算在哪：激活 25B 意味着单次推理只算一小部分参数，但装下这套权重仍要约 680GB 显存，官方 vLLM 指南给的是 4 张 B300 或 8 张 H200，个人开发者只能走托管或量化版。",
+   "对行业的意思：开放权重从 300B 级推到 560B 级，中小团队自建的门槛被抬高，反而是云厂与托管平台的生意；训练数据与配方没一起放，MIT 只覆盖文件本身。",
+   "观察点：下一版是否放开训练数据；以及同一价位上 DeepSeek V4.1 Flash（40 分）与 Mistral 5 Flash（37 分）会不会跟着降价。"
+  ],
+  "hi": [
+   "定性是降本不是突破",
+   "开放权重从 300B 级推到 560B 级"
+  ],
+  "tags": [
+   "开源权重",
+   "MoE",
+   "蚂蚁"
+  ],
+  "source": "Asia Tech Times / NextFor / Zeniteq",
+  "url": "https://asiatechtimes.com/story/ant-groups-ling-3-3-flash-is-the-top-open-weight-flash-model-at-41",
+  "repo": "https://huggingface.co/inclusionAI",
+  "refs": [
+   {
+    "t": "权重与模型卡（InclusionAI 组织页）",
+    "u": "https://huggingface.co/inclusionAI"
+   },
+   {
+    "t": "NextFor：Ling-3.3-flash 开源细节",
+    "u": "https://www.nextfor.ai/news/ant-group-ling-3-3-flash-open-weights"
+   }
+  ]
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "id": "20261228-13",
+  "date": "2026-12-16",
+  "domain": "AI产品",
+  "track": "",
+  "task": "AI产品",
+  "title": "Muse 进印度，按 token 分档收费",
+  "stand": "同一款个人 agent，从美国搬到印度，收费方式没变，卖点变成了本地连接器。",
+  "body": [
+   "12 月 16 日，Meta 的个人 AI agent Muse 在印度上线，先发 iOS；基础版免费，Power 档 1799 卢比每月（约 500 万 token 每周），Maximum 档 8999 卢比每月，与美国 20 美元、100 美元两档基本对齐。",
+   "入口是独立应用加连接器：可接 Gmail、Google Calendar、Instagram，印度本地还多了几类本地服务连接；权限按连接器逐项授权。",
+   "怎么解决信任问题：Muse 跑在独立的 Secure VM 里，凭证存在那台机器上，Meta 看不到用户密码，用户也能选择不用对话训练模型。",
+   "竞品位置很尴尬：它上个月刚以“滥用 WhatsApp 商业接口”为由封掉第三方 agent，自己却在做同类事；对做 agent 的团队，这意味着平台既是对手又是通道。",
+   "优劣很清楚：优势是账号体系与连接器现成，劣势是 token 分档把重度用户逼到 8999 卢比一档，而这个价位在印度已经接近一台中端手机的分期。"
+  ],
+  "hi": [
+   "对做 agent 的团队，这意味着平台既是对手又是通道",
+   "token 分档把重度用户逼到 8999 卢比一档"
+  ],
+  "tags": [
+   "个人 agent",
+   "订阅",
+   "印度市场"
+  ],
+  "source": "The Hindu BusinessLine / Business Standard",
+  "url": "https://www.thehindubusinessline.com/info-tech/meta-launches-muse-in-india/article71821131.ece",
+  "refs": [
+   {
+    "t": "Beebom：Muse 印度价格档",
+    "u": "https://gadgets.beebom.com/news/meta-muse-ai-agent-india-launch-ios-price"
+   }
+  ]
+ },
+ {
+  "id": "20261228-14",
+  "date": "2026-12-01",
+  "domain": "AI产品",
+  "track": "",
+  "task": "AI产品",
+  "title": "Claude agent 托管进 AWS，不加价",
+  "stand": "把长跑 agent 的运维交给云厂，卖点不是功能，是审计与权限落在客户自己账户里。",
+  "body": [
+   "12 月 1 日，Anthropic 面向 Amazon Bedrock 推出 Claude Managed Agents 预览版，已在全球 14 个 AWS 区域开放。",
+   "它解决的是“agent 跑得久”这件事：任务规划、写代码并执行、调用工具、多步流程都能托管，agent 的代码与数据留在客户自己的 AWS 账户，权限走 IAM，动作能在 CloudTrail 与 CloudWatch 里追。",
+   "收费方式值得注意：这项服务不额外收费，客户只付 Claude 模型调用与 AWS 资源，等于把编排层让给了云厂换采用量。",
+   "竞品是同类的自建方案：LangGraph、各家的 agent 平台都能做长跑任务，但审计链路与权限模型要自己搭；它的优势是把合规成本前置到云账号体系里。",
+   "短板在绑定：一旦 agent 的凭证、日志、审计都在 AWS 上，换云等于重做一遍权限与流程，省下的运维费会以迁移成本还回去。"
+  ],
+  "hi": [
+   "agent 的代码与数据留在客户自己的 AWS 账户",
+   "这项服务不额外收费"
+  ],
+  "tags": [
+   "agent 托管",
+   "Bedrock",
+   "权限审计"
+  ],
+  "source": "经济观察网 / Anthropic",
+  "url": "http://www.eeo.com.cn/2026/1203/1111021.shtml"
+ }
+]

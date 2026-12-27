@@ -1,0 +1,39 @@
+[
+ {
+  "id": "20261228-07",
+  "date": "2026-12-18",
+  "domain": "投资",
+  "track": "观点",
+  "task": "投资_观点",
+  "title": "2027 展望：AI 要持有，但要挑着持有",
+  "stand": "两家机构在同一天说了同一句话：不是让你撤，是让你别整条链一起买。",
+  "body": [
+   "12 月 18 日，Cambridge Associates 发布 2027 展望，建议投资者继续配置 AI，但改成选择性暴露；同周 GIC 的宏观展望给出的判断是资本会来，但价格更贵。",
+   "两家摆在一起，交集很清楚：超大规模云厂 2027 资本开支预计超过 1 万亿美元，背后有 2.5 万亿美元的剩余履约义务支撑；钱不是问题，回报周期才是问题。",
+   "分歧在谁先出问题。Cambridge 担心成本下降会削弱前沿模型的定价权；GIC 更担心融资端——云厂今年花了约 8000 亿美元、明年再加约五成，亚马逊五年期 CDS 一年里从 20 个基点走到 100 个基点。",
+   "为什么是现在：2026 年美国 IPO 募资约 2031 亿美元，SpaceX 与 Anthropic 两家就占约 77%，超额收益已被提前兑现，剩下的钱必须证明自己能被收回。",
+   "我的观察点：2027 上半年看三件事——头部云厂资本开支指引是否下修、AI 相关信用利差是否继续走阔、前沿模型的调用价格是否开始打价格战；两件转弱，选择性暴露就会变成普遍减仓。"
+  ],
+  "hi": [
+   "继续配置 AI，但改成选择性暴露",
+   "钱不是问题，回报周期才是问题"
+  ],
+  "tags": [
+   "2027 展望",
+   "资产配置",
+   "AI 资本开支"
+  ],
+  "source": "Cambridge Associates / GIC / 36 氪",
+  "url": "https://technode.global/2026/12/18/cambridge-associates-urges-investors-to-be-selective-on-ai-exposure-in-2027/",
+  "refs": [
+   {
+    "t": "GIC：Boom, Bubble, or Build-out",
+    "u": "https://www.gic.com.sg/thinkspace/macro-outlook/how-investors-are-navigating-the-ai-investment-cycle/"
+   },
+   {
+    "t": "36 氪：投资人眼中的 2027 年",
+    "u": "https://m.36kr.com/p/4117512030605576"
+   }
+  ]
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "id": "20261228-01",
+  "date": "2026-12-10",
+  "domain": "投资",
+  "track": "软件",
+  "task": "投资_软件",
+  "title": "Runlayer 融资 9000 万美元",
+  "stand": "成立不到一年融第三轮，卖的是让企业敢把 agent 放出去的那层治理。",
+  "body": [
+   "12 月 10 日，纽约的 Runlayer 宣布 9000 万美元 B 轮，ICONIQ 领投，Headline 跟投，此前的 Khosla 与 Felicis 各翻倍加注，累计融资 1.32 亿美元。",
+   "据 TechCrunch，本轮估值 8.5 亿美元，是这家公司 12 个月里的第三轮，谈成用了不到一周。纳德拉、苏莱曼和前 LinkedIn 的 Weiner 都以个人身份参与。",
+   "它卖的不是模型，是治理层：给每个 agent 独立身份与最小权限、记录它做过什么、拦住越权动作、找出员工私搭的影子 agent，再给一份 1.8 万个 MCP 连接器的白名单目录。",
+   "这条线的估值锚不是 token 消耗，而是被管住的 agent 数和事件量。公司称已治理超过一万亿次 AI 事件；客户侧的例子是 Klaviyo 两个月里让员工自建了 750 个 agent。",
+   "价值锚在位置：它卡在模型供应商与企业 IT 之间，agent 越多、权限越乱，这层越难绕过；风险也在这——一旦模型厂自己把治理做进平台，中间层就被压薄。"
+  ],
+  "hi": [
+   "它卖的不是模型，是治理层",
+   "这条线的估值锚不是 token 消耗，而是被管住的 agent 数和事件量"
+  ],
+  "tags": [
+   "agent 治理",
+   "企业 AI",
+   "Series B"
+  ],
+  "source": "Next Unicorn / TechCrunch",
+  "url": "https://nextunicorn.ventures/runlayer-raises-90m-series-b-iconiq-ai-agent-security/",
+  "refs": [
+   {
+    "t": "Runlayer 官方融资博客",
+    "u": "https://www.runlayer.com/blog/series-b"
+   }
+  ]
+ },
+ {
+  "id": "20261228-02",
+  "date": "2026-12-07",
+  "domain": "投资",
+  "track": "软件",
+  "task": "投资_软件",
+  "title": "Viktor 融 1 亿美元，估值 20 亿",
+  "stand": "产品上线十个月做到 20 亿美元估值，卖的是能自己盯几天活的 AI 员工。",
+  "body": [
+   "12 月 7 日，华沙的 Viktor 宣布 1 亿美元 B 轮，DST Global 领投，Accel、Balderton 等老股东跟投，估值 20 亿美元，距 5 月 7500 万美元 A 轮只隔七个月。",
+   "同期上线 Viktor Jobs：不再等人一条条派任务，而是围绕一个业务结果自己规划、连续跑几天到几周，花钱和对外沟通仍要人批。",
+   "公司称 9 月年化收入 5000 万美元，8 万多个团队注册使用，当前收入未披露；上一代产品只是跨业务软件执行单个任务，这一代才开始自己盯目标。",
+   "定价与壁垒的关键在审批边界：越接近“自己跑完一个目标”，越要处理授权、责任和失败回滚，这也是它和模型厂自带 workplace agent 正面撞上的地方。",
+   "估值锚不是席位，而是替掉的外包工时与流程周期；能不能守住，看续费时客户是否愿意为“跑了几天但没成”的结果付钱，合同里是按结果验收还是按工时结算。"
+  ],
+  "hi": [
+   "围绕一个业务结果自己规划、连续跑几天到几周",
+   "越接近“自己跑完一个目标”，越要处理授权、责任和失败回滚"
+  ],
+  "tags": [
+   "AI 员工",
+   "DST",
+   "Series B"
+  ],
+  "source": "Magica / The Top Voices",
+  "url": "https://magica.com/news/viktor-series-b-two-billion-valuation-jobs"
+ }
+]

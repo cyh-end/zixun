@@ -1,0 +1,39 @@
+[
+ {
+  "id": "20261228-08",
+  "date": "2026-12-10",
+  "domain": "商业",
+  "track": "软件",
+  "task": "商业_软件",
+  "title": "座席费成了底价，agent 的活单收钱",
+  "stand": "软件订阅没死，但它从“全部费用”降级成“入场券”，账单多了一行按用量算的钱。",
+  "body": [
+   "12 月 10 日，Salesforce 与 Klaviyo 在同一个投行会议上讲了同一套定价：订阅保留，agent 干的活另外计量。Salesforce 把 Agent Memory 挂到消费制 flex credits，Klaviyo 则从 20 美元起收加用量。",
+   "更早的动作来自 Atlassian：12 月起 Rovo credits、自动化步数、agent 独立解决的请求三项开始计量，开发者版 20 美元每座席含 2000 credits，超出每颗 0.01 美元。",
+   "代价已经出现在指标上。Klaviyo 三季度净收入留存 108%，比二季度 109%、一季度 110% 一路往下，财务解释里包括“用量收入没算进留存”。",
+   "这套做法的钱从哪来：席位不再随人数涨，收入改跟 agent 动作数挂钩，毛利则被推理成本吃掉一块，投资人真正要问的是多出来的收入能不能盖住 token 账单。",
+   "卡点在下游接受度。HubSpot 把每次解决对话从 1 美元降到 0.5 美元，Intercom 按 0.99 美元一个结果收费，说明买方只愿意为“办成了”付钱，而不是为“试过了”付钱。"
+  ],
+  "hi": [
+   "订阅保留，agent 干的活另外计量",
+   "多出来的收入能不能盖住 token 账单"
+  ],
+  "tags": [
+   "SaaS 定价",
+   "按结果收费",
+   "单位经济"
+  ],
+  "source": "TechTarget / Emailexpert",
+  "url": "https://www.techtarget.com/news/software-survived-the-ai-scare-now-comes-the-bill/876417/",
+  "refs": [
+   {
+    "t": "North Ridge：The subscription gets a meter",
+    "u": "https://www.northridgepartners.com/content-news/your-software-is-thinking-thatll-be-extra"
+   },
+   {
+    "t": "SMTPedia：Salesforce 与 Klaviyo 的 AI 计量",
+    "u": "https://smtpedia.com/salesforce-klaviyo-ai-usage-pricing-carrier-fees/"
+   }
+  ]
+ }
+]
