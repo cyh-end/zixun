@@ -33,7 +33,8 @@ body{background:var(--paper);color:var(--ink);
 .brand{font-family:"Noto Serif SC",serif;font-weight:700;font-size:20px;letter-spacing:.16em}
 .brand span{color:var(--ink-4);font-size:10px;letter-spacing:.18em;margin-left:9px;
   font-family:"Noto Sans SC",sans-serif;font-weight:400}
-.sync{font-size:11px;color:var(--ink-4);white-space:nowrap}
+.sync{font-size:11px;color:var(--ink-4);white-space:nowrap;background:none;border:0;padding:0;font-family:inherit;cursor:pointer;letter-spacing:inherit}
+.sync:hover{color:var(--ink-2)}
 .tabs{display:flex;margin-top:13px;overflow-x:auto;scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
 .tab{flex:0 0 auto;border:0;background:none;cursor:pointer;font-family:inherit;font-size:13px;
@@ -306,7 +307,7 @@ body.mod-radar .bar{background:rgba(251,250,247,.94)}
   <div class="bar-in">
     <div class="masthead">
       <div class="brand">情报台<span>INFORMATION DESK</span></div>
-      <div class="sync" id="syncTxt">同步 12-10</div>
+      <button class="sync" id="syncTxt" type="button" title="拉取最新一版（绕过缓存）">同步 12-10</button>
     </div>
     <nav class="mods" role="tablist">
       <button class="mod" data-mod="news" aria-selected="true">资讯</button>
@@ -599,7 +600,21 @@ function markReadId(id){
   const el = document.querySelector('.story[data-id="' + id + '"]');
   if(el) el.classList.add("is-read");
 }
-function markRead(el){ markReadId(el.dataset.id); }
+function markRead(el){ markReadId(el.dataset.id); refreshCounts(); }
+function refreshCounts(){
+  const pool = currentPool();
+  const unread = pool.filter(c=>!readSet.has(c.id)).length;
+  const n = document.getElementById("unreadN");
+  if(n) n.textContent = unread + " 条";
+  const r = document.getElementById("readN");
+  if(r) r.textContent = (pool.length - unread);
+  document.querySelectorAll(".rd-tog").forEach(btn=>{
+    const on = readSet.has(btn.dataset.rd);
+    btn.classList.toggle("on", on);
+    btn.textContent = on ? "已读" : "未读";
+    btn.title = on ? "点一下标为未读" : "点一下标为已读";
+  });
+}
 /* 手动切换已读：改完立刻重排（点已读 -> 直接落进已读折叠块） */
 function toggleRead(id, val){
   if(!id) return;
@@ -773,12 +788,12 @@ function render(){
   if(!pool.length){
     h += `<div class="empty">最近 7 天这个分类还没有内容</div>`;
   } else {
-    h += `<div class="grp"><span class="grp-t">未读</span><span class="grp-n">${unread.length} 条</span><span class="grp-line"></span>${unread.length?`<button class="grp-all" id="markAllRead" type="button">全部标为已读</button>`:""}</div>`;
+    h += `<div class="grp"><span class="grp-t">未读</span><span class="grp-n" id="unreadN">${unread.length} 条</span><span class="grp-line"></span>${unread.length?`<button class="grp-all" id="markAllRead" type="button">全部标为已读</button>`:""}</div>`;
     h += unread.length ? byDay(unread) : `<div class="empty" style="padding:26px 0">都看完了</div>`;
     if(read.length){
       h += `<div class="read-fold${readOpen ? " open" : ""}">
         <button class="read-fold-head" id="readFoldBtn">
-          <span>已读 · ${read.length} 条</span><span class="read-fold-caret">${readOpen ? "收起" : "展开"}</span>
+          <span>已读 · <span id="readN">${read.length}</span> 条</span><span class="read-fold-caret">${readOpen ? "收起" : "展开"}</span>
         </button>
         <div class="read-fold-body">${byDay(read)}</div>
       </div>`;
@@ -804,7 +819,9 @@ function render(){
       toggleRead(id, !readSet.has(id));
     });
   });
-  document.getElementById("syncTxt").textContent = "同步 " + DATA.updated.slice(5);
+  const syncBtn = document.getElementById("syncTxt");
+  syncBtn.textContent = "同步 " + DATA.updated.slice(5) + " ↻";
+  syncBtn.onclick = ()=> { if(location.protocol === "file:") { location.reload(); return; } location.replace(location.pathname + "?v=" + Date.now() + location.hash); };
   renderBrief();
 
   document.querySelectorAll(".story").forEach(el=>{
@@ -820,6 +837,25 @@ function render(){
       }
     });
   });
+
+  /* 视口停驻自动标读：卡片露出六成、连续停留 1.5 秒就记为已读，不必点开 */
+  const dwell = new WeakMap();
+  const io = new IntersectionObserver(entries=>{
+    entries.forEach(en=>{
+      const el = en.target, id = el.dataset.id;
+      if(!id || readSet.has(id)) { if(en.isIntersecting===false) { clearTimeout(dwell.get(el)); dwell.delete(el); } return; }
+      if(en.isIntersecting && en.intersectionRatio >= 0.6){
+        if(dwell.has(el)) return;
+        dwell.set(el, setTimeout(()=>{
+          dwell.delete(el);
+          if(!readSet.has(id)){ markReadId(id); refreshCounts(); }
+        }, 1500));
+      } else {
+        clearTimeout(dwell.get(el)); dwell.delete(el);
+      }
+    });
+  }, {threshold:[0,0.6,1]});
+  document.querySelectorAll(".story").forEach(el=>io.observe(el));
 
   document.querySelectorAll(".srcs-h").forEach(btn=>{
     btn.addEventListener("click", e=>{
