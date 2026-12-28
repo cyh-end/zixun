@@ -17,7 +17,8 @@ import argparse, json, os, sys, datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RECORDS = os.path.join(ROOT, "data", "records.jsonl")
-REQUIRED = ["id", "date", "domain", "title", "body"]
+DEDUP_CFG = os.path.join(ROOT, "data", "dedup.json")
+REQUIRED = ["id", "date", "domain", "title", "body", "key"]
 DOMAINS = {"广告", "投资", "科技", "商业", "制度", "大模型", "AI产品"}
 # 三层只在「投资」「商业」内部生效（投资另加 上市/观点），其他分类 track 一律留空
 TRACKED = {"投资", "商业"}
@@ -73,6 +74,80 @@ def _src_level(url):
     return 0
 
 
+def load_dedup_cfg():
+    try:
+        with open(DEDUP_CFG, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return {}
+
+
+def _pdate(r):
+    d = r.get("pdate") or (r.get("created") or "")[:10] or r.get("date") or ""
+    return d[:10]
+
+
+def check_dup(rec, rows):
+    """同一主体 7 天内只允许一条（见 01_规则/09_去重与保鲜.md）。"""
+    cfg = load_dedup_cfg()
+    days = int(cfg.get("window_days", 7))
+    allow_subj = set(cfg.get("allow_subj") or [])
+    allow_tasks = set(cfg.get("allow_tasks") or [])
+    if rec.get("task") in allow_tasks:
+        return
+    key = (rec.get("key") or "").strip()
+    subj = key.split("|")[0].strip()
+    cutoff = (datetime.date.today() - datetime.timedelta(days=days)).isoformat()
+    for r in rows:
+        if r.get("id") == rec.get("id"):
+            continue
+        d = _pdate(r)
+        if not d or d < cutoff:
+            continue
+        rk = (r.get("key") or "").strip()
+        if not rk:
+            continue
+        rs = rk.split("|")[0].strip()
+        hit = "同事件" if rk == key else ("同主体" if (rs == subj and subj not in allow_subj) else "")
+        if not hit:
+            continue
+        if (rec.get("chg") or "").strip():
+            print(f'⚠ 放行 {rec["id"]}：与 {r["id"]}（{d}）{hit}重复，chg={rec["chg"].strip()[:40]}')
+            continue
+        raise ValueError(
+            f'{rec["id"]} 与 {r["id"]}（{d}）{hit}重复，{days} 天内已有；'
+            f'确属重大变更就在 JSON 里写 chg 说明变了什么（见 01_规则/09_去重与保鲜.md）')
+
+
+def cmd_dup(args):
+    rows = load()
+    cfg = load_dedup_cfg()
+    days = int(cfg.get("window_days", 7))
+    cutoff = (datetime.date.today() - datetime.timedelta(days=days)).isoformat()
+    allow_subj = set(cfg.get("allow_subj") or [])
+    groups = {}
+    for r in rows:
+        d = _pdate(r)
+        if not d or d < cutoff:
+            continue
+        k = (r.get("key") or "").strip()
+        if not k:
+            continue
+        subj = k.split("|")[0].strip()
+        if subj in allow_subj:
+            continue
+        groups.setdefault(subj, []).append(r)
+    dup = {k: v for k, v in groups.items() if len(v) > 1}
+    if not dup:
+        print(f"最近 {days} 天没有重复主体")
+        return
+    for subj, v in sorted(dup.items()):
+        print(f'● {subj}')
+        for r in sorted(v, key=lambda x: (x["id"])):
+            print(f'   {r["id"]} {r["domain"]}/{r.get("track") or "-"} · {r["title"]} · key={r.get("key")}')
+    print(f"共 {len(dup)} 个主体在 {days} 天内重复")
+
+
 def check_firsthand(raw):
     urls = [raw.get("url", "")] + [r.get("u", "") for r in raw.get("refs", []) if isinstance(r, dict)]
     if any(h in (raw.get("url") or "").lower() for h in SOCIAL_HOSTS):
@@ -126,6 +201,8 @@ def normalize(raw, task):
         "id": raw["id"],
         "date": raw["date"],
         "track": track,
+        "key": (raw.get("key") or "").strip(),
+        "chg": (raw.get("chg") or "").strip(),
         "domain": raw["domain"],
         "task": task or raw.get("task", ""),
         "title": title,
@@ -151,6 +228,7 @@ def cmd_add(args):
     added = replaced = 0
     for raw in items:
         rec = normalize(raw, args.task)
+        check_dup(rec, rows)
         if rec["id"] in index:
             rows[index[rec["id"]]] = rec
             replaced += 1
@@ -185,5 +263,8 @@ if __name__ == "__main__":
     sub = ap.add_subparsers(dest="cmd", required=True)
     a = sub.add_parser("add"); a.add_argument("--file", required=True); a.add_argument("--task", default="")
     sub.add_parser("stats")
+    sub.add_parser("dup")
     args = ap.parse_args()
+    if args.cmd == "dup":
+        cmd_dup(args); sys.exit(0)
     {"add": cmd_add, "stats": cmd_stats}[args.cmd](args)
