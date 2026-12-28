@@ -56,6 +56,20 @@ def news_data():
     ind = json.loads(read(IND)) if os.path.exists(IND) else {"indicators": []}
     qs = json.loads(read(QUES)) if os.path.exists(QUES) else {}
     nb = json.loads(read(NOTEBOOK)) if os.path.exists(NOTEBOOK) else []
+    for e in nb:
+        kept.append({
+            "id": "nb-" + e["no"],
+            "domain": "认知拓展",
+            "title": e["title"],
+            "stand": e.get("brief", ""),
+            "body": e.get("body") or [e.get("brief", "")],
+            "url": e["url"],
+            "source": "第 %s 期" % e["no"],
+            "tags": ["认知拓展", "信息经济学" if e["no"]=="01" else "长文"],
+            "date": e["date"],
+            "pdate": e["date"],
+            "pin": True,
+        })
     return {
         "updated": brief.get("updated", ""),
         "transition": brief.get("transition", ""),
@@ -64,7 +78,6 @@ def news_data():
         "indicators": ind.get("indicators", []),
         "indUpdated": ind.get("updated", ""),
         "questions": qs,
-        "notebook": nb,
     }, len(rows), len(kept)
 
 

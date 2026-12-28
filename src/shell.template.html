@@ -296,23 +296,6 @@ body.mod-radar .bar{background:rgba(251,250,247,.94)}
 #storeNote{padding:7px 18px;font-size:12px;color:var(--ink-3);background:#FBF8F1;border-bottom:1px solid var(--line);text-align:center}
 #storeNote a{color:var(--unread);text-decoration:none;margin-left:6px}
 
-/* —— 认知拓展（常驻栏目，不参与 3 天窗口） —— */
-.nb-note{padding:16px 0 4px;font-size:12.5px;color:var(--ink-3);line-height:1.8;border-bottom:1px solid var(--line)}
-.nb-item{display:flex;gap:18px;padding:22px 0;border-bottom:1px solid var(--line)}
-.nb-no{flex:0 0 34px;font-family:"Times New Roman",serif;font-size:19px;color:#8A6A2F;line-height:1.35;letter-spacing:.02em}
-.nb-main{flex:1;min-width:0}
-.nb-t{display:inline-block;font-size:17px;line-height:1.5;color:var(--ink);text-decoration:none;font-weight:500;letter-spacing:.01em}
-.nb-t:hover{color:#8A6A2F}
-.nb-b{margin-top:8px;font-size:13.5px;line-height:1.85;color:var(--ink-2)}
-.nb-f{margin-top:10px;display:flex;gap:14px;align-items:center;font-size:11.5px;color:var(--ink-4);letter-spacing:.04em}
-.nb-f a{color:#8A6A2F;text-decoration:none}
-.nb-f a:hover{text-decoration:underline}
-@media (max-width:640px){
-  .nb-item{gap:12px;padding:18px 0}
-  .nb-no{flex-basis:26px;font-size:16px}
-  .nb-t{font-size:15.5px}
-  .nb-b{font-size:13px}
-}
 </style>
 </head>
 <body>
@@ -349,7 +332,7 @@ window.INTEL = /*INTEL__*/ null;
 (function(){
 const DATA = window.NEWS_DATA;
 const COLOR = { "广告":"var(--ads)", "投资":"var(--biz)", "科技":"var(--tech)", "商业":"var(--fin)", "制度":"#6B5570", "大模型":"#3F5B6B", "AI产品":"#5B6B3F", "认知拓展":"#8A6A2F" };
-const ORDER = ["全部","广告","投资","商业","大模型","AI产品","制度","科技","认知拓展"];
+const ORDER = ["全部","广告","投资","商业","大模型","AI产品","制度","科技"];
 /* 二级活在「投资」「商业」「制度」「AI产品」「广告」内部，科技不参与；广告按 task 映射，其余按 track */
 const SUBS = {
   "投资": ["软件","硬件","软硬结合","上市","观点"],
@@ -417,11 +400,14 @@ const md = d => d.slice(5);
 const pk = c => c.pdate || (c.created||"").slice(0,10) || c.date;
 function inWindow(){
   const pool = DATA.cards.slice().sort((a,b)=> pk(a) < pk(b) ? 1 : pk(a) > pk(b) ? -1 : (a.id<b.id?-1:1));
-  const base = new Date(pk(pool[0]) + "T00:00:00");
-  return pool.filter(c=>{
+  /* 认知拓展（pin）是台账，不随资讯滚掉，长期留在「全部」里 */
+  const pinned = pool.filter(c=>c.pin);
+  const news = pool.filter(c=>!c.pin);
+  const base = new Date(pk(news.length?news[0]:pool[0]) + "T00:00:00");
+  return pinned.concat(news.filter(c=>{
     const t = new Date(pk(c) + "T00:00:00");
     return Math.round((base - t)/86400000) < WINDOW_DAYS;
-  });
+  }));
 }
 
 /* 当前列表：一级分类筛 + 商业内二级筛 + 商业内按软件→硬件→软硬结合排 */
@@ -439,8 +425,7 @@ function renderTabs(){
   const tabs = document.getElementById("tabs");
   tabs.innerHTML = "";
   ORDER.forEach(name=>{
-    const n = name==="认知拓展" ? (DATA.notebook||[]).length
-            : name==="全部" ? pool.length : pool.filter(c=>c.domain===name).length;
+    const n = name==="全部" ? pool.length : pool.filter(c=>c.domain===name).length;
     const b = document.createElement("button");
     b.className="tab"; b.setAttribute("role","tab");
     b.setAttribute("aria-selected", filter===name ? "true":"false");
@@ -601,7 +586,7 @@ function cardHTML(c){
     <div class="foot">
       ${(c.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}
       ${c.repo ? `<a class="link" href="${esc(c.repo)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">开源地址 →</a>` : ""}
-      ${c.url ? `<a class="link" href="${esc(c.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">原文 →</a>` : ""}
+      ${c.url ? `<a class="link" href="${esc(c.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${c.pin?"读全文 →":"原文 →"}</a>` : ""}
     </div>
   </article>`;
 }
@@ -775,30 +760,8 @@ function byDay(list){
   return out;
 }
 
-/* 认知拓展：常驻栏目，正文在飞书，这里只放标题+一句话概述+入口，不占资讯表、不参与 3 天窗口 */
-function notebookModule(){
-  const nb = (DATA.notebook || []).slice().sort((a,b)=> a.no < b.no ? 1 : a.no > b.no ? -1 : 0);
-  if(!nb.length) return `<div class="empty">还没有内容</div>`;
-  return `<div class="nb-note">每天一篇，单独成篇放在飞书云盘「认知拓展」文件夹；点标题进正文，文末答案默认折叠，要手动点开。</div>
-    <div class="nb-list">${nb.map(e=>`
-      <article class="nb-item">
-        <div class="nb-no">${esc(e.no)}</div>
-        <div class="nb-main">
-          <a class="nb-t" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>
-          <p class="nb-b">${esc(e.brief)}</p>
-          <div class="nb-f"><span>${esc(e.date)}</span><a href="${esc(e.url)}" target="_blank" rel="noopener">读正文 →</a></div>
-        </div>
-      </article>`).join("")}</div>`;
-}
-
 function render(){
   renderTabs();
-
-  if(filter==="认知拓展"){
-    document.getElementById("list").innerHTML = notebookModule()
-      + `<div class="tail">共 ${(DATA.notebook||[]).length} 期 · 长期累积，不随资讯滚动删除</div>`;
-    return;
-  }
 
   const pool = currentPool();
   const unread = pool.filter(c=>!readSet.has(c.id));
