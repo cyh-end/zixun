@@ -22,6 +22,7 @@ RECORDS = os.path.join(ROOT, "data", "records.jsonl")
 BRIEF = os.path.join(ROOT, "data", "brief.json")
 IND = os.path.join(ROOT, "data", "indicators.json")
 QUES = os.path.join(ROOT, "data", "questions.json")
+NOTEBOOK = os.path.join(ROOT, "data", "notebook.json")
 OUTP = os.path.join(ROOT, "index.html")
 WINDOW_DAYS = 3
 
@@ -54,6 +55,7 @@ def news_data():
     brief = json.loads(read(BRIEF))
     ind = json.loads(read(IND)) if os.path.exists(IND) else {"indicators": []}
     qs = json.loads(read(QUES)) if os.path.exists(QUES) else {}
+    nb = json.loads(read(NOTEBOOK)) if os.path.exists(NOTEBOOK) else []
     return {
         "updated": brief.get("updated", ""),
         "transition": brief.get("transition", ""),
@@ -62,6 +64,7 @@ def news_data():
         "indicators": ind.get("indicators", []),
         "indUpdated": ind.get("updated", ""),
         "questions": qs,
+        "notebook": nb,
     }, len(rows), len(kept)
 
 
