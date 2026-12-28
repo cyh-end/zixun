@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28 07:22",
- "transition": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JsiubIhHhoYsN3x8UxjcYaUWn0c",
- "lede": "今天 18 条，两条主线。一条是钱：DeepSeek 拟按 2500 亿美元估值冲科创板，两家机构同一天改口「继续买 AI，但要挑着买」。一条是边界：欧洲议会讨论按股票征税，Google 把 ROAS 容差带进购物广告，欧洲小包加税把直邮单件成本抬到 5 欧。",
+ "updated": "2026-12-29 07:17",
+ "transition": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Es1Wbyflwo0MwOxUqXxcW7Sxnhg",
+ "lede": "今天 15 条，主线是钱的两个端点同时定下来。一端是公开市场：Anthropic 按 83 美元一股上市，隐含估值 1.5 万亿美元，比传言的 2 万亿低一截。另一端是一级市场：红杉前合伙人莫里茨说 2027 年融资会难得多，先烧钱后收钱的实验室会先倒。中间夹着一条供给侧的信号，摩根大通两年来第一次下调 CoWoS 需求，封装的紧缺溢价开始收敛。",
  "points": [
-  "DeepSeek 拟 2500 亿美元估值上市，两个月翻了近三倍；对照物是港股两只模型股，股价较峰值低 85% 与 89%。",
-  "Cambridge Associates 与 GIC 同日给出同一个判断：继续配置、但选择性暴露；云厂 2027 资本开支预计超一万亿美元，亚马逊五年期 CDS 一年从 20 个基点走到 100 个。",
-  "蚂蚁以 MIT 协议放出 560B 权重，AA 指数 41 分；同日祖冲之 3.2 号在《科学》跑通成套表面码逻辑门，保真度 0.84 至 0.91。"
+  "Anthropic 上市加配售合计募资约 1195 亿美元，隐含估值 1.5 万亿；同期 OpenAI 最新私募目标估值 1.25 万亿。",
+  "莫里茨给出对照数字：今年前沿实验室融资 3250 亿美元、同比增 275%，其中约 2280 亿只进了 OpenAI 与 Anthropic 两家。",
+  "CoWoS 需求 2026 至 2028 年被下调 4%、5%、6%，仍增长但增速从 96% 掉到 37%，供给却排到 22 万片每月。"
  ]
 }

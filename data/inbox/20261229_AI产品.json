@@ -1,0 +1,54 @@
+[
+ {
+  "id": "20261229-10",
+  "date": "2026-12-28",
+  "domain": "AI产品",
+  "track": "",
+  "title": "Codex 能在云上看 iPhone 应用预览",
+  "key": "Codex|手机预览",
+  "source": "i10X / OpenAI 文档",
+  "url": "https://i10x.ai/news/codex-cloud-iphone-ipad-app-previews",
+  "tags": [
+   "Codex",
+   "ChatGPT",
+   "开发者工具"
+  ],
+  "stand": "预览放进云里，构建仍要你自己的 Mac。",
+  "body": [
+   "12 月 28 日 OpenAI 文档更新：ChatGPT Plus、Pro、Business 可以在 Codex Cloud 里看 iPhone 与 iPad 应用的实时预览。",
+   "收费按 ChatGPT 套餐算，最低是 Plus 的每月 20 美元；Codex 与 ChatGPT 共用一份用量额度，Plus 有五小时与每周上限，文件没说一次预览消耗多少。",
+   "关键边界：预览是跑在云里的交互浏览器，原生构建仍要用户自己的 Mac 加 Xcode。Enterprise、Healthcare、Education 账户也在支持列表里，但管理员可以整体关掉。",
+   "竞品是 xAI 的 Grok Build，每月 30 美元，给的是带 Xcode 与 iOS 模拟器的 macOS 云主机，目前是 beta。两条路的分歧在这里：一个给你看结果，一个给你整台机器。",
+   "优劣：Codex 让没有 Mac 的人也能验界面，省的是设备；Grok Build 能真编译，省的是整条本地环境。前者门槛低，后者能交付，短期会并存。"
+  ],
+  "hi": [
+   "两条路的分歧在这里：一个给你看结果，一个给你整台机器。"
+  ]
+ },
+ {
+  "id": "20261229-11",
+  "date": "2026-12-22",
+  "domain": "AI产品",
+  "track": "",
+  "title": "Devin 上手机，订阅比官网贵三成",
+  "key": "Devin|iOS应用",
+  "source": "Dataconomy / TechCrunch",
+  "url": "https://dataconomy.com/2026/12/23/cognition-launches-devin-ai-coding-agent-on-iphone-and-ipad",
+  "tags": [
+   "Cognition",
+   "编程agent",
+   "订阅"
+  ],
+  "stand": "把编程 agent 的等待时间塞进手机通知里。",
+  "body": [
+   "12 月 22 日 Cognition 上架 Devin 的 iPhone 与 iPad 应用，安卓版在 Google Play 开放测试。此前从 9 月 28 日起是排队制 beta。",
+   "入口变了：会话跑在 Cognition 的云电脑上，需要人决策时推通知，能直接在手机上审 PR、合并改动，还支持语音会话。",
+   "收费：应用免费下载，内购 Devin Pro 每月 25.99 美元、Max 259.99 美元；官网直购是 20 与 200 美元。差价约三成，官方没解释，业内普遍归因于应用商店抽成。",
+   "为什么值得看：编程 agent 的瓶颈常是人不在电脑前。把决策点推到手机，等于把等待时间变成可响应时间，也让一个人的并行项目数变多。",
+   "优劣：优势是碎片时间可用；劣势是审代码这件事在手机上做不细，合并前的判断仍要回到电脑。观察点是一个 Bot 的月活会话数与人工介入比例。"
+  ],
+  "hi": [
+   "把决策点推到手机，等于把等待时间变成可响应时间"
+  ]
+ }
+]
