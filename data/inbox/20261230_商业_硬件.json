@@ -1,0 +1,37 @@
+[
+ {
+  "id": "20261230-05",
+  "date": "2026-12-28",
+  "domain": "商业",
+  "track": "硬件",
+  "task": "商业_硬件",
+  "title": "AWS 把新算力预订移出大客户折扣",
+  "stand": "同一套 GPU 集群，折扣一取消，每周多付约 5.25 万美元。",
+  "body": [
+   "12 月 28 日，AWS 在「不适用折扣」的服务清单里加了两项，覆盖 2026 年 12 月 1 日起新上线的 EC2 Capacity Blocks 与 SageMaker 弹性训练计划。",
+   "这份清单被写进大客户的私营定价协议，过去只列第三方许可、专业服务等少数项，算力预订一直能吃到谈好的折扣，现在这条口子被单独切走。",
+   "变化的分量在钱。一套 72 卡的 Vera Rubin 系统公开价每小时 2082.96 美元、约合每周 35 万美元，15% 的折扣被取消，等于每套每周多付约 5.25 万美元。",
+   "这不是孤立动作。AWS 今年 1 月和 7 月各上调过一次 GPU 价格，B200 预留价 10 月已到每小时 14.21 美元，2027 年 1 月 7 日将变成 15.63 美元。",
+   "算力正在从促销品变回配额。签三年长约的客户要重新算总账，而 GPU 租金指数同期还在跌，云厂的定价权来自供给排期，不是市场行情。"
+  ],
+  "hi": [
+   "变化的分量在钱",
+   "算力正在从促销品变回配额"
+  ],
+  "key": "AWS|算力折扣",
+  "source": "The Register",
+  "url": "https://biztechjournals.com/2026/12/29/aws-excludes-new-ec2-capacity-blocks-from-negotiated-discounts-the-register-reports/",
+  "tags": [
+   "AWS",
+   "GPU价格",
+   "容量预订"
+  ],
+  "repo": "",
+  "refs": [
+   {
+    "t": "B200 预留价与租金指数",
+    "u": "https://aistockwire.com/blog/amazon-amzn-aws-nvidia-nvda-b200-price-increase-15-63-january-2027"
+   }
+  ]
+ }
+]
