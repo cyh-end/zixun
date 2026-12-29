@@ -898,6 +898,13 @@ function refreshCounts(){
   if(n) n.textContent = unread + " 条";
   const r = document.getElementById("readN");
   if(r) r.textContent = (pool.length - unread);
+  const allUnBtn = document.getElementById("markAllUnread");
+  if(allUnBtn) allUnBtn.onclick = ()=>{
+    if(!read.length) return;
+    if(!confirm(`把当前 ${read.length} 条已读记录全部清掉、重新变回未读？`)) return;
+    read.forEach(c=>readSet.delete(c.id));
+    saveRead(); render();
+  };
   document.querySelectorAll(".rd-tog").forEach(btn=>{
     const on = readSet.has(btn.dataset.rd);
     btn.classList.toggle("on", on);
@@ -1078,7 +1085,7 @@ function render(){
   if(!pool.length){
     h += `<div class="empty">最近 7 天这个分类还没有内容</div>`;
   } else {
-    h += `<div class="grp"><span class="grp-t">未读</span><span class="grp-n" id="unreadN">${unread.length} 条</span><span class="grp-line"></span>${unread.length?`<button class="grp-all" id="markAllRead" type="button">全部标为已读</button>`:""}</div>`;
+    h += `<div class="grp"><span class="grp-t">未读</span><span class="grp-n" id="unreadN">${unread.length} 条</span><span class="grp-line"></span>${unread.length?`<button class="grp-all" id="markAllRead" type="button">全部标为已读</button>`:""}${read.length?`<button class="grp-all" id="markAllUnread" type="button">已读重置为未读</button>`:""}</div>`;
     h += unread.length ? byDay(unread) : `<div class="empty" style="padding:26px 0">都看完了</div>`;
     if(read.length){
       h += `<div class="read-fold${readOpen ? " open" : ""}">
