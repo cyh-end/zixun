@@ -24,31 +24,5 @@
   "hi": [
    "两条路的分歧在这里：一个给你看结果，一个给你整台机器。"
   ]
- },
- {
-  "id": "20261229-11",
-  "date": "2026-12-22",
-  "domain": "AI产品",
-  "track": "",
-  "title": "Devin 上手机，订阅比官网贵三成",
-  "key": "Devin|iOS应用",
-  "source": "Dataconomy / TechCrunch",
-  "url": "https://dataconomy.com/2026/12/23/cognition-launches-devin-ai-coding-agent-on-iphone-and-ipad",
-  "tags": [
-   "Cognition",
-   "编程agent",
-   "订阅"
-  ],
-  "stand": "把编程 agent 的等待时间塞进手机通知里。",
-  "body": [
-   "12 月 22 日 Cognition 上架 Devin 的 iPhone 与 iPad 应用，安卓版在 Google Play 开放测试。此前从 9 月 28 日起是排队制 beta。",
-   "入口变了：会话跑在 Cognition 的云电脑上，需要人决策时推通知，能直接在手机上审 PR、合并改动，还支持语音会话。",
-   "收费：应用免费下载，内购 Devin Pro 每月 25.99 美元、Max 259.99 美元；官网直购是 20 与 200 美元。差价约三成，官方没解释，业内普遍归因于应用商店抽成。",
-   "为什么值得看：编程 agent 的瓶颈常是人不在电脑前。把决策点推到手机，等于把等待时间变成可响应时间，也让一个人的并行项目数变多。",
-   "优劣：优势是碎片时间可用；劣势是审代码这件事在手机上做不细，合并前的判断仍要回到电脑。观察点是一个 Bot 的月活会话数与人工介入比例。"
-  ],
-  "hi": [
-   "把决策点推到手机，等于把等待时间变成可响应时间"
-  ]
  }
 ]

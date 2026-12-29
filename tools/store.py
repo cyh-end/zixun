@@ -180,6 +180,16 @@ def normalize(raw, task):
             raise ValueError(f'{raw["id"]} 制度条目 track 必须是 事件/指标')
     elif track:
         raise ValueError(f'{raw["id"]} 只有投资/商业/制度条目能带 track，当前 domain={raw["domain"]}')
+    # 时效闸门（2026-12-29 立）：事件发生超过 3 天就是旧闻，宁可不写。
+    # 旧事重提必须有 chg 说明"今天到底变了什么"，否则不能靠挖老事件填线。
+    STALE_DAYS = 3
+    try:
+        d = datetime.date.fromisoformat(str(raw["date"])[:10])
+    except ValueError:
+        raise ValueError(f'{raw["id"]} date 必须是 YYYY-MM-DD，当前 {raw["date"]}')
+    age = (datetime.date.today() - d).days
+    if age > STALE_DAYS and not (raw.get("chg") or "").strip():
+        raise ValueError(f'{raw["id"]} 事件日 {raw["date"]} 距今 {age} 天，超过 {STALE_DAYS} 天，属旧闻不收（真有大变化请在 chg 里写明）')
     title = raw["title"].strip()
     stand = raw.get("stand", "").strip()
     check_firsthand(raw)
