@@ -35,6 +35,7 @@ body{background:var(--paper);color:var(--ink);
   font-family:"Noto Sans SC",sans-serif;font-weight:400}
 .sync{font-size:11px;color:var(--ink-4);white-space:nowrap;background:none;border:0;padding:0;font-family:inherit;cursor:pointer;letter-spacing:inherit}
 .sync:hover{color:var(--ink-2)}
+.sync.has-new{color:var(--ink);border-bottom:1px solid currentColor}
 .tabs{display:flex;margin-top:13px;overflow-x:auto;scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
 .tab{flex:0 0 auto;border:0;background:none;cursor:pointer;font-family:inherit;font-size:13px;
@@ -1111,6 +1112,21 @@ function render(){
   const syncBtn = document.getElementById("syncTxt");
   syncBtn.textContent = "同步 " + DATA.updated.slice(5) + " ↻";
   syncBtn.onclick = ()=> { if(location.protocol === "file:") { location.reload(); return; } location.replace(location.pathname + "?v=" + Date.now() + location.hash); };
+  /* 页面一直开着不关，也要能发现新一版：每 8 分钟探一次，日期变了就提示点刷新 */
+  if(location.protocol !== "file:"){
+    setInterval(()=>{
+      fetch(location.pathname + "?_probe=" + Date.now(), {cache:"no-store"})
+        .then(r=>r.text())
+        .then(t=>{
+          const m = t.match(/"updated":\s*"([^"]+)"/);
+          if(m && m[1] !== DATA.updated){
+            syncBtn.textContent = "有新内容，点这里 ↻";
+            syncBtn.classList.add("has-new");
+            syncBtn.removeAttribute("data-old");
+          }
+        }).catch(()=>{});
+    }, 8*60*1000);
+  }
   renderBrief();
 
   document.querySelectorAll(".story").forEach(el=>{
@@ -1127,24 +1143,7 @@ function render(){
     });
   });
 
-  /* 视口停驻自动标读：卡片露出六成、连续停留 1.5 秒就记为已读，不必点开 */
-  const dwell = new WeakMap();
-  const io = new IntersectionObserver(entries=>{
-    entries.forEach(en=>{
-      const el = en.target, id = el.dataset.id;
-      if(!id || readSet.has(id)) { if(en.isIntersecting===false) { clearTimeout(dwell.get(el)); dwell.delete(el); } return; }
-      if(en.isIntersecting && en.intersectionRatio >= 0.6){
-        if(dwell.has(el)) return;
-        dwell.set(el, setTimeout(()=>{
-          dwell.delete(el);
-          if(!readSet.has(id)){ markReadId(id); refreshCounts(); }
-        }, 1500));
-      } else {
-        clearTimeout(dwell.get(el)); dwell.delete(el);
-      }
-    });
-  }, {threshold:[0,0.6,1]});
-  document.querySelectorAll(".story").forEach(el=>io.observe(el));
+  /* 标读只认动作：点卡片、点「已读」按钮、听完整条音频。滚动和露出都不算，避免刷一下就被全吃掉。 */
 
   document.querySelectorAll(".srcs-h").forEach(btn=>{
     btn.addEventListener("click", e=>{
