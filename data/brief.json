@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30 13:03",
- "transition": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Es1Wbyflwo0MwOxUqXxcW7Sxnhg",
- "lede": "今天 14 条，AI 产品线里新开了「AI 硬件」这一格：只看用户手里那台设备上的助手到哪一步了，并配了一张长期进度表。两条新料都指向同一件事：国行 Apple 智能 12-16 上线，与阿里合作接了千问，但入口被拆进原有应用、第三方 App 技能要等明年春季；信通院则给出行业基线——中国 AI 手机出货占比已过半，判断口径从「能不能装」走到了「能不能把事办成」。",
- "points": [
-  "国行 Apple 智能入口被拆散，第三方 App 的跨应用技能要等到 2027 年春季。",
-  "信通院：2026 年中国 AI 手机出货占比超过 50%，但出货占比不等于激活率。",
-  "硬件竞争从单参数比算力，转向单位功耗下的有效算力与存储带宽。"
- ]
+  "updated": "2026-12-31 07:50",
+  "transition": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Es1Wbyflwo0MwOxUqXxcW7Sxnhg",
+  "lede": "今天入库 10 条，年末最后一天，钱和规则都在动",
+  "points": [
+    "芯片方借钱给云厂商买卡，157 亿美元的账怎么走",
+    "曦华科技港股首日翻倍，端侧 AI 的需求在车上",
+    "人工智能法草案首次审议，合规从处罚前移到定级"
+  ]
 }

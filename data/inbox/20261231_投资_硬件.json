@@ -1,0 +1,35 @@
+[
+  {
+    "id": "20261231-02",
+    "date": "2026-12-30",
+    "domain": "投资",
+    "track": "硬件",
+    "task": "投资_硬件",
+    "title": "Sharon AI 融 3.3 亿美元建澳洲机房",
+    "stand": "纳斯达克上市的澳洲算力商 Sharon AI 12 月 30 日完成 3.3 亿美元定向增发，Oaktree 旗下基金领投，同日签下一份 9.2 亿美元、4.75 年的 GPU 算力合同，客户预付约 25%。这是它被美国出口新规砍掉一批客户之后的补位，单价反而更高。",
+    "body": [
+      "增发 865.2 万个单位，每单位 38.14 美元，比 12 月 29 日收盘价高约 25%，另附行权价 61.02 美元的五年权证。募资主要用于澳洲 Albury 园区前 80 兆瓦的长周期设备采购，该园区预计 2027 年下半年投运。",
+      "同日签下的合同覆盖 10.6 兆瓦、4.75 年，总价约 9.2 亿美元，折合每兆瓦每年 1820 万美元，公司称高于此前同容量合同的单价。客户预付 25%，这笔现金用来偿还该集群的高级债。",
+      "它 11 月因美国商务部工业与安全局的临时规则，终止了全部受影响客户关系，合同总价值从 96 亿美元降到 89 亿美元，而同期新增与修订的合同超过 25 亿美元。",
+      "高预付款、更短年限的组合，说明买方开始接受更贵的锁价，卖方不再靠长账期扩张。风险在于 Albury 的地、电、壳由 Barry AI 另筹，园区延期会直接压到这份合同的交付节点上。"
+    ],
+    "hi": [
+      "客户预付 25%，这笔现金用来偿还该集群的高级债",
+      "风险在于 Albury 的地、电、壳由 Barry AI 另筹"
+    ],
+    "source": "AI Chat Daily",
+    "url": "https://www.aichatdaily.com/ai-business/sharon-ai-signs-920-million-gpu-deal-raises",
+    "key": "Sharon AI|3.3亿美元增发",
+    "tags": [
+      "算力",
+      "neocloud",
+      "澳大利亚"
+    ],
+    "refs": [
+      {
+        "t": "公司公告（PR Newswire 转载）",
+        "u": "https://www.manilatimes.net/2026/12/30/tmt-newswire/pr-newswire/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park/2499114"
+      }
+    ]
+  }
+]
