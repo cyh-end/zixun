@@ -123,6 +123,8 @@ body{background:var(--paper);color:var(--ink);
 .kicker{display:flex;align-items:center;gap:8px;margin-bottom:9px;font-size:11px;letter-spacing:.06em}
 .k-domain{color:var(--c);font-weight:500;letter-spacing:.1em}
 .k-sep{width:14px;height:1px;background:var(--rule)}
+.k-risk{font-size:9.5px;letter-spacing:.08em;padding:1px 6px;border-radius:2px;color:#8A3B2E;background:#F6E7E2;border:1px solid #E0B9AE}
+.k-risk.hi{color:#fff;background:#8A3B2E;border-color:#8A3B2E}
 .k-badge{font-size:9.5px;letter-spacing:.1em;text-decoration:none;padding:1px 5px;border:1px solid var(--rule);
   border-radius:2px;color:var(--ink-3);white-space:nowrap}
 .k-badge.paper{color:#5B4B2A;border-color:#C9B98F}
@@ -580,6 +582,7 @@ function cardHTML(c){
       <span class="k-domain">${esc(c.domain)}${c.track?` · ${esc(c.track)}`:(c.domain==="广告"&&adSub(c.task)?` · ${esc(adSub(c.task))}`:"")}</span>
       <span class="k-sep"></span>
       <span class="k-meta">${md(pk(c))}　${esc(c.source)}</span>
+      ${c.risk && c.risk.level ? `<span class="k-risk${c.risk.level==="重大风险"?" hi":""}" title="${esc(c.risk.note||"")}">${esc(c.risk.level)}</span>` : ""}
       ${(c.domain==="大模型"||c.domain==="科技") && srcBadge(c) ? `<a class="k-badge ${srcBadge(c).s}" href="${esc(srcBadge(c).u)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${srcBadge(c).l}</a>` : ""}
       <button class="rd-tog${read?" on":""}" type="button" data-rd="${c.id}" title="${read?"点一下标为未读":"点一下标为已读"}">${read?"已读":"未读"}</button>
     </div>

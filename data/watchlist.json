@@ -1,0 +1,357 @@
+{
+ "updated": "2026-12-30",
+ "note": "观点线扫描名单：tier A=必扫，B=轮扫（单双日），C=按引用链补充。last_hit 为最近一次成稿日期，hit_count 累计。",
+ "people": [
+  {
+   "name": "Sam Altman",
+   "org": "OpenAI",
+   "lang": "en",
+   "tier": "A",
+   "channel": "播客/财报会/官方博客",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "Dario Amodei",
+   "org": "Anthropic",
+   "lang": "en",
+   "tier": "A",
+   "channel": "访谈/长文",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "Demis Hassabis",
+   "org": "Google DeepMind",
+   "lang": "en",
+   "tier": "A",
+   "channel": "访谈/keynote",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "Jensen Huang",
+   "org": "NVIDIA",
+   "lang": "en",
+   "tier": "A",
+   "channel": "财报会/keynote",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "Satya Nadella",
+   "org": "Microsoft",
+   "lang": "en",
+   "tier": "A",
+   "channel": "财报会/keynote",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "Yann LeCun",
+   "org": "Meta",
+   "lang": "en",
+   "tier": "A",
+   "channel": "社交/访谈",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "Elon Musk",
+   "org": "xAI",
+   "lang": "en",
+   "tier": "B",
+   "channel": "财报会/访谈",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "Mira Murati",
+   "org": "Thinking Machines",
+   "lang": "en",
+   "tier": "B",
+   "channel": "访谈",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "Arthur Mensch",
+   "org": "Mistral",
+   "lang": "en",
+   "tier": "B",
+   "channel": "访谈",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "Aravind Srinivas",
+   "org": "Perplexity",
+   "lang": "en",
+   "tier": "C",
+   "channel": "访谈",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "Marc Andreessen",
+   "org": "a16z",
+   "lang": "en",
+   "tier": "A",
+   "channel": "播客/长文",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "Ben Horowitz",
+   "org": "a16z",
+   "lang": "en",
+   "tier": "A",
+   "channel": "播客",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "孙正义",
+   "org": "软银",
+   "lang": "zh/en",
+   "tier": "A",
+   "channel": "财报会/访谈",
+   "last_hit": "2026-12-24",
+   "hit_count": 1
+  },
+  {
+   "name": "Michael Moritz",
+   "org": "Sequoia Heritage",
+   "lang": "en",
+   "tier": "B",
+   "channel": "长文/访谈",
+   "last_hit": "2026-12-29",
+   "hit_count": 1
+  },
+  {
+   "name": "Gavin Baker",
+   "org": "Atreides",
+   "lang": "en",
+   "tier": "B",
+   "channel": "播客",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "Sarah Tavel",
+   "org": "Benchmark",
+   "lang": "en",
+   "tier": "B",
+   "channel": "长文/播客",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "杨植麟",
+   "org": "月之暗面",
+   "lang": "zh",
+   "tier": "A",
+   "channel": "深访/发布会",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "张鹏",
+   "org": "智谱",
+   "lang": "zh",
+   "tier": "A",
+   "channel": "深访/发布会",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "闫俊杰",
+   "org": "MiniMax",
+   "lang": "zh",
+   "tier": "B",
+   "channel": "深访/财报",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "姜大昕",
+   "org": "阶跃星辰",
+   "lang": "zh",
+   "tier": "B",
+   "channel": "发布会/深访",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "李大海",
+   "org": "面壁智能",
+   "lang": "zh",
+   "tier": "C",
+   "channel": "深访",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "陈昱",
+   "org": "云启资本",
+   "lang": "zh",
+   "tier": "B",
+   "channel": "播客",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "邝子平",
+   "org": "启明创投",
+   "lang": "zh",
+   "tier": "B",
+   "channel": "访谈",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "张颖",
+   "org": "经纬创投",
+   "lang": "zh",
+   "tier": "B",
+   "channel": "长文/播客",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "曹曦",
+   "org": "红杉中国",
+   "lang": "zh",
+   "tier": "C",
+   "channel": "访谈",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "Reid Hoffman",
+   "org": "Greylock",
+   "lang": "en",
+   "tier": "B",
+   "channel": "播客",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "Clément Delangue",
+   "org": "Hugging Face",
+   "lang": "en",
+   "tier": "B",
+   "channel": "播客",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "Andy Jassy",
+   "org": "Amazon",
+   "lang": "en",
+   "tier": "C",
+   "channel": "财报会",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "Beth Kindig",
+   "org": "I/O Fund",
+   "lang": "en",
+   "tier": "C",
+   "channel": "长文/访谈",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "Dylan Patel",
+   "org": "SemiAnalysis",
+   "lang": "en",
+   "tier": "A",
+   "channel": "长文/播客",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "Epoch AI 团队",
+   "org": "Epoch AI",
+   "lang": "en",
+   "tier": "A",
+   "channel": "报告/博客",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "METR 团队",
+   "org": "METR",
+   "lang": "en",
+   "tier": "A",
+   "channel": "报告",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "LMArena 团队",
+   "org": "LMArena",
+   "lang": "en",
+   "tier": "B",
+   "channel": "榜单/博客",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "Artificial Analysis",
+   "org": "Artificial Analysis",
+   "lang": "en",
+   "tier": "B",
+   "channel": "榜单/博客",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "Simon Willison",
+   "org": "独立",
+   "lang": "en",
+   "tier": "A",
+   "channel": "博客",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "Ethan Mollick",
+   "org": "Wharton",
+   "lang": "en",
+   "tier": "B",
+   "channel": "博客/访谈",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "Ben Thompson",
+   "org": "Stratechery",
+   "lang": "en",
+   "tier": "B",
+   "channel": "长文/播客",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "Jack Clark",
+   "org": "Anthropic",
+   "lang": "en",
+   "tier": "B",
+   "channel": "长文/政策",
+   "last_hit": "",
+   "hit_count": 0
+  },
+  {
+   "name": "Miles Brundage",
+   "org": "独立（AI 政策）",
+   "lang": "en",
+   "tier": "B",
+   "channel": "长文/访谈",
+   "last_hit": "",
+   "hit_count": 0
+  }
+ ]
+}

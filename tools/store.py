@@ -25,6 +25,9 @@ TRACKED = {"投资", "商业"}
 TRACKS = {"软件", "硬件", "软硬结合"}
 INVEST_EXTRA = {"上市", "观点"}   # 投资线的两个非三层轨道
 SUB_LINES = {"事件", "指标"}   # 制度下的两条线
+RISK_LEVELS = {"风险", "重大风险"}          # 卡片上的风险标识（2026-12-30 立，不单开 tab）
+RISK_KINDS = {"安全", "市场", "社会", "监管"}  # 安全与滥用 / 经济与市场 / 社会与就业 / 治理与合规
+RISK_WEEKLY_CAP = 3                        # 每周最多 3 条风险标注，防止坏消息通胀
 
 
 def load():
@@ -159,6 +162,33 @@ def check_firsthand(raw):
     if raw["domain"] == "科技" and best == 0:
         print(f'⚠ {raw["id"]} 科技条目没有论文/官方一手源，只能算报道级')
 
+def check_risk(raw, rows):
+    """风险标识校验 + 每周配额。risk 为空则不占配额。"""
+    risk = raw.get("risk")
+    if not risk:
+        return
+    if not isinstance(risk, dict):
+        raise ValueError(f'{raw["id"]} risk 必须是对象 {{level,kind,note}}')
+    level = (risk.get("level") or "").strip()
+    kind = (risk.get("kind") or "").strip()
+    note = (risk.get("note") or "").strip()
+    if level not in RISK_LEVELS:
+        raise ValueError(f'{raw["id"]} risk.level 必须是 风险/重大风险')
+    if kind not in RISK_KINDS:
+        raise ValueError(f'{raw["id"]} risk.kind 必须是 安全/市场/社会/监管')
+    if not note:
+        raise ValueError(f'{raw["id"]} risk.note 不能为空（一句话说影响，≤40 字）')
+    if len(note) > 40:
+        raise ValueError(f'{raw["id"]} risk.note {len(note)} 字，超过 40 字')
+    cutoff = (datetime.date.today() - datetime.timedelta(days=7)).isoformat()
+    used = [r.get("id") for r in rows
+            if r.get("risk") and (r.get("pdate") or (r.get("created") or "")[:10]) >= cutoff
+            and r.get("id") != raw.get("id")]
+    if len(used) >= RISK_WEEKLY_CAP and not (risk.get("over") and level == "重大风险"):
+        raise ValueError(f'{raw["id"]} 本周风险标注已 {len(used)} 条（{",".join(used)}），'
+                         f'超过每周 {RISK_WEEKLY_CAP} 条上限；确属重大风险可加 risk.over=true 覆盖')
+
+
 def normalize(raw, task):
     errs = [k for k in REQUIRED if not raw.get(k)]
     if errs:
@@ -196,6 +226,7 @@ def normalize(raw, task):
     title = raw["title"].strip()
     stand = raw.get("stand", "").strip()
     check_firsthand(raw)
+    check_risk(raw, load())
     hi = [x.strip() for x in (raw.get("hi") or []) if isinstance(x, str) and x.strip()]
     if not hi:
         print(f'⚠ {raw["id"]} 缺重点句 hi（规范见 02_写作规范 §6）')
@@ -228,6 +259,7 @@ def normalize(raw, task):
         "hi": hi,
         "refs": raw.get("refs", []),
         "tags": raw.get("tags", []),
+        "risk": raw.get("risk") or {},
         "audio": raw.get("audio", ""),
         "created": raw.get("created") or datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
     }
