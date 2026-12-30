@@ -173,7 +173,7 @@ def normalize(raw, task):
         if track not in TRACKS:
             raise ValueError(f'{raw["id"]} {raw["domain"]}条目 track 必须是 {"/".join(TRACKS)}')
     elif raw["domain"] == "AI产品":
-        if track not in ("", "AI产品", "拆解"):
+        if track not in ("", "AI产品", "拆解", "AI硬件"):
             raise ValueError(f'{raw["id"]} AI产品条目 track 必须是 AI产品/拆解 或留空')
     elif raw["domain"] == "制度":
         if track not in SUB_LINES:
@@ -184,7 +184,8 @@ def normalize(raw, task):
     # 旧事重提必须有 chg 说明"今天到底变了什么"，否则不能靠挖老事件填线。
     # 「观点」「先锋实验」是回看型条目：观点要求「过去一周引起反响」，实验要求「跑完有结论」，
     # 天然滞后于当天，窗口单独放宽。其余线仍是 3 天硬闸（2026-12-30 起）。
-    STALE_DAYS = {"观点": 7, "先锋实验": 45}.get(raw["domain"], 3)
+    _key = raw["domain"] + ("/" + (raw.get("track") or "") if raw.get("track") else "")
+    STALE_DAYS = {"观点": 7, "先锋实验": 45, "AI产品/AI硬件": 14}.get(_key, 3)
     try:
         d = datetime.date.fromisoformat(str(raw["date"])[:10])
     except ValueError:

@@ -23,6 +23,7 @@ BRIEF = os.path.join(ROOT, "data", "brief.json")
 IND = os.path.join(ROOT, "data", "indicators.json")
 QUES = os.path.join(ROOT, "data", "questions.json")
 NOTEBOOK = os.path.join(ROOT, "data", "notebook.json")
+HARDWARE = os.path.join(ROOT, "data", "hardware.json")
 OUTP = os.path.join(ROOT, "index.html")
 WINDOW_DAYS = 3
 
@@ -76,6 +77,7 @@ def news_data():
         "brief": {"lede": brief.get("lede", ""), "points": brief.get("points", [])},
         "cards": kept,
         "indicators": ind.get("indicators", []),
+        "hardware": (json.loads(read(HARDWARE)) if os.path.exists(HARDWARE) else {"items": []}),
         "indUpdated": ind.get("updated", ""),
         "questions": qs,
     }, len(rows), len(kept)

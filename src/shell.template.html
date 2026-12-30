@@ -341,19 +341,20 @@ const ORDER = ["全部","广告","投资","商业","大模型","AI产品","制�
 const SUBS = {
   "投资": ["软件","硬件","软硬结合","上市","观点"],
   "商业": ["软件","硬件","软硬结合"],
-  "AI产品": ["产品速写","拆解"],
+  "AI产品": ["产品速写","AI硬件","拆解"],
   "制度": ["事件","指标"],
   "广告": ["平台机制","出海营销","案例趋势"]
 };
 /* 广告不带 track，二级按 task 映射（2026-12-27 起，见 01_规则/03_分类与配比.md） */
 const AD_TASK = { "平台机制":"广告情报", "出海营销":"广告_出海", "案例趋势":"广告_案例" };
 const TRACKED = Object.keys(SUBS);
-const TCOLOR = { "软件":"var(--ads)", "硬件":"var(--tech)", "软硬结合":"var(--biz)", "事件":"#6B5570", "指标":"#8A6A2F", "上市":"#7A5C3E", "观点":"#4F5A6B", "产品速写":"#5B6B3F", "AI产品":"#5B6B3F", "拆解":"#5A5468", "平台机制":"var(--ads)", "出海营销":"var(--tech)", "案例趋势":"var(--biz)" };
-const TORDER = { "软件":0, "硬件":1, "软硬结合":2, "事件":0, "指标":1, "上市":3, "观点":4, "产品速写":0, "AI产品":0, "拆解":1, "平台机制":0, "出海营销":1, "案例趋势":2 };
+const TCOLOR = { "软件":"var(--ads)", "硬件":"var(--tech)", "软硬结合":"var(--biz)", "事件":"#6B5570", "指标":"#8A6A2F", "上市":"#7A5C3E", "观点":"#4F5A6B", "产品速写":"#5B6B3F", "AI产品":"#5B6B3F", "拆解":"#5A5468", "AI硬件":"#3E6E63", "平台机制":"var(--ads)", "出海营销":"var(--tech)", "案例趋势":"var(--biz)" };
+const TORDER = { "软件":0, "硬件":1, "软硬结合":2, "事件":0, "指标":1, "上市":3, "观点":4, "产品速写":0, "AI产品":0, "拆解":1, "AI硬件":2, "平台机制":0, "出海营销":1, "案例趋势":2 };
 /* 「产品速写」= track 为空或 AI产品，历史条目不用回填也能归位 */
 function adSub(task){ return Object.keys(AD_TASK).find(n=> AD_TASK[n]===task) || ""; }
 function matchTrack(c, name){
   if(name==="产品速写") return !c.track || c.track==="AI产品" || c.track==="产品速写";
+  if(name==="AI硬件") return c.track==="AI硬件";
   if(c.domain==="广告") return !!AD_TASK[name] && c.task===AD_TASK[name];
   return c.track===name;
 }
@@ -743,6 +744,28 @@ function indicatorTable(){
 }
 
 
+/* AI 硬件进度表：只在「AI产品 → AI硬件」下出现。承诺 vs 现在，是长期基线，不受 3 天窗口约束 */
+function hardwareTable(){
+  const d = DATA.hardware || {};
+  const list = d.items || [];
+  if(!list.length) return "";
+  const head = `<div class="itab-h"><span class="itab-t">AI 硬件进度表</span>
+    <span class="itab-n">${list.length} 条 · 更新至 ${esc((d.updated||"").slice(0,10))}</span></div>`;
+  const rows = list.map((it,i)=>`
+    <div class="ir" data-h="${i}">
+      <div class="ir-top"><span class="ir-name">${esc(it.vendor)} · ${esc(it.form)}</span>
+        <span class="ir-val">${esc(it.status)}</span></div>
+      <div class="ir-meta"><span>${esc(it.as_of||"—")}</span><span>${esc(it.state||"")}</span></div>
+      <div class="ir-note"><b>承诺 / 对外口径　</b>${esc(it.promise||"")}<br>
+        <b>到哪一步了　</b>${esc(it.now||"")}<br>
+        <b>卡在哪　</b>${esc(it.blocker||"—")}${it.url?` · <a href="${esc(it.url)}" target="_blank" rel="noopener">原文</a>`:""}</div>
+    </div>`).join("");
+  return `<section class="itab">${head}${rows}
+    <div class="itab-f">表里只放「已经公开承诺过、能核对到状态」的东西：状态分已上线 / 部分上线 / 演示 / 未上线。进度按机构自己的口径记，口径不同不横向比。</div>
+  </section>`;
+}
+
+
 /* AI 三问：长期问题清单，只在结论变化时更新 */
 function questionModule(){
   const q = DATA.questions || {};
@@ -808,6 +831,7 @@ function render(){
     }
   }
   if(filter==="制度" && trackFilter==="指标"){ h += indicatorTable(); h += questionModule(); }
+  if(filter==="AI产品" && trackFilter==="AI硬件"){ h += hardwareTable(); }
   h += `<div class="tail">仅显示最近 ${WINDOW_DAYS} 天 · 更早的已归档</div>`;
 
   document.getElementById("list").innerHTML = h;
