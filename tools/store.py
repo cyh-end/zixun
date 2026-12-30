@@ -19,7 +19,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RECORDS = os.path.join(ROOT, "data", "records.jsonl")
 DEDUP_CFG = os.path.join(ROOT, "data", "dedup.json")
 REQUIRED = ["id", "date", "domain", "title", "body", "key"]
-DOMAINS = {"广告", "投资", "科技", "商业", "制度", "大模型", "AI产品"}
+DOMAINS = {"广告", "投资", "科技", "商业", "制度", "大模型", "AI产品", "观点", "先锋实验"}
 # 三层只在「投资」「商业」内部生效（投资另加 上市/观点），其他分类 track 一律留空
 TRACKED = {"投资", "商业"}
 TRACKS = {"软件", "硬件", "软硬结合"}
@@ -182,7 +182,9 @@ def normalize(raw, task):
         raise ValueError(f'{raw["id"]} 只有投资/商业/制度条目能带 track，当前 domain={raw["domain"]}')
     # 时效闸门（2026-12-29 立）：事件发生超过 3 天就是旧闻，宁可不写。
     # 旧事重提必须有 chg 说明"今天到底变了什么"，否则不能靠挖老事件填线。
-    STALE_DAYS = 3
+    # 「观点」「先锋实验」是回看型条目：观点要求「过去一周引起反响」，实验要求「跑完有结论」，
+    # 天然滞后于当天，窗口单独放宽。其余线仍是 3 天硬闸（2026-12-30 起）。
+    STALE_DAYS = {"观点": 7, "先锋实验": 45}.get(raw["domain"], 3)
     try:
         d = datetime.date.fromisoformat(str(raw["date"])[:10])
     except ValueError:
