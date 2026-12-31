@@ -56,7 +56,7 @@ PAPER_HOSTS = ("arxiv.org", "openreview.net", "proceedings.neurips.cc", "proceed
                "science.org", "ieee-iedm.org", "hotchips.org")
 OFFICIAL_HOSTS = ("huggingface.co", "github.com", "openai.com", "deploymentsafety.openai.com",
                   "anthropic.com", "claude.com", "deepmind.google", "blog.google", "ai.google",
-                  "ai.google.dev", "research.google", "qwenlm.github.io", "moonshot.ai",
+                  "ai.google.dev", "research.google", "qwenlm.github.io", "qwen.ai", "moonshot.ai",
                   "sensetime.com", "samsung.com", "nvidia.com", "apple.com", "meta.com",
                   "about.fb.com", "research.meta.ai", "microsoft.com", "bytedance.com",
                   "seed.bytedance.com", "mistral.ai", "thinkingmachines.ai", "transluce.org",

@@ -1,0 +1,15 @@
+[
+{"id":"20270101-07","date":"2026-12-29","domain":"制度","track":"事件","task":"制度_事件",
+ "key":"AI税|CRS报告","chg":"",
+ "title":"美国 AI 税案堆到国会，CRS 给了三条路",
+ "stand":"美国国会研究服务处 12 月下旬发布《Taxing AI: Alternative Approaches》，把在议的 AI 税分成三类：取消数据中心税收优惠、对算力或 token 征消费税、用股权换主权基金。多份法案已提出但都停在委员会。",
+ "body":["具体口径差得很远。Kelly 的 S.5518 要开三条税源，包括数字服务广告收入 5%、算力处理税、以及 AI 开发者应税收入超过收入 40% 部分的 50%，钱进 AI Horizon 基金。",
+  "Casar 的 H.R.10044 直接对 token 征税。Sanders 的方案则按一半已发行股份征股权税，转进美国 AI 主权基金，再按基金市值 5% 分红，测算下来约合每人每年 1000 美元。",
+  "CRS 的判断是越精准的税越能改变企业行为，但解决不了对技术影响的整体担忧。股权税那条在数学上也有缺口，公司得分红翻约四倍，或由国会另行拨款，否则 1000 美元发不出来。",
+  "这些法案要在 2027 年 1 月开议的第 120 届国会重新提出。真正可能先动的是取消数据中心税收优惠和算力消费税，因为它们不需要先证明岗位已经被替代。"],
+ "source":"PYMNTS","url":"https://www.pymnts.com/news/artificial-intelligence/2026/ai-tax-proposals-face-competing-policy-goals-congressional-research-service-finds/",
+ "repo":"","notes":[],
+ "hi":["越精准的税越能改变企业行为，但解决不了对技术影响的整体担忧","真正可能先动的是取消数据中心税收优惠和算力消费税"],
+ "refs":[{"t":"PwC：AI 与税收政策框架","u":"https://www.pwc.com/us/en/tax-services/publications/insights/assets/pwc-ai-and-tax-policy-a-framework-for-what-is-coming.pdf"},{"t":"AInvest 对股权税方案的测算","u":"https://www.ainvest.com/news/sanders-ai-fund-would-halve-your-ai-shares-and-the-1-000-check-is-not-funded-2612/"}],
+ "tags":["AI税","美国","分配"]}
+]
